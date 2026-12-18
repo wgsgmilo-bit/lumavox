@@ -1,7 +1,7 @@
-import { useCallback, useEffect, useRef, useState } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import type { CSSProperties } from 'react';
 import { DEMO_BPM, DEMO_LYRIC_TEXT, DEMO_NAME, DEMO_NOTES, DEMO_VOICE_ID } from './data/demo';
-import { LITE_VOICES, VOICES, getVoice } from './data/voices';
+import { LITE_VOICES, VOICES } from './data/voices';
 import { CATALOG_SINGER_COUNT } from './data/catalog';
 import {
   BACKING_TRACKS,
@@ -27,12 +27,19 @@ import {
   slugify,
 } from './lib/music';
 import { useSinger } from './hooks/useSinger';
-import type { BackingTrackId, Edition, Note, NoticeTone, VoiceTweaks } from './lib/types';
+import type { BackingTrackId, Edition, Note, NoticeTone, VoiceProfile, VoiceTweaks } from './lib/types';
 import { exportSongAsWav } from './lib/export-audio';
 import { Inspector } from './components/Inspector';
 import { PianoRoll } from './components/PianoRoll';
 import { VoicePicker } from './components/VoicePicker';
 import { VoiceLibrary } from './components/VoiceLibrary';
+import { VoiceImport } from './components/VoiceImport';
+import {
+  deleteImportedVoice,
+  importVoicebankFile,
+  loadImportedVoices,
+  saveImportedVoice,
+} from './lib/voicebank';
 import {
   DownloadIcon,
   LogoMark,
@@ -105,10 +112,12 @@ function makeInitialState(): InitialState {
     if (!stored || stored.version !== 1 || !Array.isArray(stored.notes)) return fallback;
 
     const allowedVoices = IS_LITE ? LITE_VOICES : VOICES;
-    const voiceId =
-      typeof stored.voiceId === 'string' && allowedVoices.some((voice) => voice.id === stored.voiceId)
-        ? stored.voiceId
-        : DEMO_VOICE_ID;
+    const storedVoiceId = typeof stored.voiceId === 'string' ? stored.voiceId : '';
+    const voiceId = IS_LITE
+      ? allowedVoices.some((voice) => voice.id === storedVoiceId)
+        ? storedVoiceId
+        : DEMO_VOICE_ID
+      : storedVoiceId || DEMO_VOICE_ID;
     const allowedBackingTracks = IS_LITE ? LITE_BACKING_TRACKS : BACKING_TRACKS;
     const backingTrack =
       isBackingTrackId(stored.backingTrack) &&
@@ -216,6 +225,9 @@ function BpmInput({
 
 export default function App() {
   const [initial] = useState(makeInitialState);
+  const [importedVoices, setImportedVoices] = useState<VoiceProfile[]>([]);
+  const [voicesReady, setVoicesReady] = useState(IS_LITE);
+  const [importingVoice, setImportingVoice] = useState(false);
   const [projectName, setProjectName] = useState(initial.name);
   const [notes, setNotes] = useState<Note[]>(initial.notes);
   const [selectedId, setSelectedId] = useState<string | null>(initial.notes[0]?.id ?? null);
@@ -231,9 +243,12 @@ export default function App() {
   const noticeTimer = useRef<number | undefined>(undefined);
   const noteCounter = useRef(1);
 
-  const availableVoices = IS_LITE ? LITE_VOICES : VOICES;
+  const availableVoices = useMemo(
+    () => (IS_LITE ? LITE_VOICES : [...VOICES, ...importedVoices]),
+    [importedVoices],
+  );
   const availableBackingTracks = IS_LITE ? LITE_BACKING_TRACKS : BACKING_TRACKS;
-  const voice = getVoice(IS_LITE && !LITE_VOICES.some((item) => item.id === voiceId) ? 'luma' : voiceId);
+  const voice = availableVoices.find((item) => item.id === voiceId) ?? VOICES[0];
   const effectiveTweaks = IS_LITE ? LITE_TWEAKS : tweaks;
   const effectiveHarmony = IS_LITE ? false : harmony;
   const effectiveBackingTrack = availableBackingTracks.some((track) => track.id === backingTrack)
@@ -260,6 +275,24 @@ export default function App() {
   useEffect(() => () => window.clearTimeout(noticeTimer.current), []);
 
   useEffect(() => {
+    if (IS_LITE) return undefined;
+    let cancelled = false;
+    void loadImportedVoices()
+      .then((stored) => {
+        if (cancelled) return;
+        setImportedVoices(stored);
+        setVoicesReady(true);
+      })
+      .catch(() => {
+        if (!cancelled) setVoicesReady(true);
+      });
+    return () => {
+      cancelled = true;
+    };
+  }, []);
+
+  useEffect(() => {
+    if (!voicesReady) return;
     const stored: StoredProject = {
       version: 1,
       name: projectName,
@@ -287,6 +320,7 @@ export default function App() {
     notes,
     projectName,
     voice.id,
+    voicesReady,
   ]);
 
   useEffect(() => {
@@ -424,7 +458,7 @@ export default function App() {
     try {
       // Let the button repaint in its busy state before the offline render starts.
       await new Promise<void>((resolve) => window.setTimeout(resolve, 30));
-      const song = player.getSong();
+      const song = await player.getSongAsync();
       if (!song) return;
       const result = await exportSongAsWav(song, slugify(projectName));
       showNotice(
@@ -440,6 +474,51 @@ export default function App() {
       setExporting(false);
     }
   }, [exporting, notes.length, player, projectName, showNotice]);
+
+  const handleImportVoice = useCallback(
+    async (file: File) => {
+      if (IS_LITE || importingVoice) return;
+      setImportingVoice(true);
+      try {
+        const result = await importVoicebankFile(file);
+        setImportedVoices((previous) => [
+          ...previous.filter((item) => item.id !== result.voice.id),
+          result.voice,
+        ]);
+        setVoiceId(result.voice.id);
+        let saved = true;
+        try {
+          await saveImportedVoice(result.record);
+        } catch {
+          saved = false;
+        }
+        showNotice(
+          saved
+            ? `Imported "${result.voice.name}" with ${result.aliasCount} aliases and ${result.wavCount} samples.`
+            : `Imported "${result.voice.name}" for this session. It could not be saved for next time.`,
+          saved ? 'ok' : 'warn',
+        );
+      } catch (error) {
+        console.error(error);
+        showNotice(
+          error instanceof Error ? error.message : 'The voicebank could not be imported.',
+          'error',
+        );
+      } finally {
+        setImportingVoice(false);
+      }
+    },
+    [importingVoice, showNotice],
+  );
+
+  const handleRemoveImportedVoice = useCallback(async () => {
+    if (!voice.imported) return;
+    const { id, name } = voice;
+    await deleteImportedVoice(id);
+    setImportedVoices((previous) => previous.filter((item) => item.id !== id));
+    setVoiceId(DEMO_VOICE_ID);
+    showNotice(`Removed "${name}".`, 'ok');
+  }, [showNotice, voice]);
 
   useEffect(() => {
     const onKeyDown = (event: KeyboardEvent) => {
@@ -654,6 +733,15 @@ export default function App() {
             isPlaying={player.isPlaying}
             onSelect={selectVoice}
           />
+
+          {!IS_LITE && (
+            <VoiceImport
+              importing={importingVoice}
+              importedName={voice.imported ? voice.name : null}
+              onImport={(file) => void handleImportVoice(file)}
+              onRemove={voice.imported ? () => void handleRemoveImportedVoice() : undefined}
+            />
+          )}
 
           <p className="voice-note">
             <span className="voice-note-dot" aria-hidden="true" />

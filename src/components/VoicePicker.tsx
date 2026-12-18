@@ -13,7 +13,7 @@ export function VoicePicker({ voices, selectedId, isPlaying, onSelect }: VoicePi
     <div
       className={`voice-grid${voices.length === 1 ? ' is-single' : ''}`}
       role="radiogroup"
-      aria-label="Built-in voice"
+      aria-label="Singing voice"
     >
       {voices.map((voice) => {
         const active = voice.id === selectedId;

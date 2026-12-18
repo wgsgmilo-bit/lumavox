@@ -22,7 +22,7 @@ export interface SingerPlayer {
   togglePlay: () => void;
   stop: () => void;
   toggleLoop: () => void;
-  getSong: () => RenderedSong | null;
+  getSongAsync: () => Promise<RenderedSong | null>;
 }
 
 interface CachedSong {
@@ -117,28 +117,36 @@ export function useSinger(options: SingerOptions): SingerPlayer {
     setPlayheadSec(0);
   }, [pauseInternal]);
 
-  const getSong = useCallback((): RenderedSong | null => {
-    const current = optionsRef.current;
-    if (current.notes.length === 0) return null;
+  const getSongAsync = useCallback(async (): Promise<RenderedSong | null> => {
+    for (let attempt = 0; attempt < 2; attempt += 1) {
+      const current = optionsRef.current;
+      if (current.notes.length === 0) return null;
 
-    const sig = signatureRef.current;
-    if (cachedRef.current?.signature === sig) return cachedRef.current.song;
+      const sig = signatureRef.current;
+      if (cachedRef.current?.signature === sig) return cachedRef.current.song;
 
-    setIsRendering(true);
-    const song = renderSong({
-      notes: current.notes,
-      bpm: current.bpm,
-      voice: current.voice,
-      tweaks: current.tweaks,
-      harmony: current.harmony,
-      backingTrack: current.backingTrack,
-      backingVolume: current.backingVolume,
-    });
-    const next = { signature: sig, song };
-    cachedRef.current = next;
-    setCached(next);
-    setIsRendering(false);
-    return song;
+      setIsRendering(true);
+      try {
+        if (current.voice.bank) await current.voice.bank.prepare(current.notes);
+        if (signatureRef.current !== sig) continue;
+        const song = renderSong({
+          notes: current.notes,
+          bpm: current.bpm,
+          voice: current.voice,
+          tweaks: current.tweaks,
+          harmony: current.harmony,
+          backingTrack: current.backingTrack,
+          backingVolume: current.backingVolume,
+        });
+        const next = { signature: sig, song };
+        cachedRef.current = next;
+        setCached(next);
+        return song;
+      } finally {
+        setIsRendering(false);
+      }
+    }
+    return null;
   }, []);
 
   // Re-render in the background after edits, with a small debounce.
@@ -155,33 +163,45 @@ export function useSinger(options: SingerOptions): SingerPlayer {
       return undefined;
     }
 
+    let cancelled = false;
     setIsRendering(true);
     const timer = window.setTimeout(() => {
-      if (signatureRef.current !== signature) return;
-      const current = optionsRef.current;
-      const song = renderSong({
-        notes: current.notes,
-        bpm: current.bpm,
-        voice: current.voice,
-        tweaks: current.tweaks,
-        harmony: current.harmony,
-        backingTrack: current.backingTrack,
-        backingVolume: current.backingVolume,
-      });
-      if (signatureRef.current !== signature) return;
-      const next = { signature, song };
-      cachedRef.current = next;
-      setCached(next);
-      setIsRendering(false);
+      const run = async () => {
+        if (cancelled || signatureRef.current !== signature) return;
+        const current = optionsRef.current;
+        if (current.voice.bank) {
+          try {
+            await current.voice.bank.prepare(current.notes);
+          } catch {
+            // If samples cannot load, renderSong falls back to its built-in tone.
+          }
+        }
+        if (cancelled || signatureRef.current !== signature) return;
+        const song = renderSong({
+          notes: current.notes,
+          bpm: current.bpm,
+          voice: current.voice,
+          tweaks: current.tweaks,
+          harmony: current.harmony,
+          backingTrack: current.backingTrack,
+          backingVolume: current.backingVolume,
+        });
+        const next = { signature, song };
+        cachedRef.current = next;
+        setCached(next);
+        setIsRendering(false);
+      };
+      void run();
     }, 180);
 
-    return () => window.clearTimeout(timer);
+    return () => {
+      cancelled = true;
+      window.clearTimeout(timer);
+    };
   }, [signature, pauseInternal]);
 
   const play = useCallback(() => {
     if (playingRef.current || startingRef.current) return;
-    const song = getSong();
-    if (!song) return;
 
     let context: AudioContext;
     try {
@@ -192,7 +212,18 @@ export function useSinger(options: SingerOptions): SingerPlayer {
 
     startingRef.current = true;
 
-    const start = () => {
+    const start = async () => {
+      let song: RenderedSong | null;
+      try {
+        song = await getSongAsync();
+      } catch {
+        startingRef.current = false;
+        return;
+      }
+      if (!song) {
+        startingRef.current = false;
+        return;
+      }
       startingRef.current = false;
       if (playingRef.current) return;
 
@@ -266,14 +297,14 @@ export function useSinger(options: SingerOptions): SingerPlayer {
     if (context.state === 'suspended') {
       void context
         .resume()
-        .then(start)
+        .then(() => void start())
         .catch(() => {
           startingRef.current = false;
         });
     } else {
-      start();
+      void start();
     }
-  }, [getAudioContext, getSong]);
+  }, [getAudioContext, getSongAsync]);
 
   const togglePlay = useCallback(() => {
     if (playingRef.current) pauseInternal();
@@ -339,6 +370,6 @@ export function useSinger(options: SingerOptions): SingerPlayer {
     togglePlay,
     stop,
     toggleLoop,
-    getSong,
+    getSongAsync,
   };
 }

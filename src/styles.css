@@ -554,7 +554,7 @@ select:focus-visible {
 
 .voice-grid {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
   gap: 9px;
 }
 
@@ -777,6 +777,95 @@ select:focus-visible {
 
 .voice-note a:hover {
   text-decoration: underline;
+}
+
+.voice-import-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 10px;
+  margin: -2px 0 0;
+}
+
+.voice-import-button {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 9px 13px;
+  border-radius: 999px;
+  border: 1px dashed rgba(var(--voice-rgb), 0.4);
+  background: rgba(var(--voice-rgb), 0.08);
+  color: #f7f4ec;
+  font-size: 12px;
+  font-weight: 700;
+  white-space: nowrap;
+  cursor: pointer;
+  transition:
+    background 0.16s ease,
+    border-color 0.16s ease,
+    transform 0.16s ease;
+}
+
+.voice-import-button:hover {
+  background: rgba(var(--voice-rgb), 0.14);
+  border-color: rgba(var(--voice-rgb), 0.6);
+  transform: translateY(-1px);
+}
+
+.voice-import-button.is-busy {
+  opacity: 0.72;
+  cursor: wait;
+  transform: none;
+}
+
+.voice-import-button input {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.voice-import-button input:disabled {
+  cursor: wait;
+}
+
+.voice-import-button:focus-within {
+  outline: 2px solid var(--voice);
+  outline-offset: 2px;
+}
+
+.voice-import-button svg {
+  color: var(--voice);
+  flex: none;
+}
+
+.voice-import-hint {
+  color: var(--muted-2);
+  font-size: 10.5px;
+  line-height: 1.4;
+}
+
+.voice-remove-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 4px;
+  border: 0;
+  border-radius: 7px;
+  background: transparent;
+  color: #ffb1a8;
+  font-size: 11px;
+  font-weight: 650;
+  cursor: pointer;
+  transition: color 0.15s ease;
+}
+
+.voice-remove-button:hover {
+  color: #ffd7d1;
 }
 
 /* ----------------------------------------------------------- voice library */
@@ -2519,8 +2608,21 @@ input[type='range']:focus-visible {
     gap: 8px;
   }
 
-  .voice-grid.is-single {
+  .voice-grid.is-single,
+  .voice-grid:not(.is-lite) {
     grid-template-columns: minmax(0, 1fr);
+  }
+
+  .voice-import-row {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  .voice-import-button {
+    width: 100%;
+    padding: 10px 12px;
+    font-size: 11px;
   }
 
   .voice-card {

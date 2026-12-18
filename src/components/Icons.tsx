@@ -91,6 +91,16 @@ export function DownloadIcon(props: IconProps) {
   );
 }
 
+export function UploadIcon(props: IconProps) {
+  return (
+    <Svg {...props}>
+      <path d="M12 20.5V9.3" />
+      <path d="m7.6 13.6 4.4-4.4 4.4 4.4" />
+      <path d="M5 4h14" />
+    </Svg>
+  );
+}
+
 export function TrashIcon(props: IconProps) {
   return (
     <Svg {...props}>

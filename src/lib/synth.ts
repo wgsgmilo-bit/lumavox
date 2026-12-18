@@ -2,6 +2,7 @@ import type { BackingTrackId, Note, VoiceProfile, VoiceTweaks } from './types';
 import { parseSyllable, type ConsonantPlan, type SyllablePlan, type VowelKey } from './lyrics';
 import { beatsToSeconds, clamp, midiToFreq, TAIL_SECONDS, TOTAL_BEATS } from './music';
 import { renderBackingTrack } from './backing';
+import { renderSampleNote } from './voicebank';
 
 export interface RenderOptions {
   notes: Note[];
@@ -641,10 +642,24 @@ function renderLayer(
     const length = Math.min(Math.round(beatsToSeconds(note.dur, bpm) * sr), dry.length - startIndex);
     if (length < 16) continue;
 
-    const seed = hashString(`${note.id}|${note.pitch}|${note.lyric}|${voice.id}|${layer}`);
-    const ctx = makeContext(voice, tweaks, note.pitch, layer, seed, sr);
     const local = new Float32Array(length);
-    renderNote(local, note, ctx);
+    const targetMidi = note.pitch - (layer === 'harmony' ? 12 : 0);
+    let rendered = false;
+    if (voice.bank) {
+      rendered = renderSampleNote(
+        local,
+        note,
+        voice.bank,
+        targetMidi,
+        layer === 'harmony' ? HARMONY_GAIN : 1,
+        sr,
+      );
+    }
+    if (!rendered) {
+      const seed = hashString(`${note.id}|${note.pitch}|${note.lyric}|${voice.id}|${layer}`);
+      const ctx = makeContext(voice, tweaks, note.pitch, layer, seed, sr);
+      renderNote(local, note, ctx);
+    }
 
     // Guard against clicks at both ends of the note.
     const fadeIn = Math.min(Math.floor(sr * 0.004), Math.floor(length * 0.25));

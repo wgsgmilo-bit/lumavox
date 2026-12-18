@@ -6,7 +6,7 @@ It is built as one project with two editions:
 
 | Edition | Where it runs | Voices | Features |
 | --- | --- | --- | --- |
-| **Studio** | Android, Windows, Linux, and the full web build | Luma + 118-singer GitHub voice library | Piano roll, lyric fitting, Voice Lab, octave doubling, 3 backing tracks, WAV export |
+| **Studio** | Android, Windows, Linux, and the full web build | Luma + imported UTAU/OpenUtau banks + 118-singer GitHub voice library | Piano roll, lyric fitting, Voice Lab, octave doubling, 3 backing tracks, WAV export, voicebank import |
 | **Web Lite** | Browser / GitHub Pages | Luma + 118-singer GitHub voice library | Piano roll, lyric fitting, playback, 1 backing track, Android APK download |
 
 Web Lite removes the studio-only tools and keeps one backing track. It is the small version for the browser.
@@ -38,12 +38,33 @@ The library has 118 singers, not 1,000+. No larger collection of existing, direc
 - **Lyrics** — type syllables separated by spaces or hyphens. "Spread over melody" fits the lyric syllables to the notes in time order.
 - **Playback** — Web Audio playback with a moving playhead, active-note highlight, loop, and Space-bar play/pause.
 - **Voice Library** — search 118 singers and 335 variants by name, owner, language, or tag. Open a singer to see variants and links to the voicebank.
+- **Voicebank import** (Studio) — load a UTAU or OpenUtau `.zip` voicebank and sing with its WAV samples. Web Lite does not include this.
 - **Backing tracks** — add a small procedural backing track under the vocal. Studio has Warm Pad, Night Pulse, and Soft Keys. Web Lite has Warm Pad only. Both editions have a volume control.
 - **Voice Lab** (Studio) — shape brightness, breathiness, vibrato, and other voice parameters.
 - **Octave double** (Studio) — layer a second voice an octave up or down.
 - **WAV export** (Studio) — render the song offline to a stereo 44.1 kHz, 16-bit WAV file. The selected backing track is mixed in.
 - **Local project save** — the current project is kept in `localStorage`.
 - **Responsive layout** — works on desktop, tablet, and phone screens.
+
+## Import a UTAU / OpenUtau voicebank (Studio)
+
+Studio can import a voicebank from a `.zip` file:
+
+1. Download a UTAU or OpenUtau voicebank `.zip` from the Voice Library (or another source).
+2. Open LumaVox Studio and click **Import UTAU / OpenUtau voicebank (.zip)**.
+3. Pick the `.zip` file. LumaVox reads the `oto.ini` and WAV samples, then selects the new voice.
+4. Set note lyrics to syllables the bank supports, such as `a`, `ka`, `la`, or Japanese kana. Play the song.
+
+How it works:
+
+- Uses the bank's recorded WAV samples. It is a small sample player, not the full UTAU engine.
+- Reads CV, VCV, CVVC, romaji, kana, and common English phoneme aliases. For English words, it picks close vowel and consonant sounds, so pronunciation is approximate.
+- Stores the imported voice in the browser or app storage (IndexedDB). Large banks may not be saved; LumaVox will say so.
+- Limits: `.zip` only, up to 160 MB. `.rar` and `.7z` are not supported. Vocaloid and DiffSinger voicebanks are not supported.
+- The Voice Lab sliders work on Luma only. Octave double works with imported voices.
+- Check the voicebank license before you use it.
+
+Web Lite does not have voicebank import.
 
 ## Run locally
 
@@ -104,7 +125,7 @@ The Web Lite page also offers the current debug APK for direct download:
 https://wgsgmilo-bit.github.io/lumavox/LumaVox-Android.apk
 ```
 
-The APK is stored at `downloads/LumaVox-Android.apk`. `npm run build:lite` copies it into `dist-lite`, so it does not get bundled into the Android or desktop apps. Replace that file when you publish a new APK.
+The APK is stored at `downloads/LumaVox-Android.apk`. `npm run build:lite` copies it into `dist-lite`, so it does not get bundled into the Android or desktop apps. Replace that file when you publish a new APK. The APK on the Web Lite page includes the Studio voicebank importer.
 
 Requirements for a local Android build:
 
@@ -140,7 +161,7 @@ https://wgsgmilo-bit.github.io/lumavox/
 ```text
 src/
   App.tsx                 Main app, layout, persistence, export
-  components/             Piano roll, voice picker, voice library, inspector, icons
+  components/             Piano roll, voice picker, voice import, voice library, inspector, icons
   data/
     voices.ts             Luma, the only built-in voice
     voice-catalog.json    Bundled OpenUtau SVS Index snapshot (118 singers)
@@ -148,8 +169,10 @@ src/
     demo.ts               Demo song
   hooks/useSinger.ts      Render cache, playback, loop, playhead
   lib/
-    synth.ts              Formant-additive singing synthesizer
+    synth.ts              Formant-additive singing synthesizer and sample-voice playback
     backing.ts            Procedural backing tracks
+    voicebank.ts          UTAU/OpenUtau import, WAV decode, alias matching, IndexedDB
+    zip.ts                Small ZIP reader for voicebanks
     lyrics.ts             Syllable parsing and lyric fitting
     music.ts              Notes, timing, pitch helpers
     wav.ts                WAV encoding
@@ -173,7 +196,8 @@ downloads/
 - The library currently has 118 singers and 335 variants. It is not 1,000+ because no larger collection of existing, directly usable singing voices was found on GitHub.
 - The Android APK from CI is a debug build. It is installable on a device, but it is not signed for the Play Store.
 - The Windows and Linux desktop builds are unsigned. Windows SmartScreen may show a warning until the app is code-signed.
-- Web Lite intentionally has no Voice Lab, no octave doubling, no WAV export, and one backing track.
+- **Voicebank import** (Studio) is a basic sample player, not a full UTAU engine. It supports `.zip` files with `oto.ini` and WAV samples up to 160 MB. Vocaloid and DiffSinger banks are not supported. Pronunciation is approximate for complex English words.
+- Web Lite intentionally has no Voice Lab, no octave doubling, no WAV export, no voicebank import, and one backing track.
 
 ## Third-party data
 

@@ -100,6 +100,7 @@ export function Inspector({
   onClearMelody,
 }: InspectorProps) {
   const isLite = edition === 'lite';
+  const isImported = Boolean(voice.imported || voice.bank);
   const tokenCount = splitLyricLine(lyricText).length;
 
   const changeStart = (delta: number) => {
@@ -247,7 +248,40 @@ export function Inspector({
         )}
       </section>
 
-      {isLite ? (
+      {isImported ? (
+        <section className="inspector-card lab-card" aria-label="Sample voice">
+          <div className="card-head">
+            <span className="card-kicker">
+              <SlidersIcon size={14} />
+              SAMPLE VOICE
+            </span>
+            <span className="card-meta">{voice.name}</span>
+          </div>
+
+          <p className="field-help">
+            This imported voicebank uses its own recorded samples. The Voice Lab sliders work on
+            Luma only.
+          </p>
+
+          <div className="lab-divider" />
+
+          <button
+            type="button"
+            role="switch"
+            aria-checked={harmony}
+            className={`switch-row${harmony ? ' is-on' : ''}`}
+            onClick={() => onHarmonyChange(!harmony)}
+          >
+            <span className="switch-copy">
+              <strong>Octave double</strong>
+              <small>Adds a low octave layer for a thicker voice.</small>
+            </span>
+            <span className="switch" aria-hidden="true">
+              <i />
+            </span>
+          </button>
+        </section>
+      ) : isLite ? (
         <section className="inspector-card upsell-card" aria-label="Full app features">
           <span className="upsell-icon" aria-hidden="true">
             <LockIcon size={17} />

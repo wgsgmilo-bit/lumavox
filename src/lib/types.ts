@@ -1,3 +1,5 @@
+import type { SampleVoiceBank } from './voicebank';
+
 export interface Note {
   id: string;
   pitch: number;
@@ -39,6 +41,10 @@ export interface VoiceProfile {
   vibratoRate: number;
   vibratoDelay: number;
   vibratoRamp: number;
+  /** True for a voicebank imported from a .zip file. */
+  imported?: boolean;
+  /** Recorded samples for an imported UTAU/OpenUtau voicebank. */
+  bank?: SampleVoiceBank;
 }
 
 export type BackingTrackId = 'none' | 'warm-pad' | 'night-pulse' | 'soft-keys';
