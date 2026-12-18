@@ -11,6 +11,8 @@ It is built as one project with two editions:
 
 Web Lite removes the extra voices and the studio-only tools. It is the small version for the browser.
 
+**Try Web Lite:** https://wgsgmilo-bit.github.io/lumavox/
+
 ![LumaVox Studio](screenshots/studio-desktop.jpg)
 
 ![LumaVox Web Lite](screenshots/lite-desktop.jpg)
@@ -112,10 +114,10 @@ All three run on pushes to `main`, pull requests to `main`, version tags (`v*`),
 
 ### GitHub Pages
 
-The `web.yml` workflow publishes `dist-lite` to GitHub Pages. In the repository settings, open **Pages** and set **Build and deployment → Source** to **GitHub Actions**. The workflow also asks GitHub to enable Pages automatically. After the first successful run on `main`, the Web Lite app is available at:
+The `web.yml` workflow publishes `dist-lite` to GitHub Pages. In the repository settings, open **Pages** and set **Build and deployment → Source** to **GitHub Actions**. The workflow also asks GitHub to enable Pages automatically. The Web Lite app is live at:
 
 ```text
-https://<your-github-user>.github.io/<repository-name>/
+https://wgsgmilo-bit.github.io/lumavox/
 ```
 
 ## Project layout
