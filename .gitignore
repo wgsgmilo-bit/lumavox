@@ -1,0 +1,42 @@
+# Dependencies
+node_modules/
+
+# Web builds
+dist/
+dist-lite/
+*.local
+
+# Generated icons and splash screens
+public/icons/
+build/
+android/app/src/main/res/mipmap-*/ic_launcher*.png
+android/app/src/main/res/drawable*/splash.png
+
+# Desktop builds
+release/
+out/
+
+# Editor and OS files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+
+# Logs
+*.log
+npm-debug.log*
+
+# Local Android outputs
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/app/src/main/assets/public/
+android/app/src/main/assets/capacitor.config.json
+android/app/src/main/assets/capacitor.plugins.json
+android/app/src/main/res/xml/config.xml
+
+# Environment
+.env
+.env.*

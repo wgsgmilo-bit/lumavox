@@ -1,0 +1,85 @@
+name: Web Lite
+
+on:
+  push:
+    branches: [main]
+    tags: ['v*']
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    name: Typecheck, test and build Web Lite
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Typecheck
+        run: npm run typecheck
+
+      - name: Audio engine smoke test
+        run: npm run smoke:synth
+
+      - name: Build full Studio web bundle
+        run: npm run build
+
+      - name: Build Web Lite bundle
+        run: npm run build:lite
+
+      - name: Upload Web Lite files
+        uses: actions/upload-artifact@v4
+        with:
+          name: LumaVox-Web-Lite
+          path: dist-lite
+          if-no-files-found: error
+          retention-days: 30
+
+  deploy:
+    name: Publish Web Lite to GitHub Pages
+    needs: build
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    concurrency:
+      group: pages
+      cancel-in-progress: false
+    steps:
+      - name: Download Web Lite files
+        uses: actions/download-artifact@v4
+        with:
+          name: LumaVox-Web-Lite
+          path: dist-lite
+
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+        with:
+          enablement: true
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist-lite
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

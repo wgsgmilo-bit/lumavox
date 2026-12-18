@@ -1,0 +1,96 @@
+{
+  "name": "lumavox",
+  "version": "1.0.0",
+  "private": true,
+  "description": "LumaVox — a free singing voice studio for Android, Windows, Linux, and the web.",
+  "author": "LumaVox contributors",
+  "license": "MIT",
+  "type": "module",
+  "main": "electron/main.cjs",
+  "desktopName": "lumavox.desktop",
+  "scripts": {
+    "predev": "node scripts/generate-icons.mjs",
+    "dev": "vite",
+    "predev:lite": "node scripts/generate-icons.mjs",
+    "dev:lite": "vite --mode lite",
+    "prebuild": "node scripts/generate-icons.mjs",
+    "build": "tsc --noEmit && vite build",
+    "prebuild:lite": "node scripts/generate-icons.mjs",
+    "build:lite": "tsc --noEmit && vite build --mode lite",
+    "typecheck": "tsc --noEmit",
+    "preview": "vite preview",
+    "preview:lite": "vite preview --mode lite --port 4174",
+    "icons": "node scripts/generate-icons.mjs",
+    "android:sync": "npm run build && cap sync android",
+    "dist:win": "npm run build && electron-builder --win portable --x64",
+    "dist:linux": "npm run build && electron-builder --linux AppImage --x64",
+    "smoke:synth": "tsx scripts/smoke-synth.ts"
+  },
+  "dependencies": {
+    "@capacitor/android": "^9.2.0",
+    "@capacitor/core": "^9.2.0",
+    "@capacitor/filesystem": "^9.0.0",
+    "@capacitor/share": "^9.0.2",
+    "@fontsource-variable/manrope": "^5.3.2",
+    "@fontsource-variable/sora": "^5.3.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^9.2.0",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "electron": "^45.8.1",
+    "electron-builder": "^26.18.0",
+    "sharp": "^0.35.6",
+    "tsx": "^4.20.0",
+    "typescript": "^5.9.3",
+    "vite": "^8.4.4"
+  },
+  "build": {
+    "appId": "studio.lumavox.app",
+    "productName": "LumaVox",
+    "asar": true,
+    "directories": {
+      "output": "release",
+      "buildResources": "build"
+    },
+    "files": [
+      "dist/**/*",
+      "electron/**/*",
+      "package.json"
+    ],
+    "win": {
+      "icon": "build/icon.ico",
+      "target": [
+        {
+          "target": "portable",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "artifactName": "LumaVox-${version}-windows-${arch}.${ext}"
+    },
+    "portable": {
+      "artifactName": "LumaVox-${version}-windows-${arch}.${ext}"
+    },
+    "linux": {
+      "icon": "build/icon.png",
+      "category": "AudioVideo",
+      "syncDesktopName": true,
+      "synopsis": "Singing voice studio",
+      "description": "Write lyrics, place notes, and synthesize a singing voice with Luma and friends.",
+      "target": [
+        {
+          "target": "AppImage",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "artifactName": "LumaVox-${version}-linux-${arch}.${ext}"
+    }
+  }
+}
