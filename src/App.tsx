@@ -495,7 +495,7 @@ export default function App() {
         showNotice(
           saved
             ? `Imported "${result.voice.name}" with ${result.aliasCount} aliases and ${result.wavCount} samples.`
-            : `Imported "${result.voice.name}" for this session. It could not be saved for next time.`,
+            : `Imported "${result.voice.name}" for this session. It is too large for app storage, or storage is full. It works until you reload.`,
           saved ? 'ok' : 'warn',
         );
       } catch (error) {
@@ -511,14 +511,17 @@ export default function App() {
     [importingVoice, showNotice],
   );
 
-  const handleRemoveImportedVoice = useCallback(async () => {
-    if (!voice.imported) return;
-    const { id, name } = voice;
-    await deleteImportedVoice(id);
-    setImportedVoices((previous) => previous.filter((item) => item.id !== id));
-    setVoiceId(DEMO_VOICE_ID);
-    showNotice(`Removed "${name}".`, 'ok');
-  }, [showNotice, voice]);
+  const handleRemoveImportedVoice = useCallback(
+    async (id: string) => {
+      const target = importedVoices.find((item) => item.id === id && item.imported);
+      if (!target) return;
+      await deleteImportedVoice(id);
+      setImportedVoices((previous) => previous.filter((item) => item.id !== id));
+      if (voiceId === id) setVoiceId(DEMO_VOICE_ID);
+      showNotice(`Deleted "${target.name}".`, 'ok');
+    },
+    [importedVoices, showNotice, voiceId],
+  );
 
   useEffect(() => {
     const onKeyDown = (event: KeyboardEvent) => {
@@ -737,9 +740,10 @@ export default function App() {
           {!IS_LITE && (
             <VoiceImport
               importing={importingVoice}
-              importedName={voice.imported ? voice.name : null}
+              importedVoices={importedVoices}
+              selectedId={voice.id}
               onImport={(file) => void handleImportVoice(file)}
-              onRemove={voice.imported ? () => void handleRemoveImportedVoice() : undefined}
+              onRemove={(id) => void handleRemoveImportedVoice(id)}
             />
           )}
 

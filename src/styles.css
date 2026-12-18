@@ -868,6 +868,68 @@ select:focus-visible {
   color: #ffd7d1;
 }
 
+.voice-import-warning {
+  flex-basis: 100%;
+  color: #ffd08a;
+  font-size: 10.5px;
+  line-height: 1.45;
+}
+
+.voice-files {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 8px;
+  width: 100%;
+}
+
+.voice-files-label {
+  color: var(--muted-2);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.voice-file-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.voice-file {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  max-width: 100%;
+  padding: 2px 3px 2px 9px;
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.035);
+}
+
+.voice-file.is-selected {
+  border-color: rgba(var(--voice-rgb), 0.4);
+  background: rgba(var(--voice-rgb), 0.08);
+}
+
+.voice-file-name {
+  max-width: 160px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.voice-file .voice-remove-button {
+  padding: 3px 5px;
+  font-size: 10px;
+}
+
 /* ----------------------------------------------------------- voice library */
 
 .library-section {
@@ -2623,6 +2685,15 @@ input[type='range']:focus-visible {
     width: 100%;
     padding: 10px 12px;
     font-size: 11px;
+  }
+
+  .voice-files {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .voice-file-name {
+    max-width: 130px;
   }
 
   .voice-card {

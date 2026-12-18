@@ -3,9 +3,6 @@ import { parseSyllable, type VowelKey } from './lyrics';
 import { clamp, midiToFreq } from './music';
 import { ZipArchive, normalizeZipPath, type ZipEntry } from './zip';
 
-export const MAX_VOICEBANK_BYTES = 160 * 1024 * 1024;
-const MAX_SAMPLE_BYTES = 40 * 1024 * 1024;
-
 export interface OtoEntry {
   alias: string;
   aliasKey: string;
@@ -779,9 +776,7 @@ export class SampleVoiceBank {
     const promise = (async () => {
       try {
         const wavEntry = this.zip.find(entry.file);
-        if (!wavEntry || wavEntry.uncompressedSize > MAX_SAMPLE_BYTES) {
-          throw new Error('Missing or oversized WAV.');
-        }
+        if (!wavEntry) throw new Error('Missing WAV.');
         const bytes = await this.zip.extract(wavEntry);
         const wav = decodeWav(bytes);
         const duration = wav.data.length / wav.sampleRate;
@@ -875,13 +870,14 @@ export interface ImportedVoiceResult {
 }
 
 export async function importVoicebankFile(file: File): Promise<ImportedVoiceResult> {
-  if (file.size > MAX_VOICEBANK_BYTES) {
-    const limit = Math.round(MAX_VOICEBANK_BYTES / (1024 * 1024));
-    throw new Error(`This voicebank is too big. The limit is ${limit} MB.`);
-  }
   if (file.size < 22) throw new Error('That file is empty.');
 
-  const buffer = await file.arrayBuffer();
+  let buffer: ArrayBuffer;
+  try {
+    buffer = await file.arrayBuffer();
+  } catch {
+    throw new Error('The device could not load this file. It may be too large for free memory.');
+  }
   const zip = new ZipArchive(buffer);
   const fallbackName = file.name.replace(/\.zip$/i, '').trim() || 'Imported voice';
   let name = fallbackName;

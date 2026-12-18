@@ -59,8 +59,10 @@ How it works:
 
 - Uses the bank's recorded WAV samples. It is a small sample player, not the full UTAU engine.
 - Reads CV, VCV, CVVC, romaji, kana, and common English phoneme aliases. For English words, it picks close vowel and consonant sounds, so pronunciation is approximate.
-- Stores the imported voice in the browser or app storage (IndexedDB). Large banks may not be saved; LumaVox will say so.
-- Limits: `.zip` only, up to 160 MB. `.rar` and `.7z` are not supported. Vocaloid and DiffSinger voicebanks are not supported.
+- Stores the imported voice in the browser or app storage (IndexedDB). A very large bank may not fit; LumaVox will say so, and the voice works until you reload.
+- There is no file size limit. Very large voicebanks can use a lot of memory and storage, and may slow down or crash your device.
+- **Imported files** lists every imported voice with a **Delete** button. Use it to remove a file and free space.
+- Limits: `.zip` only. `.rar` and `.7z` are not supported. ZIP64 archives over 4 GB are not supported. Vocaloid and DiffSinger voicebanks are not supported.
 - The Voice Lab sliders work on Luma only. Octave double works with imported voices.
 - Check the voicebank license before you use it.
 
@@ -196,7 +198,7 @@ downloads/
 - The library currently has 118 singers and 335 variants. It is not 1,000+ because no larger collection of existing, directly usable singing voices was found on GitHub.
 - The Android APK from CI is a debug build. It is installable on a device, but it is not signed for the Play Store.
 - The Windows and Linux desktop builds are unsigned. Windows SmartScreen may show a warning until the app is code-signed.
-- **Voicebank import** (Studio) is a basic sample player, not a full UTAU engine. It supports `.zip` files with `oto.ini` and WAV samples up to 160 MB. Vocaloid and DiffSinger banks are not supported. Pronunciation is approximate for complex English words.
+- **Voicebank import** (Studio) is a basic sample player, not a full UTAU engine. It supports `.zip` files with `oto.ini` and WAV samples. There is no file size limit, but very large banks depend on device memory and storage and may slow down or crash the device. Vocaloid and DiffSinger banks are not supported. Pronunciation is approximate for complex English words.
 - Web Lite intentionally has no Voice Lab, no octave doubling, no WAV export, no voicebank import, and one backing track.
 
 ## Third-party data
