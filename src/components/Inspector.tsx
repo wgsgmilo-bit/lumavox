@@ -13,6 +13,7 @@ import {
 import { splitLyricLine } from '../lib/lyrics';
 import {
   ArrowRightIcon,
+  DownloadIcon,
   LockIcon,
   MinusIcon,
   MusicNoteIcon,
@@ -259,6 +260,15 @@ export function Inspector({
               Windows, and Linux apps add Voice Lab, octave doubling, more backing tracks, and WAV
               export.
             </p>
+            <a
+              className="upsell-download"
+              href="./LumaVox-Android.apk"
+              download="LumaVox-Android.apk"
+              aria-label="Download the LumaVox Android APK"
+            >
+              <DownloadIcon size={15} />
+              <span>Download Android APK</span>
+            </a>
           </div>
         </section>
       ) : (

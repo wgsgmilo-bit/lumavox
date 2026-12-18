@@ -329,6 +329,56 @@ select:focus-visible {
   color: var(--accent);
 }
 
+.android-download,
+.upsell-download {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  padding: 9px 13px;
+  border-radius: 999px;
+  border: 1px solid rgba(230, 255, 138, 0.3);
+  background: rgba(230, 255, 138, 0.09);
+  color: #f7f4ec;
+  font-size: 12px;
+  font-weight: 700;
+  white-space: nowrap;
+  text-decoration: none;
+  cursor: pointer;
+  transition:
+    background 0.16s ease,
+    border-color 0.16s ease,
+    transform 0.16s ease;
+}
+
+.android-download:hover,
+.upsell-download:hover {
+  background: rgba(230, 255, 138, 0.16);
+  border-color: rgba(230, 255, 138, 0.5);
+  transform: translateY(-1px);
+}
+
+.android-download:focus-visible,
+.upsell-download:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.android-download svg,
+.upsell-download svg {
+  color: var(--accent);
+  flex: none;
+}
+
+.android-download-short {
+  display: none;
+}
+
+.upsell-download {
+  width: 100%;
+  margin-top: 10px;
+}
+
 .button-spinner {
   display: inline-block;
   width: 14px;
@@ -2425,6 +2475,21 @@ input[type='range']:focus-visible {
 
   .lite-chip {
     display: none;
+  }
+
+  .android-download {
+    height: 40px;
+    padding: 0 10px;
+    gap: 5px;
+    font-size: 11px;
+  }
+
+  .android-download-text {
+    display: none;
+  }
+
+  .android-download-short {
+    display: inline;
   }
 
   .stage-head {

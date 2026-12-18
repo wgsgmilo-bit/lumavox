@@ -7,7 +7,7 @@ It is built as one project with two editions:
 | Edition | Where it runs | Voices | Features |
 | --- | --- | --- | --- |
 | **Studio** | Android, Windows, Linux, and the full web build | Luma + 118-singer GitHub voice library | Piano roll, lyric fitting, Voice Lab, octave doubling, 3 backing tracks, WAV export |
-| **Web Lite** | Browser / GitHub Pages | Luma + 118-singer GitHub voice library | Piano roll, lyric fitting, playback, 1 backing track |
+| **Web Lite** | Browser / GitHub Pages | Luma + 118-singer GitHub voice library | Piano roll, lyric fitting, playback, 1 backing track, Android APK download |
 
 Web Lite removes the studio-only tools and keeps one backing track. It is the small version for the browser.
 
@@ -98,6 +98,14 @@ cd android
 
 The debug APK is written to `android/app/build/outputs/apk/debug/app-debug.apk`.
 
+The Web Lite page also offers the current debug APK for direct download:
+
+```text
+https://wgsgmilo-bit.github.io/lumavox/LumaVox-Android.apk
+```
+
+The APK is stored at `downloads/LumaVox-Android.apk`. `npm run build:lite` copies it into `dist-lite`, so it does not get bundled into the Android or desktop apps. Replace that file when you publish a new APK.
+
 Requirements for a local Android build:
 
 - JDK 21
@@ -153,6 +161,8 @@ scripts/
   generate-icons.mjs      Web, desktop, Android launcher and splash icons
   fetch-voice-catalog.mjs Refresh the GitHub voice catalog
   smoke-synth.ts          Audio engine smoke test
+downloads/
+  LumaVox-Android.apk     Current debug APK, copied into the Web Lite site
 .github/workflows/        Web Lite, Android, and desktop builds
 ```
 

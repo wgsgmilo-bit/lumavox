@@ -575,13 +575,26 @@ export default function App() {
 
         <div className="top-actions">
           {IS_LITE ? (
-            <span
-              className="lite-chip"
-              title="Web Lite has Luma, the GitHub voice library, and one backing track."
-            >
-              <SparkleIcon size={12} />
-              {CATALOG_SINGER_COUNT} in library
-            </span>
+            <>
+              <a
+                className="android-download"
+                href="./LumaVox-Android.apk"
+                download="LumaVox-Android.apk"
+                aria-label="Download the LumaVox Android APK"
+                title="Download the LumaVox Android APK"
+              >
+                <DownloadIcon size={15} />
+                <span className="android-download-text">Android APK</span>
+                <span className="android-download-short" aria-hidden="true">APK</span>
+              </a>
+              <span
+                className="lite-chip"
+                title="Web Lite has Luma, the GitHub voice library, and one backing track."
+              >
+                <SparkleIcon size={12} />
+                {CATALOG_SINGER_COUNT} in library
+              </span>
+            </>
           ) : (
             <button
               type="button"
