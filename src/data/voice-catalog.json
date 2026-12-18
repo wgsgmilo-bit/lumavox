@@ -1,0 +1,7479 @@
+{
+  "source": "https://github.com/openutau/svs-index",
+  "sourceName": "OpenUtau SVS Index",
+  "license": "MIT",
+  "updated": "2026-12-18",
+  "singerCount": 118,
+  "variantCount": 335,
+  "singers": [
+    {
+      "id": "adachi-rei",
+      "name": "Adachi Rei",
+      "names": {
+        "en": "Adachi Rei",
+        "ja": "足立レイ",
+        "zh": "足立零"
+      },
+      "owners": [
+        "missile39"
+      ],
+      "authors": [
+        "missile39"
+      ],
+      "homepageUrl": "https://mechanicalgirl.jp/adachi-rei/",
+      "variants": [
+        {
+          "id": "adachi-rei-cv",
+          "name": "Adachi Rei UTAU",
+          "names": {
+            "en": "Adachi Rei UTAU",
+            "ja": "足立レイUTAU音源"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://www.dropbox.com/scl/fi/8z9corxo32gwgqyv5z92a/ver3.5.0.zip?rlkey=53n6e60cozvp3c9nvwyz6odxx&st=i56dcl9d&dl=0",
+          "tags": [
+            "utau",
+            "lang:ja",
+            "cv"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "adrien-piano",
+      "name": "Adrien Piano",
+      "names": {
+        "en": "Adrien Piano"
+      },
+      "owners": [
+        "GraySlate"
+      ],
+      "authors": [
+        "GraySlate"
+      ],
+      "homepageUrl": null,
+      "variants": [
+        {
+          "id": "adrien-piano-en",
+          "name": "Adrien Piano ARPASing",
+          "names": {
+            "en": "Adrien Piano ARPASing"
+          },
+          "fileUrl": "https://www.mediafire.com/file/5wf5ep1orn6wl3v/Adrien_Piano.zip/file",
+          "downloadPageUrl": null,
+          "tags": [
+            "utau",
+            "openutau",
+            "cvvc",
+            "male",
+            "monopitch",
+            "lang:en",
+            "arpasing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aeris",
+      "name": "AERIS",
+      "names": {
+        "en": "AERIS",
+        "ja": "​多舌エリス"
+      },
+      "owners": [
+        "Violin"
+      ],
+      "authors": [
+        "Mariya"
+      ],
+      "homepageUrl": "https://utau.sexy/aeris_utau.html",
+      "variants": [
+        {
+          "id": "aeris-cvvc-kire",
+          "name": "CV-VC English Divine (Kire 2.0)",
+          "names": {
+            "en": "CV-VC English Divine (Kire 2.0)"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://mega.nz/file/TVUHBQYA#GVCbpTxy-jrJ3UgcLX_cKtaIn1RxAjmJ-CCuya5y2Yk",
+          "tags": [
+            "utau",
+            "openutau",
+            "cvvc",
+            "multipitch",
+            "multicolor",
+            "kire",
+            "extra phonemes",
+            "czsampa",
+            "lang:en"
+          ]
+        },
+        {
+          "id": "aeris-jpn-natural2",
+          "name": "CV-VC Japanese Natural 2.0",
+          "names": {
+            "en": "CV-VC Japanese Natural 2.0"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://mega.nz/file/TENHTaLS#-9MCekPPsVOC6Zrk55Ya4cpgtOr30Qwsbth38CG2BhQ",
+          "tags": [
+            "utau",
+            "openutau",
+            "cvvc",
+            "multipitch",
+            "extra phonemes",
+            "english extras",
+            "breaths",
+            "lang:jp"
+          ]
+        },
+        {
+          "id": "aeris-cvc-rus",
+          "name": "CVC Russian Kire",
+          "names": {
+            "en": "CVC Russian Kire"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://mega.nz/file/PI0UTY5J#UFzUCvdhbDEm_SqYyPudIYhkJrnZiRpLahOOXPjyJfY",
+          "tags": [
+            "utau",
+            "openutau",
+            "cvc",
+            "multipitch",
+            "lang:rus"
+          ]
+        },
+        {
+          "id": "aeris-vccv-kire",
+          "name": "VC-CV English Kire",
+          "names": {
+            "en": "VC-CV English Kire"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://mega.nz/file/eV9EASgB#wlTukOn2tKILnczQDe0zUfykHT50AqwvDowmvZLk6CU",
+          "tags": [
+            "utau",
+            "openutau",
+            "vccv",
+            "multipitch",
+            "multicolor",
+            "kire",
+            "extra phonemes",
+            "triphones",
+            "end breaths",
+            "lang:en"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aida-utsx",
+      "name": "AIDA",
+      "names": {
+        "en": "AIDA"
+      },
+      "owners": [
+        "Violin"
+      ],
+      "authors": [
+        "Violin"
+      ],
+      "homepageUrl": "https://utau.sexy/aida_utau.html",
+      "variants": [
+        {
+          "id": "aida-utsx-vccv2",
+          "name": "VC-CV ENG Normal​ 2.5",
+          "names": {
+            "en": "VC-CV ENG Normal​ 2.5"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://www.dropbox.com/scl/fi/cmh6muylqc9lb23eqphsm/AIDA-VC-CV-ENG-Normal-2.5-for-OpenUTAU.rar?rlkey=zi86dj1uzoctx3hi27jlfhjy7&e=1&dl=0",
+          "tags": [
+            "utau",
+            "openutau",
+            "vccv",
+            "multipitch",
+            "multicolor",
+            "power",
+            "falsetto",
+            "glottal stops",
+            "triphones",
+            "delta",
+            "delta english",
+            "xsampa",
+            "lang:en"
+          ]
+        },
+        {
+          "id": "aida-utsx-sick",
+          "name": "CV-VC SiCK",
+          "names": {
+            "en": "CV-VC SiCK"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://mega.nz/file/uItyCKJa#QrE6EAs0lbA59uIF4Xxs2wxkPIWkURi822ouT0E5Nv4",
+          "tags": [
+            "utau",
+            "openutau",
+            "cvvc",
+            "multipitch",
+            "male",
+            "extra phonemes",
+            "english extras",
+            "lang:jp"
+          ]
+        },
+        {
+          "id": "aida-utsx-vcv-real",
+          "name": "VCV Real",
+          "names": {
+            "en": "VCV Real"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://mega.nz/file/fZk0WDSC#9WeScWRGtMDNXIXycsKoNRpGEGhj_vsfEQTfbwdkMaE",
+          "tags": [
+            "utau",
+            "openutau",
+            "vcv",
+            "multipitch",
+            "male",
+            "8 mora",
+            "breaths",
+            "lang:jp"
+          ]
+        },
+        {
+          "id": "aida-utsx-sassy",
+          "name": "CV-VC Sassy",
+          "names": {
+            "en": "CV-VC Sassy"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": null,
+          "tags": [
+            "utau",
+            "openutau",
+            "cvvc",
+            "multipitch",
+            "multicolor",
+            "power",
+            "falsetto",
+            "lang:jp"
+          ]
+        },
+        {
+          "id": "aida-utsx-fools",
+          "name": "CV-VC Phone (April Fool's bank)",
+          "names": {
+            "en": "CV-VC Phone (April Fool's bank)"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://mega.nz/file/TBUBGSxB#rIolx1X-Z2e9Qb66-rTAx6s7Y9MPSNKx4qjICzXQFlc",
+          "tags": [
+            "utau",
+            "openutau",
+            "cvvc",
+            "multipitch",
+            "kire",
+            "lang:jp"
+          ]
+        },
+        {
+          "id": "aida-utsx-vcv-complete",
+          "name": "VCV Japanese Complete",
+          "names": {
+            "en": "VCV Japanese Complete"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://mega.nz/file/uIM1iIpB#2hZjVk_mjAi4D5Lac0wuBTw8EphyER8tQe8L795_s3M",
+          "tags": [
+            "utau",
+            "openutau",
+            "vcv",
+            "multipitch",
+            "multicolor",
+            "soft",
+            "falsetto",
+            "power",
+            "extra phonemes",
+            "english extras",
+            "glottal stops",
+            "lang:jp"
+          ]
+        },
+        {
+          "id": "aida-utsx-vccv1",
+          "name": "VC-CV Eng Normal",
+          "names": {
+            "en": "VC-CV Eng Normal"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://mega.nz/file/aIVTBaQJ#KwmB4K1i4M4docgSob8nKyiubVoSlrhoQ9sMJ4vmJV0",
+          "tags": [
+            "utau",
+            "openutau",
+            "vccv",
+            "multipitch",
+            "multicolor",
+            "soft",
+            "power",
+            "falsetto",
+            "triphones",
+            "extra phonemes",
+            "czsampa",
+            "lang:en"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "alemon",
+      "name": "Alemon",
+      "names": {
+        "en": "Alemon",
+        "ja": "アレモン",
+        "zh": "柠檬君"
+      },
+      "owners": [
+        "UG"
+      ],
+      "authors": [
+        "UG",
+        "Hisaka",
+        "Vivi",
+        "KM"
+      ],
+      "homepageUrl": null,
+      "variants": [
+        {
+          "id": "alemon-diffsinger",
+          "name": "Alemon DiffSinger",
+          "names": {
+            "en": "Alemon DiffSinger",
+            "ja": "アレモンDiffSinger",
+            "zh": "柠檬君DiffSinger"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://github.com/tuskinekinase/alemon_ds",
+          "tags": [
+            "openutau",
+            "diffsinger",
+            "lang:en",
+            "lang:zh",
+            "lang:ja"
+          ]
+        },
+        {
+          "id": "alemon-cvvchn",
+          "name": "Alemon CVVCHN",
+          "names": {
+            "en": "Alemon CVVCHN",
+            "ja": "アレモンCVVCHN",
+            "zh": "柠檬君CVVCHN"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://drive.google.com/file/d/1jPd6Rxq2oY3_beavt9rCBRwrtyVbgRBl/view?usp=sharing",
+          "tags": [
+            "utau",
+            "cvvc",
+            "lang:zh"
+          ]
+        },
+        {
+          "id": "alemon-vcv-renewal",
+          "name": "Alemon VCV-Renewal",
+          "names": {
+            "en": "Alemon VCV-Renewal",
+            "ja": "アレモンVCV-Renewal",
+            "zh": "柠檬君VCV-Renewal"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://drive.google.com/file/d/1qv3JFnr_S2FE4zDI6vekU-aIzl7ITZPE/view?usp=sharing",
+          "tags": [
+            "utau",
+            "vcv",
+            "lang:ja"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aoki-lapis",
+      "name": "Aoki Lapis",
+      "names": {
+        "en": "Aoki Lapis",
+        "ja": "蒼姫ラピス"
+      },
+      "owners": [
+        "i-style Project"
+      ],
+      "authors": [
+        "Eguchi Nako (江口菜子)"
+      ],
+      "homepageUrl": "http://i-style.surpara.com/character",
+      "variants": [
+        {
+          "id": "aoki-lapis-v3",
+          "name": "Aoki Lapis",
+          "names": {
+            "en": "Aoki Lapis",
+            "ja": "蒼姫ラピス"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://www.vocaloid.com/en/products/show/v3l_aoki_lapis_en",
+          "tags": [
+            "vocaloid",
+            "female",
+            "lang:ja"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "arachne",
+      "name": "Arachne",
+      "names": {
+        "en": "Arachne"
+      },
+      "owners": [
+        "general nuisance"
+      ],
+      "authors": [
+        "general nuisance"
+      ],
+      "homepageUrl": "https://generalnuisance.info/arachne",
+      "variants": [
+        {
+          "id": "arachne-scorpion",
+          "name": "Arachne SCORPION neo",
+          "names": {
+            "en": "Arachne SCORPION neo"
+          },
+          "fileUrl": "https://www.mediafire.com/file_premium/tdd84v376ddyh0g/Arachne_-SCORPION_neo-.rar/file",
+          "downloadPageUrl": null,
+          "tags": [
+            "utau",
+            "openutau",
+            "vcv",
+            "multipitch",
+            "mature",
+            "androgynous",
+            "glottal stops",
+            "vocal fry",
+            "end breaths",
+            "start breaths",
+            "english extras",
+            "extra phonemes",
+            "power",
+            "lang:ja"
+          ]
+        },
+        {
+          "id": "arachne-recluse",
+          "name": "Arachne RECLUSE neo",
+          "names": {
+            "en": "Arachne RECLUSE neo"
+          },
+          "fileUrl": "https://www.mediafire.com/file_premium/158p1ny0lnz8e6r/Arachne_-RECLUSE_neo-.rar/file",
+          "downloadPageUrl": null,
+          "tags": [
+            "utau",
+            "openutau",
+            "vcv",
+            "multipitch",
+            "falsetto",
+            "cutesy",
+            "airy",
+            "glottal stops",
+            "vocal fry",
+            "start breaths",
+            "end breaths",
+            "vocal fry",
+            "extra phonemes",
+            "english extras",
+            "lang:ja"
+          ]
+        },
+        {
+          "id": "arachne-tarantula",
+          "name": "Arachne TARANTULA II",
+          "names": {
+            "en": "Arachne TARANTULA II"
+          },
+          "fileUrl": "https://www.mediafire.com/file_premium/pyvvrmbartge5qn/Arachne_-TARANTULA_II-.rar/file",
+          "downloadPageUrl": null,
+          "tags": [
+            "utau",
+            "openutau",
+            "vccv",
+            "multipitch",
+            "multiexpression",
+            "power",
+            "sweet",
+            "whisper",
+            "dark",
+            "czsampa",
+            "glottal stops",
+            "vocal fry",
+            "start breaths",
+            "end breaths",
+            "alt otos",
+            "extra phonemes",
+            "lang:en"
+          ]
+        },
+        {
+          "id": "arachne-widow",
+          "name": "Arachne WIDOW",
+          "names": {
+            "en": "Arachne WIDOW"
+          },
+          "fileUrl": "https://www.mediafire.com/file_premium/fl51qvld5in1tue/Arachne_-WIDOW-.rar/file",
+          "downloadPageUrl": null,
+          "tags": [
+            "utau",
+            "openutau",
+            "vcv",
+            "multipitch",
+            "mature",
+            "dark",
+            "glottal stops",
+            "vocal fry",
+            "start breaths",
+            "end breaths",
+            "english extras",
+            "extra phonemes",
+            "lang:ja"
+          ]
+        },
+        {
+          "id": "arachne-salt",
+          "name": "Arachne SALTICIDAE",
+          "names": {
+            "en": "Arachne SALTICIDAE"
+          },
+          "fileUrl": "https://www.mediafire.com/file_premium/trgwpbsrs3snikd/Arachne_-SALTICIDAE-.rar/file",
+          "downloadPageUrl": null,
+          "tags": [
+            "utau",
+            "openutau",
+            "vcv",
+            "multipitch",
+            "whisper",
+            "airy",
+            "glottal stops",
+            "vocal fry",
+            "start breaths",
+            "end breaths",
+            "english extras",
+            "extra phonemes",
+            "lang:ja"
+          ]
+        },
+        {
+          "id": "arachne-solpugid",
+          "name": "Arachne SOLPUGID",
+          "names": {
+            "en": "Arachne SOLPUGID"
+          },
+          "fileUrl": "https://www.mediafire.com/file_premium/04fhnqw9nckknju/Arachne_-SOLPUGID-.rar/file",
+          "downloadPageUrl": null,
+          "tags": [
+            "utau",
+            "openutau",
+            "vcv",
+            "multipitch",
+            "glottal stops",
+            "vocal fry",
+            "start breaths",
+            "end breaths",
+            "english extras",
+            "extra phonemes",
+            "nasal",
+            "accented",
+            "lang:ja"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "argon-shikuon",
+      "name": "Argon Shikuon",
+      "names": {
+        "en": "Argon Shikuon",
+        "ja": "紫空音アルゴン"
+      },
+      "owners": [
+        "sushii-p, Team Cipstik"
+      ],
+      "authors": [
+        "sushii-p"
+      ],
+      "homepageUrl": null,
+      "variants": [
+        {
+          "id": "argon-shikuon-flare",
+          "name": "Argon Shikuon FLARE",
+          "names": {
+            "en": "Argon Shikuon FLARE",
+            "ja": "紫空音アルゴンFLARE"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://satiresushi.wixsite.com/sushii-dump/download",
+          "tags": [
+            "lang:ja",
+            "cvvc"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "azuki-masaoka",
+      "name": "Azuki Masaoka",
+      "names": {
+        "en": "Azuki Masaoka",
+        "ja": "正岡小豆"
+      },
+      "owners": [
+        "SEGA"
+      ],
+      "authors": [
+        "Yuka Ootsubo (正岡小豆)"
+      ],
+      "homepageUrl": "https://www.vocaloid.com/en/products/show/v4l_azuki_en",
+      "variants": [
+        {
+          "id": "azuki-masaoka-v2",
+          "name": "Masaoka Azuki",
+          "names": {
+            "en": "Masaoka Azuki",
+            "ja": "正岡小豆"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://www.vocaloid.com/en/products/show/v4l_azuki_en",
+          "tags": [
+            "vocaloid",
+            "female",
+            "lang:ja"
+          ]
+        },
+        {
+          "id": "azuki-masaoka-v4",
+          "name": "Masaoka Azuki V4",
+          "names": {
+            "en": "Masaoka Azuki V4",
+            "ja": "正岡小豆 V4",
+            "zh": "AZUKI"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://www.vocaloid.com/en/products/show/v4l_azuki_en",
+          "tags": [
+            "vocaloid",
+            "female",
+            "lang:ja"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b-bunny",
+      "name": "B-BUNNY",
+      "names": {
+        "en": "B-BUNNY"
+      },
+      "owners": [
+        "GraySlate"
+      ],
+      "authors": [
+        "GraySlate"
+      ],
+      "homepageUrl": null,
+      "variants": [
+        {
+          "id": "b-bunny-cvvc",
+          "name": "MOONY",
+          "names": {
+            "en": "MOONY"
+          },
+          "fileUrl": "https://www.mediafire.com/file/jo6wgj3rkq2a3xn/B-BUNNY+JPN.zip/file",
+          "downloadPageUrl": null,
+          "tags": [
+            "utau",
+            "openutau",
+            "cvvc",
+            "female",
+            "monopitch",
+            "lang:ja"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bara-buru",
+      "name": "Bara Buru",
+      "names": {
+        "en": "Bara Buru",
+        "ja": "薔薇ブルー",
+        "zh": "Pala Pulu"
+      },
+      "owners": [
+        "Patiu"
+      ],
+      "authors": [
+        "Patiu"
+      ],
+      "homepageUrl": "https://wwwpatiu.wixsite.com/patiu/bara-buru",
+      "variants": [
+        {
+          "id": "bara-buru-anchor",
+          "name": "Bara Buru Anchor",
+          "names": {
+            "en": "Bara Buru Anchor",
+            "ja": "薔薇ブルー アンカー"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://wwwpatiu.wixsite.com/patiu/bara-buru",
+          "tags": [
+            "utau",
+            "openutau"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bennett",
+      "name": "Bennett",
+      "names": {
+        "en": "Bennett"
+      },
+      "owners": [
+        "VoCreatures"
+      ],
+      "authors": [
+        "VoCreatures"
+      ],
+      "homepageUrl": "https://vocreatures.carrd.co/#bennett",
+      "variants": [
+        {
+          "id": "bennett-arpa",
+          "name": "Bennett (ENG)",
+          "names": {
+            "en": "Bennett (ENG)"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://drive.google.com/file/d/1XktGmOibB0CeZ_gKWYlo10LdeGHZ2ooO/view?usp=drive_link",
+          "tags": [
+            "utau",
+            "openutau",
+            "multipitch",
+            "arpasing",
+            "arpabet",
+            "commercial use",
+            "personal use",
+            "lang:en",
+            "rich",
+            "androgynous"
+          ]
+        },
+        {
+          "id": "bennett-ja",
+          "name": "Bennett (JPN)",
+          "names": {
+            "en": "Bennett (JPN)"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://drive.google.com/file/d/14Eag4f79k9kLUOlOvb5sKZy-8sHxBFmQ/view?usp=drive_link",
+          "tags": [
+            "utau",
+            "openutau",
+            "multipitch",
+            "cvvc",
+            "rich",
+            "androgynous",
+            "commercial use",
+            "personal use",
+            "lang:ja"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "big-al",
+      "name": "Big Al",
+      "names": {
+        "en": "Big Al"
+      },
+      "owners": [
+        "PowerFX"
+      ],
+      "authors": [
+        "Frank Sanderson"
+      ],
+      "homepageUrl": null,
+      "variants": [
+        {
+          "id": "big-al-v2",
+          "name": "Big Al",
+          "names": {
+            "en": "Big Al"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://ec.crypton.co.jp/product/detail/33040",
+          "tags": [
+            "vocaloid",
+            "male",
+            "lang:en"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bolly-joel",
+      "name": "Bolly Joel",
+      "names": {
+        "en": "Bolly Joel"
+      },
+      "owners": [
+        "GraySlate"
+      ],
+      "authors": [
+        "GraySlate"
+      ],
+      "homepageUrl": null,
+      "variants": [
+        {
+          "id": "bolly-joel-cvvc",
+          "name": "Bolly Joel CVVC",
+          "names": {
+            "en": "Bolly Joel CVVC"
+          },
+          "fileUrl": "https://www.mediafire.com/file/p1kzuwq50zh07u0/Bolly_Joel_CVVC.zip/file",
+          "downloadPageUrl": null,
+          "tags": [
+            "utau",
+            "openutau",
+            "cvvc",
+            "animal",
+            "male",
+            "multipitch",
+            "joke"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "caseohloid",
+      "name": "CaseOh",
+      "names": {
+        "en": "CaseOh",
+        "ja": "ケース"
+      },
+      "owners": [
+        "Near"
+      ],
+      "authors": [
+        "CaseOh (RVC)",
+        "Boss (Illustrator)",
+        "Allen Void (KEI mimicing illustrator)",
+        "MothyBea (Designer)"
+      ],
+      "homepageUrl": "https://utau.fandom.com/wiki/CASE#Etymology",
+      "variants": [
+        {
+          "id": "caseohloid-classinc",
+          "name": "Classic",
+          "names": {
+            "en": "Classic"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://www.mediafire.com/file/zqqso0ogol3lt0v/CASE+(CLASSIC).zip/file",
+          "tags": [
+            "utau",
+            "vcv",
+            "multipitch"
+          ]
+        },
+        {
+          "id": "caseohloid-debut",
+          "name": "CASE (DEBUT)",
+          "names": {
+            "en": "CASE (DEBUT)"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://www.mediafire.com/file/2opvjwhzaagf8gb/CASE+(DEBUT).zip/file",
+          "tags": [
+            "utau",
+            "vcv",
+            "multipitch"
+          ]
+        },
+        {
+          "id": "caseohloid-easy-mode",
+          "name": "CASE (EASY MODE)",
+          "names": {
+            "en": "CASE (EASY MODE)"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://www.mediafire.com/file/ov0zn3e3i0nnskj/CASE+(EASY+MODE).zip/file",
+          "tags": [
+            "utau",
+            "cv",
+            "monopitch"
+          ]
+        },
+        {
+          "id": "caseohloid-native",
+          "name": "CASE (NATIVE)",
+          "names": {
+            "en": "CASE (NATIVE)"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://www.mediafire.com/file/d1ohsp7cl6acl9z/CASE+(NATIVE).zip/file",
+          "tags": [
+            "utau",
+            "arpasing",
+            "lang:en",
+            "monopitch"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cherilee",
+      "name": "Cherilee",
+      "names": {
+        "en": "Cherilee",
+        "ja": "チェリリー"
+      },
+      "owners": [
+        "GraySlate"
+      ],
+      "authors": [
+        "GraySlate"
+      ],
+      "homepageUrl": null,
+      "variants": [
+        {
+          "id": "cherilee-cvvc",
+          "name": "Cherilee CVVC",
+          "names": {
+            "en": "Cherilee CVVC"
+          },
+          "fileUrl": "https://www.mediafire.com/file/udo0p2gqx0jxy8q/Cherilee_JPN.zip/file",
+          "downloadPageUrl": null,
+          "tags": [
+            "utau",
+            "openutau",
+            "cvvc",
+            "female",
+            "multipitch",
+            "lang:ja"
+          ]
+        },
+        {
+          "id": "cherilee-eng",
+          "name": "Cherilee English",
+          "names": {
+            "en": "Cherilee English"
+          },
+          "fileUrl": "https://www.mediafire.com/file/we8kb4oemzgcdyp/Cherilee_ENG.zip/file",
+          "downloadPageUrl": null,
+          "tags": [
+            "utau",
+            "openutau",
+            "lang:en",
+            "x-sampa",
+            "multipitch",
+            "female",
+            "cvvc"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "daren",
+      "name": "Daren",
+      "names": {
+        "en": "Daren"
+      },
+      "owners": [
+        "Jorge Torres Sayavedra"
+      ],
+      "authors": [
+        "Jorge Torres Sayavedra",
+        "Rouss Black"
+      ],
+      "homepageUrl": "https://muse.ai/s/daren-official-website-lz6xuxnxlxg1nhx0/qtLJPF30VCgeX4QokKJrOWCQ2-Txy-FUXRip82KkL-Y",
+      "variants": [
+        {
+          "id": "daren-darenjpou",
+          "name": "DarenJPOU",
+          "names": {
+            "en": "DarenJPOU"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://www.mediafire.com/file/iryhtzgmhsjf4ci/DAREN_JAP_OU.zip/file",
+          "tags": [
+            "utau",
+            "openutau",
+            "cvvc",
+            "multipitch",
+            "male",
+            "free",
+            "lang:ja"
+          ]
+        },
+        {
+          "id": "daren-vocaloid-beta",
+          "name": "Daren Vocaloid Beta",
+          "names": {
+            "en": "Daren Vocaloid Beta"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://www.mediafire.com/file/aiy804dwpby5xzr/DAREN_BETA.zip/file",
+          "tags": [
+            "vocaloid",
+            "vccv",
+            "male",
+            "free",
+            "lang:es"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "daryl-murica-jones",
+      "name": "Daryl 'Murica Jones",
+      "names": {
+        "en": "Daryl 'Murica Jones"
+      },
+      "owners": [
+        "GraySlate"
+      ],
+      "authors": [
+        "GraySlate"
+      ],
+      "homepageUrl": "https://assbackwardsp.wixsite.com/utaubackwards",
+      "variants": [
+        {
+          "id": "daryl-murica-jones-eng",
+          "name": "Daryl Murica Jones GrayGlish 2.0",
+          "names": {
+            "en": "Daryl Murica Jones GrayGlish 2.0"
+          },
+          "fileUrl": "https://www.mediafire.com/file/a874tl44ax1id2h/Daryl_Murica_Jones_GG2.zip/file",
+          "downloadPageUrl": null,
+          "tags": [
+            "lang:en",
+            "x-sampa",
+            "male",
+            "cvvc",
+            "country",
+            "monopitch"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dillyloid",
+      "name": "Dillyloid",
+      "names": {
+        "en": "Dillyloid",
+        "ja": "ディリロイド",
+        "zh": "迪利洛伊德"
+      },
+      "owners": [
+        "Qe-P"
+      ],
+      "authors": [
+        "Qe-P"
+      ],
+      "homepageUrl": "https://utau.fandom.com/wiki/Dillyloid",
+      "variants": [
+        {
+          "id": "dillyloid-cvvcappendact2",
+          "name": "Dillyloid CVVC APPEND ACT2",
+          "names": {
+            "en": "Dillyloid CVVC APPEND ACT2",
+            "ja": "ディリロイド CVVC APPEND ACT2",
+            "zh": "迪利洛伊德 CVVC APPEND ACT2"
+          },
+          "fileUrl": "https://www.mediafire.com/file/u4s63mxxjc8x14s/Dillyloid_CVVC_APPEND_ACT2.zip/file",
+          "downloadPageUrl": null,
+          "tags": [
+            "utau",
+            "openutau",
+            "cvvc",
+            "monopitch",
+            "female"
+          ]
+        },
+        {
+          "id": "dillyloid-cvvcappendact1",
+          "name": "Dillyloid CVVC APPEND",
+          "names": {
+            "en": "Dillyloid CVVC APPEND",
+            "ja": "ディリロイド CVVC APPEND",
+            "zh": "迪利洛伊德 CVVC APPEND"
+          },
+          "fileUrl": "https://www.mediafire.com/file/6b60vu4naqk0vqh/kazoo.zip/file",
+          "downloadPageUrl": null,
+          "tags": [
+            "cvvc",
+            "monopitch",
+            "openutau",
+            "utau",
+            "female",
+            "deprecated"
+          ]
+        },
+        {
+          "id": "dillyloid-vcvact2",
+          "name": "Dillyloid VCV ACT2",
+          "names": {
+            "en": "Dillyloid VCV ACT2",
+            "ja": "ディリロイド VCV ACT2",
+            "zh": "迪利洛伊德 VCV ACT2"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": null,
+          "tags": [
+            "vcv",
+            "openutau",
+            "utau",
+            "deprecated"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dominic-schoepfer",
+      "name": "Dominic Schoepfer",
+      "names": {
+        "en": "Dominic Schoepfer"
+      },
+      "owners": [
+        "Adlez27"
+      ],
+      "authors": [
+        "Adlez27"
+      ],
+      "homepageUrl": "https://klad.tubs.wtf/vb/dominic/",
+      "variants": [
+        {
+          "id": "dominic-schoepfer-electric-eng",
+          "name": "Dominic ELECTRIC ENG",
+          "names": {
+            "en": "Dominic ELECTRIC ENG"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://klad.tubs.wtf/vb/dominic/electric-eng",
+          "tags": [
+            "utau",
+            "lang:en"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eseph",
+      "name": "eseph",
+      "names": {
+        "en": "eseph",
+        "ja": "エセフ"
+      },
+      "owners": [
+        "eseph-voice"
+      ],
+      "authors": [
+        "deadbyte",
+        "seram"
+      ],
+      "homepageUrl": "https://eseph-voice.carrd.co/",
+      "variants": [
+        {
+          "id": "eseph-colors-jp",
+          "name": "eseph_COLORS_jp",
+          "names": {
+            "en": "eseph_COLORS_jp"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://eseph-voice.carrd.co/",
+          "tags": [
+            "utau",
+            "openutau",
+            "male",
+            "lang:ja",
+            "vcv",
+            "cvvc",
+            "cv",
+            "multipitch",
+            "multiexpression"
+          ]
+        },
+        {
+          "id": "eseph-colors-en",
+          "name": "eseph_COLORS_en",
+          "names": {
+            "en": "eseph_COLORS_en"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://eseph-voice.carrd.co/",
+          "tags": [
+            "utau",
+            "openutau",
+            "male",
+            "lang:en",
+            "ARPAsing",
+            "ARPAbet",
+            "cvvc",
+            "multipitch",
+            "multiexpression",
+            "x-sampa"
+          ]
+        },
+        {
+          "id": "eseph-jp",
+          "name": "eseph_jp",
+          "names": {
+            "en": "eseph_jp"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://eseph-voice.carrd.co/",
+          "tags": [
+            "utau",
+            "openutau",
+            "male",
+            "lang:jp",
+            "cvvc",
+            "multipitch"
+          ]
+        },
+        {
+          "id": "eseph-en",
+          "name": "eseph_en",
+          "names": {
+            "en": "eseph_en"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://eseph-voice.carrd.co/",
+          "tags": [
+            "utau",
+            "openutau",
+            "male",
+            "cvvc",
+            "ARPAsing",
+            "x-sampa",
+            "multipitch",
+            "lang:en"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "esther",
+      "name": "Esther",
+      "names": {
+        "en": "Esther"
+      },
+      "owners": [
+        "VoCreatures"
+      ],
+      "authors": [
+        "VoCreatures"
+      ],
+      "homepageUrl": null,
+      "variants": [
+        {
+          "id": "esther-arpa",
+          "name": "Esther Arpasing English",
+          "names": {
+            "en": "Esther Arpasing English"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://drive.google.com/file/d/14kW3NIM9vzgYKZl_H98EqBopuhvuNrxm/view?usp=drive_link",
+          "tags": [
+            "utau",
+            "openutau",
+            "arpasing",
+            "arpabet",
+            "multipitch",
+            "androgynous",
+            "rich",
+            "commercial use",
+            "personal use",
+            "lang:en"
+          ]
+        },
+        {
+          "id": "esther-ja",
+          "name": "Esther CVVC Japanese",
+          "names": {
+            "en": "Esther CVVC Japanese"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://drive.google.com/file/d/1iYFiYavzdt-Oxw3CrpXJNBeM7GMimjyV/view?usp=drive_link",
+          "tags": [
+            "utau",
+            "openutau",
+            "multipitch",
+            "cvvc",
+            "androgynous",
+            "rich",
+            "commercial use",
+            "personal use",
+            "lang:ja"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "franz",
+      "name": "franz",
+      "names": {
+        "en": "franz",
+        "ja": "フランシ"
+      },
+      "owners": [
+        "Franz (@franzsworld)"
+      ],
+      "authors": [
+        "Franz (@franzsworld)"
+      ],
+      "homepageUrl": null,
+      "variants": [
+        {
+          "id": "franz-1",
+          "name": "franz",
+          "names": {
+            "en": "franz",
+            "ja": "フランシ"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://drive.google.com/file/d/1qGbFI61BG4V5j0gAfNre_JcCcRcZIqWF/view?usp=sharing",
+          "tags": [
+            "utau",
+            "male",
+            "openutau"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gackpoid",
+      "name": "Gackpoid",
+      "names": {
+        "en": "Gackpoid",
+        "ja": "がくっぽいど"
+      },
+      "owners": [
+        "INTERNET Co., Ltd"
+      ],
+      "authors": [
+        "Kamui Gakuto (神威楽斗) (GACKT)"
+      ],
+      "homepageUrl": "https://www.ssw.co.jp/products/vocal/gackpoid/index.html",
+      "variants": [
+        {
+          "id": "gackpoid-v2",
+          "name": "Gackpoid",
+          "names": {
+            "en": "Gackpoid",
+            "ja": "がくっぽいど"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://www.ssw.co.jp/products/vocal/gackpoid/index.html",
+          "tags": [
+            "vocaloid",
+            "male",
+            "lang:ja"
+          ]
+        },
+        {
+          "id": "gackpoid-v3",
+          "name": "V3 Gackpoid",
+          "names": {
+            "en": "V3 Gackpoid",
+            "ja": "V3 がくっぽいど"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://www.ssw.co.jp/products/vocal3/gackpoid/products/complete/index.html",
+          "tags": [
+            "vocaloid",
+            "male",
+            "lang:ja"
+          ]
+        },
+        {
+          "id": "gackpoid-v4",
+          "name": "V4 Gackpoid",
+          "names": {
+            "en": "V4 Gackpoid",
+            "ja": "V4 がくっぽいど"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://www.ssw.co.jp/products/vocaloid4/gackpoid/",
+          "tags": [
+            "vocaloid",
+            "male",
+            "lang:ja"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "galaco",
+      "name": "galaco",
+      "names": {
+        "en": "galaco",
+        "ja": "ギャラ子"
+      },
+      "owners": [
+        "Stardust Records"
+      ],
+      "authors": [
+        "Kou Shibasaki (柴咲コウ)"
+      ],
+      "homepageUrl": "https://piapro.jp/characters/galaco",
+      "variants": [
+        {
+          "id": "galaco-v3",
+          "name": "galaco",
+          "names": {
+            "en": "galaco",
+            "ja": "ギャラ子"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://en.wikipedia.org/wiki/Galaco",
+          "tags": [
+            "vocaloid",
+            "female",
+            "lang:ja"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gaylord",
+      "name": "GAYLORD",
+      "names": {
+        "en": "GAYLORD",
+        "ja": "ゲイロード"
+      },
+      "owners": [
+        "footlongdingledong"
+      ],
+      "authors": [
+        "footlongdingledong"
+      ],
+      "homepageUrl": null,
+      "variants": [
+        {
+          "id": "gaylord-base",
+          "name": "GAYLORD",
+          "names": {
+            "en": "GAYLORD",
+            "ja": "ゲイロード"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://drive.google.com/drive/folders/1EYDywga7w1khSi1ilawkA7siRFNfyVPm",
+          "tags": [
+            "utau",
+            "lang:en",
+            "lang:ja",
+            "c+v"
+          ]
+        },
+        {
+          "id": "gaylord-dipthong",
+          "name": "GAYLORD DIPTHONG",
+          "names": {
+            "en": "GAYLORD DIPTHONG",
+            "ja": "ゲイロード二重母音"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://drive.google.com/drive/folders/1EYDywga7w1khSi1ilawkA7siRFNfyVPm",
+          "tags": [
+            "utau",
+            "lang:en",
+            "lang:ja",
+            "cvc",
+            "c+v"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gekiyaku",
+      "name": "Gekiyaku",
+      "names": {
+        "en": "Gekiyaku",
+        "ja": "​ゲキヤク"
+      },
+      "owners": [
+        "kuzutokaze"
+      ],
+      "authors": [
+        "kurukuru2suuzi"
+      ],
+      "homepageUrl": "https://kurukuru2suuzi.wixsite.com/kuzutokaze/%E3%82%B2%E3%82%AD%E3%83%A4%E3%82%AFdl?lang=en",
+      "variants": [
+        {
+          "id": "gekiyaku-intravenous-drip",
+          "name": "Gekiyaku-Intravenous drip-",
+          "names": {
+            "en": "Gekiyaku-Intravenous drip-",
+            "ja": "ゲキヤク-点滴-"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://bowlroll.net/file/136826",
+          "tags": [
+            "utau",
+            "vcv",
+            "multipitch",
+            "kana"
+          ]
+        },
+        {
+          "id": "gekiyaku-placebo",
+          "name": "Gekiyaku-Placebo-",
+          "names": {
+            "en": "Gekiyaku-Placebo-",
+            "ja": "ゲキヤク-偽薬-"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://bowlroll.net/file/149338",
+          "tags": [
+            "utau",
+            "vcv",
+            "multipitch",
+            "kana"
+          ]
+        },
+        {
+          "id": "gekiyaku-anestesia",
+          "name": "Gekiyaku-Anestesia",
+          "names": {
+            "en": "Gekiyaku-Anestesia",
+            "ja": "ゲキヤク-麻酔-"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://bowlroll.net/file/150754",
+          "tags": [
+            "utau",
+            "vcv",
+            "multipitch",
+            "kana"
+          ]
+        },
+        {
+          "id": "gekiyaku-anxiety-mediciation",
+          "name": "Gekiyaku-Anxiety medication-",
+          "names": {
+            "en": "Gekiyaku-Anxiety medication-",
+            "ja": "ゲキヤク-不安薬-"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://bowlroll.net/file/157265",
+          "tags": [
+            "utau",
+            "vcv",
+            "multipitch",
+            "kana"
+          ]
+        },
+        {
+          "id": "gekiyaku-painkiller",
+          "name": "Gekiyaku-Painkiller-",
+          "names": {
+            "en": "Gekiyaku-Painkiller-",
+            "ja": "ゲキヤク-鎮痛剤-"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://bowlroll.net/file/181904",
+          "tags": [
+            "utau",
+            "vcv",
+            "multipitch",
+            "kana"
+          ]
+        },
+        {
+          "id": "gekiyaku-antipyretic",
+          "name": "Gekiyaku-Antipyretic-",
+          "names": {
+            "en": "Gekiyaku-Antipyretic-",
+            "ja": "ゲキヤク-解熱剤-"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://bowlroll.net/file/194663",
+          "tags": [
+            "utau",
+            "vcv",
+            "multipitch",
+            "kana"
+          ]
+        },
+        {
+          "id": "gekiyaku-disinfection",
+          "name": "Gekiyaku-Disinfection",
+          "names": {
+            "en": "Gekiyaku-Disinfection",
+            "ja": "ゲキヤク-消毒-"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://bowlroll.net/file/167026",
+          "tags": [
+            "utau",
+            "vcv",
+            "multipitch",
+            "kana"
+          ]
+        },
+        {
+          "id": "gekiyaku-aphrodisiac",
+          "name": "Gekiyaku-Aphrodisiac",
+          "names": {
+            "en": "Gekiyaku-Aphrodisiac",
+            "ja": "ゲキヤク-媚薬-"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://bowlroll.net/file/193908",
+          "tags": [
+            "utau",
+            "vcv",
+            "multipitch",
+            "kana"
+          ]
+        },
+        {
+          "id": "gekiyaku-pills",
+          "name": "Gekiyaku-Pills-",
+          "names": {
+            "en": "Gekiyaku-Pills-",
+            "ja": "ゲキヤク-丸薬-"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://bowlroll.net/file/222965",
+          "tags": [
+            "utau",
+            "vcv",
+            "multipitch",
+            "kana"
+          ]
+        },
+        {
+          "id": "gekiyaku-capsules",
+          "name": "Gekiyaku-Capsules-",
+          "names": {
+            "en": "Gekiyaku-Capsules-",
+            "ja": "ゲキヤク-カプセル剤-"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://drive.google.com/file/d/1_8heO_TmFYVy3GP8WF0FJ40SgA3gt9fj/view",
+          "tags": [
+            "utau",
+            "vcv",
+            "multipitch",
+            "kana"
+          ]
+        },
+        {
+          "id": "gekiyaku-injection",
+          "name": "Gekiyaku-Injection-",
+          "names": {
+            "en": "Gekiyaku-Injection-",
+            "ja": "ゲキヤク-注射-"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://bowlroll.net/file/140403",
+          "tags": [
+            "utau",
+            "vcv",
+            "multipitch",
+            "kana"
+          ]
+        },
+        {
+          "id": "gekiyaku-granules",
+          "name": "Gekiyaku-Granules-",
+          "names": {
+            "en": "Gekiyaku-Granules-",
+            "ja": "ゲキヤク-顆粒-"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://bowlroll.net/file/193355",
+          "tags": [
+            "utau",
+            "vcv",
+            "monopitch(?)",
+            "kana",
+            "whisper"
+          ]
+        },
+        {
+          "id": "gekiyaku-instantaneous-medication",
+          "name": "Gekiyaku-Instantaneous medication-",
+          "names": {
+            "en": "Gekiyaku-Instantaneous medication-",
+            "ja": "ゲキヤク-頓服-"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://drive.google.com/file/d/1dEcA3cWdGkQQKNque3OMKvW2IBz_h2dr/view",
+          "tags": [
+            "utau",
+            "vcv",
+            "multipitch",
+            "bundle"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hanae-masara",
+      "name": "Hanae Masara",
+      "names": {
+        "en": "Hanae Masara",
+        "ja": "花絵マサラ"
+      },
+      "owners": [
+        "GraySlate"
+      ],
+      "authors": [
+        "GraySlate"
+      ],
+      "homepageUrl": null,
+      "variants": [
+        {
+          "id": "hanae-masara-cvvc",
+          "name": "Hanae Masara CVVC Japanese",
+          "names": {
+            "en": "Hanae Masara CVVC Japanese",
+            "ja": "花絵マサラ VCV"
+          },
+          "fileUrl": "https://www.mediafire.com/file/tp25rhh2uyiwep2/Hanae_Masara_CVVC.zip/file",
+          "downloadPageUrl": null,
+          "tags": [
+            "utau",
+            "openutau",
+            "cvvc",
+            "lang:ja",
+            "female",
+            "monopitch"
+          ]
+        },
+        {
+          "id": "hanae-masara-eng",
+          "name": "Hanae Masara English",
+          "names": {
+            "en": "Hanae Masara English",
+            "ja": "花絵マサラ ENG"
+          },
+          "fileUrl": "https://www.mediafire.com/file/isqmuar1632jtdg/Hanae_Masara_ENG.zip/file",
+          "downloadPageUrl": null,
+          "tags": [
+            "utau",
+            "openutau",
+            "bipitch",
+            "female",
+            "cvvc",
+            "lang:en",
+            "x-sampa"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hareff-linohai",
+      "name": "Hareff Linohai",
+      "names": {
+        "en": "Hareff Linohai"
+      },
+      "owners": [
+        "GraySlate"
+      ],
+      "authors": [
+        "GraySlate"
+      ],
+      "homepageUrl": null,
+      "variants": [
+        {
+          "id": "hareff-linohai-vcv",
+          "name": "Hareff Linohai VCV",
+          "names": {
+            "en": "Hareff Linohai VCV"
+          },
+          "fileUrl": "https://www.mediafire.com/file/anmwgw3rrnw7f42/Hareff_Linohai_VCV.zip/file",
+          "downloadPageUrl": null,
+          "tags": [
+            "utau",
+            "openutau",
+            "vcv",
+            "female",
+            "multipitch",
+            "lang:ja"
+          ]
+        },
+        {
+          "id": "hareff-linohai-eng",
+          "name": "Hareff Linohai English",
+          "names": {
+            "en": "Hareff Linohai English"
+          },
+          "fileUrl": "https://www.mediafire.com/file/apxn5altz8s11hb/Hareff_Linohai_GG2.zip/file",
+          "downloadPageUrl": null,
+          "tags": [
+            "utau",
+            "openutau",
+            "lang:en",
+            "cvvc",
+            "x-sampa",
+            "multipitch",
+            "female"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hatsune-miku",
+      "name": "Hatsune Miku",
+      "names": {
+        "en": "Hatsune Miku",
+        "ja": "初音ミク",
+        "zh": "初音未来"
+      },
+      "owners": [
+        "Crypton Future Media, INC."
+      ],
+      "authors": [
+        "Crypton Future Media, INC."
+      ],
+      "homepageUrl": "https://piapro.net/",
+      "variants": [
+        {
+          "id": "hatsune-miku-v4-chinese",
+          "name": "HATSUNE MIKU V4 CHINESE",
+          "names": {
+            "en": "HATSUNE MIKU V4 CHINESE",
+            "ja": "初音ミク V4 CHINESE",
+            "zh": "初音未来 V4 CHINESE"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": null,
+          "tags": [
+            "vocaloid"
+          ]
+        },
+        {
+          "id": "hatsune-miku-v4x",
+          "name": "HATSUNE MIKU V4X",
+          "names": {
+            "en": "HATSUNE MIKU V4X",
+            "ja": "初音ミク V4X",
+            "zh": "初音未来 V4X"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": null,
+          "tags": [
+            "vocaloid"
+          ]
+        },
+        {
+          "id": "hatsune-miku-v4x-english",
+          "name": "HATSUNE MIKU V4X ENGLISH",
+          "names": {
+            "en": "HATSUNE MIKU V4X ENGLISH",
+            "ja": "初音ミク V4X ENGLISH",
+            "zh": "初音未来 V4X ENGLISH"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": null,
+          "tags": [
+            "vocaloid"
+          ]
+        },
+        {
+          "id": "hatsune-miku-v3",
+          "name": "HATSUNE MIKU V3",
+          "names": {
+            "en": "HATSUNE MIKU V3",
+            "ja": "初音ミク V3",
+            "zh": "初音未来 V3"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": null,
+          "tags": [
+            "vocaloid"
+          ]
+        },
+        {
+          "id": "hatsune-miku-v3-english",
+          "name": "HATSUNE MIKU V3 ENGLISH",
+          "names": {
+            "en": "HATSUNE MIKU V3 ENGLISH",
+            "ja": "初音ミク V3 ENGLISH",
+            "zh": "初音未来 V3 ENGLISH"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": null,
+          "tags": [
+            "vocaloid"
+          ]
+        },
+        {
+          "id": "hatsune-miku-append",
+          "name": "HATSUNE MIKU Append",
+          "names": {
+            "en": "HATSUNE MIKU Append",
+            "ja": "初音ミク Append",
+            "zh": "初音未来 Append"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": null,
+          "tags": [
+            "vocaloid"
+          ]
+        },
+        {
+          "id": "hatsune-miku-vocaloid2",
+          "name": "VOCALOID2 HATSUNE MIKU",
+          "names": {
+            "en": "VOCALOID2 HATSUNE MIKU",
+            "ja": "VOCALOID2 初音ミク",
+            "zh": "VOCALOID2 初音未来"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": null,
+          "tags": [
+            "vocaloid"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hayate-nori-masara",
+      "name": "Hayate Nori Masara",
+      "names": {
+        "en": "Hayate Nori Masara",
+        "ja": "颯儀マサラ"
+      },
+      "owners": [
+        "GraySlate"
+      ],
+      "authors": [
+        "GraySlate"
+      ],
+      "homepageUrl": null,
+      "variants": [
+        {
+          "id": "hayate-nori-masara-vcv",
+          "name": "Hayate Nori Masara VCV",
+          "names": {
+            "en": "Hayate Nori Masara VCV",
+            "ja": "颯儀マサラ VCV"
+          },
+          "fileUrl": "https://www.mediafire.com/file/4v9uprthli3wef4/Hayate_Nori_Masara_VCV.zip/file",
+          "downloadPageUrl": null,
+          "tags": [
+            "utau",
+            "openutau",
+            "vcv",
+            "lang:ja",
+            "male",
+            "bipitch"
+          ]
+        },
+        {
+          "id": "hayate-nori-masara-eng",
+          "name": "Hayate Nori Masara English",
+          "names": {
+            "en": "Hayate Nori Masara English",
+            "ja": "颯儀マサラ ENG"
+          },
+          "fileUrl": "https://www.mediafire.com/file/ge45um9jseeb6sr/Hayate_Nori_Masara_GG2.zip/file",
+          "downloadPageUrl": null,
+          "tags": [
+            "utau",
+            "openutau",
+            "bipitch",
+            "male",
+            "cvvc",
+            "lang:en",
+            "x-sampa"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hikaru-ye",
+      "name": "Hikaru Ye",
+      "names": {
+        "en": "Hikaru Ye",
+        "ja": "緋歌留　夜",
+        "zh": "緋歌留 夜"
+      },
+      "owners": [
+        "XiaoyeP"
+      ],
+      "authors": [
+        "XiaoyeP"
+      ],
+      "homepageUrl": "https://voskey.icalo.net/@HikaruYe",
+      "variants": [
+        {
+          "id": "hikaru-ye-jacv",
+          "name": "Hikaru Ye (Japanese CV)",
+          "names": {
+            "en": "Hikaru Ye (Japanese CV)",
+            "ja": "緋歌留　夜（日本語 CV）",
+            "zh": "绯歌留 夜（日语 CV）"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://bowlroll.net/file/329057",
+          "tags": [
+            "male",
+            "utau",
+            "monopitch",
+            "lang:ja",
+            "CV",
+            "furry"
+          ]
+        },
+        {
+          "id": "hikaru-ye-javcv",
+          "name": "Hikaru Ye (Japanese VCV)",
+          "names": {
+            "en": "Hikaru Ye (Japanese VCV)",
+            "ja": "緋歌留　夜（日本語 VCV）",
+            "zh": "绯歌留 夜（日语 VCV）"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://bowlroll.net/file/354841",
+          "tags": [
+            "male",
+            "utau",
+            "openutau",
+            "monopitch",
+            "lang:ja",
+            "VCV",
+            "furry"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hinaya-nurune",
+      "name": "Hinaya Nurune",
+      "names": {
+        "en": "Hinaya Nurune",
+        "ja": "ひなやぬる音"
+      },
+      "owners": [
+        "GraySlate"
+      ],
+      "authors": [
+        "GraySlate"
+      ],
+      "homepageUrl": "https://assbackwardsp.wixsite.com/utaubackwards",
+      "variants": [
+        {
+          "id": "hinaya-nurune-vcv",
+          "name": "Hinaya Nurune CVVC",
+          "names": {
+            "en": "Hinaya Nurune CVVC",
+            "ja": "ひなやぬる音 CVVC"
+          },
+          "fileUrl": "http://www.mediafire.com/file/mj2k9ylyb4uau40/Hinaya_Nurune_CVVC.zip/file",
+          "downloadPageUrl": null,
+          "tags": [
+            "utau",
+            "lang:ja",
+            "male",
+            "x-sampa",
+            "cvvc"
+          ]
+        },
+        {
+          "id": "hinaya-nurune-eng",
+          "name": "Hinaya Nurune GrayGlish",
+          "names": {
+            "en": "Hinaya Nurune GrayGlish",
+            "ja": "ひなやぬる音 GrayGlish"
+          },
+          "fileUrl": "https://www.mediafire.com/file/95x29bwabzc3bdh/Hinaya_Nurune_ENG.zip/file",
+          "downloadPageUrl": null,
+          "tags": [
+            "utau",
+            "lang:en",
+            "cvvc",
+            "male",
+            "x-sampa"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hiro-sw",
+      "name": "Hiro",
+      "names": {
+        "en": "Hiro",
+        "ja": "ヒロ"
+      },
+      "owners": [
+        "Salem Wasteland"
+      ],
+      "authors": [
+        "Salem Wasteland"
+      ],
+      "homepageUrl": "https://utau.felinewasteland.com/vb/hiro",
+      "variants": [
+        {
+          "id": "hiro-sw-redux",
+          "name": "HIRO Redux",
+          "names": {
+            "en": "HIRO Redux",
+            "ja": "ヒロ・レーダックス"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://drive.google.com/file/d/1kX-7I9E2yQmh9CCXR53_GRgys-QjoXS8/view?usp=sharing",
+          "tags": [
+            "utau",
+            "openutau",
+            "cvvc",
+            "romaji encoded",
+            "kana aliased",
+            "romaji aliased",
+            "multiexpression",
+            "soft",
+            "monopitch",
+            "lang:ja"
+          ]
+        },
+        {
+          "id": "hiro-sw-eng",
+          "name": "HIRO English",
+          "names": {
+            "en": "HIRO English",
+            "ja": "ヒロ・英語"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://drive.google.com/file/d/1kX-7I9E2yQmh9CCXR53_GRgys-QjoXS8/view?usp=sharing",
+          "tags": [
+            "utau",
+            "openutau",
+            "cvvc",
+            "xsampa",
+            "cutesy",
+            "monopitch",
+            "ask commercial",
+            "personal use",
+            "lang:en"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hiyama-kiyoteru",
+      "name": "Hiyama Kiyoteru",
+      "names": {
+        "en": "Hiyama Kiyoteru",
+        "ja": "氷山キヨテル"
+      },
+      "owners": [
+        "AH-Software"
+      ],
+      "authors": [
+        "Hiyama Kiyoshi (比山貴咏史)"
+      ],
+      "homepageUrl": "https://www.ah-soft.com/vocaloid/kiyoteru_v2/index.html",
+      "variants": [
+        {
+          "id": "hiyama-kiyoteru-v2",
+          "name": "Hiyama Kiyoteru",
+          "names": {
+            "en": "Hiyama Kiyoteru",
+            "ja": "氷山キヨテル"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://www.ah-soft.com/vocaloid/kiyoteru_v2/index.html",
+          "tags": [
+            "vocaloid",
+            "male",
+            "lang:ja"
+          ]
+        },
+        {
+          "id": "hiyama-kiyoteru-v4",
+          "name": "Hiyama Kiyoteru V4",
+          "names": {
+            "en": "Hiyama Kiyoteru V4",
+            "ja": "氷山キヨテル V4"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://www3.big.or.jp/~kiyo/",
+          "tags": [
+            "vocaloid",
+            "male",
+            "lang:ja"
+          ]
+        },
+        {
+          "id": "hiyama-kiyoteru-sv",
+          "name": "Synthesizer V 2 AI Hiyama Kiyoteru",
+          "names": {
+            "en": "Synthesizer V 2 AI Hiyama Kiyoteru",
+            "ja": "Synthesizer V 2 AI 氷山キヨテル"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://www.ah-soft.com/synth-v/kiyoteru2/",
+          "tags": [
+            "sv",
+            "male",
+            "lang:ja",
+            "lang:en"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hye-ji",
+      "name": "Hye-Ji",
+      "names": {
+        "en": "Hye-Ji"
+      },
+      "owners": [
+        "GraySlate"
+      ],
+      "authors": [
+        "GraySlate"
+      ],
+      "homepageUrl": "https://assbackwardsp.wixsite.com/utaubackwards",
+      "variants": [
+        {
+          "id": "hye-ji-cvvc",
+          "name": "Hye-Ji CVVC Korean",
+          "names": {
+            "en": "Hye-Ji CVVC Korean"
+          },
+          "fileUrl": "https://www.mediafire.com/file/deic4bmdg45sw0v/Hye-Ji_KOR_ACT_2.zip/file",
+          "downloadPageUrl": null,
+          "tags": [
+            "utau",
+            "lang:ko",
+            "male",
+            "korean",
+            "bipitch",
+            "cvvc"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ichiko-honda",
+      "name": "Ichiko Honda",
+      "names": {
+        "en": "Ichiko Honda",
+        "ja": "一子本田"
+      },
+      "owners": [
+        "GraySlate"
+      ],
+      "authors": [
+        "GraySlate"
+      ],
+      "homepageUrl": null,
+      "variants": [
+        {
+          "id": "ichiko-honda-cvvc",
+          "name": "Ichirou Honda CVVC",
+          "names": {
+            "en": "Ichirou Honda CVVC",
+            "ja": "一郎本田 CVVC"
+          },
+          "fileUrl": "https://www.mediafire.com/file/wembel0kcatz0su/Ichiko_Honda_CVVC_Japanese.zip/file",
+          "downloadPageUrl": null,
+          "tags": [
+            "utau",
+            "openutau",
+            "cvvc",
+            "female",
+            "bipitch",
+            "lang:ja"
+          ]
+        },
+        {
+          "id": "ichiko-honda-eng",
+          "name": "Ichiko Honda English",
+          "names": {
+            "en": "Ichiko Honda English",
+            "ja": "一子本田 ENG"
+          },
+          "fileUrl": "https://www.mediafire.com/file/8wt5r1yktnuek8y/Ichiko_Honda_CVVC_English.zip/file",
+          "downloadPageUrl": null,
+          "tags": [
+            "utau",
+            "openutau",
+            "lang:en",
+            "x-sampa",
+            "bipitch",
+            "female",
+            "cvvc"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ichirou-honda",
+      "name": "Ichirou Honda",
+      "names": {
+        "en": "Ichirou Honda",
+        "ja": "一郎本田"
+      },
+      "owners": [
+        "GraySlate"
+      ],
+      "authors": [
+        "GraySlate"
+      ],
+      "homepageUrl": null,
+      "variants": [
+        {
+          "id": "ichirou-honda-cvvc",
+          "name": "Ichirou Honda CVVC",
+          "names": {
+            "en": "Ichirou Honda CVVC",
+            "ja": "一郎本田 CVVC"
+          },
+          "fileUrl": "https://www.mediafire.com/file/wembel0kcatz0su/Ichiko_Honda_CVVC_Japanese.zip/file",
+          "downloadPageUrl": null,
+          "tags": [
+            "utau",
+            "openutau",
+            "cvvc",
+            "male",
+            "bipitch",
+            "lang:ja"
+          ]
+        },
+        {
+          "id": "ichirou-honda-eng",
+          "name": "Ichirou Honda English",
+          "names": {
+            "en": "Ichirou Honda English",
+            "ja": "一郎本田 ENG"
+          },
+          "fileUrl": "https://www.mediafire.com/file/wembel0kcatz0su/Ichiko_Honda_CVVC_Japanese.zip/file",
+          "downloadPageUrl": null,
+          "tags": [
+            "utau",
+            "openutau",
+            "lang:en",
+            "x-sampa",
+            "bipitch",
+            "male",
+            "cvvc"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ilari",
+      "name": "Ilari",
+      "names": {
+        "en": "Ilari"
+      },
+      "owners": [
+        "GraySlate"
+      ],
+      "authors": [
+        "GraySlate"
+      ],
+      "homepageUrl": null,
+      "variants": [
+        {
+          "id": "ilari-multiex",
+          "name": "Ilari MultiExpression",
+          "names": {
+            "en": "Ilari MultiExpression"
+          },
+          "fileUrl": "https://www.mediafire.com/file/kr4651f0bcwagx8/Ilari_Multiexpression.zip/file",
+          "downloadPageUrl": null,
+          "tags": [
+            "utau",
+            "openutau",
+            "cvc",
+            "male",
+            "multipitch",
+            "lang:ru"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ji-hye",
+      "name": "Ji-Hye",
+      "names": {
+        "en": "Ji-Hye"
+      },
+      "owners": [
+        "GraySlate"
+      ],
+      "authors": [
+        "GraySlate"
+      ],
+      "homepageUrl": "https://assbackwardsp.wixsite.com/utaubackwards/home",
+      "variants": [
+        {
+          "id": "ji-hye-cvvc",
+          "name": "Ji-Hye CVVC Korean",
+          "names": {
+            "en": "Ji-Hye CVVC Korean"
+          },
+          "fileUrl": "https://www.mediafire.com/file/f244ye2j0gy1vpf/Ji-Hye_KOR_ACT_2.zip/file",
+          "downloadPageUrl": null,
+          "tags": [
+            "utau",
+            "lang:ko",
+            "female",
+            "korean",
+            "bipitch",
+            "cvvc"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jihehong",
+      "name": "Jihehong",
+      "names": {
+        "en": "Jihehong",
+        "zh": "霁何虹"
+      },
+      "owners": [
+        "里哀Ria"
+      ],
+      "authors": [
+        "里哀Ria"
+      ],
+      "homepageUrl": null,
+      "variants": [
+        {
+          "id": "jihehong-diffsinger",
+          "name": "Jihehong DiffSinger",
+          "names": {
+            "en": "Jihehong DiffSinger",
+            "zh": "霁何虹 DiffSinger"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://www.123pan.com/s/dDu9jv-BRcQH.html",
+          "tags": [
+            "diffsinger",
+            "lang:zh"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "joule",
+      "name": "Joule",
+      "names": {
+        "en": "Joule"
+      },
+      "owners": [
+        "CoolJoule"
+      ],
+      "authors": [
+        "CoolJoule"
+      ],
+      "homepageUrl": null,
+      "variants": [
+        {
+          "id": "joule-english-cvvc",
+          "name": "Joule English X-SAMPA CVVC beta",
+          "names": {
+            "en": "Joule English X-SAMPA CVVC beta"
+          },
+          "fileUrl": "https://github.com/CoolJoule/Joule-EN-CVVC-beta/releases/download/2025.05.02/Joule-EN-CVVC-beta.zip",
+          "downloadPageUrl": "https://github.com/CoolJoule/Joule-EN-CVVC-beta",
+          "tags": [
+            "lang:en",
+            "utau",
+            "x-sampa"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kaai-yuki",
+      "name": "Kaai Yuki",
+      "names": {
+        "en": "Kaai Yuki",
+        "ja": "愛ユキ"
+      },
+      "owners": [
+        "AH-Software"
+      ],
+      "authors": [
+        "Unknown Voice Provider"
+      ],
+      "homepageUrl": "https://www.ah-soft.com/vocaloid/yuki_v2/index.html",
+      "variants": [
+        {
+          "id": "kaai-yuki-v2",
+          "name": "Kaai Yuki",
+          "names": {
+            "en": "Kaai Yuki",
+            "ja": "愛ユキ"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://www.ah-soft.com/vocaloid/yuki_v2/index.html",
+          "tags": [
+            "vocaloid",
+            "female",
+            "lang:ja"
+          ]
+        },
+        {
+          "id": "kaai-yuki-v4",
+          "name": "Kaai Yuki V4",
+          "names": {
+            "en": "Kaai Yuki V4",
+            "ja": "愛ユキ V4"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://www.ah-soft.com/vocaloid/yuki/",
+          "tags": [
+            "vocaloid",
+            "female",
+            "lang:ja"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kagamine-len",
+      "name": "Kagamine Len",
+      "names": {
+        "en": "Kagamine Len",
+        "ja": "鏡音レン",
+        "zh": "鏡音連"
+      },
+      "owners": [
+        "Crypton Future Media"
+      ],
+      "authors": [
+        "Asami Shimoda (下田麻美)"
+      ],
+      "homepageUrl": "https://ec.crypton.co.jp/pages/prod/virtualsinger/cv02",
+      "variants": [
+        {
+          "id": "kagamine-len-v2",
+          "name": "Kagamine Len",
+          "names": {
+            "en": "Kagamine Len",
+            "ja": "鏡音レン",
+            "zh": "鏡音連"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://ec.crypton.co.jp/pages/prod/virtualsinger/cv02",
+          "tags": [
+            "vocaloid",
+            "male",
+            "lang:ja"
+          ]
+        },
+        {
+          "id": "kagamine-len-append",
+          "name": "Kagamine Len Append",
+          "names": {
+            "en": "Kagamine Len Append",
+            "ja": "鏡音レン Append"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://ec.crypton.co.jp/pages/prod/virtualsinger/cv02a",
+          "tags": [
+            "vocaloid",
+            "male",
+            "lang:ja"
+          ]
+        },
+        {
+          "id": "kagamine-len-v4x",
+          "name": "Kagamine Len V4X",
+          "names": {
+            "en": "Kagamine Len V4X",
+            "ja": "鏡音レン V4X"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://ec.crypton.co.jp/pages/prod/virtualsinger/rinlenv4x",
+          "tags": [
+            "vocaloid",
+            "male",
+            "lang:ja"
+          ]
+        },
+        {
+          "id": "kagamine-len-nt",
+          "name": "Kagamine Len NT",
+          "names": {
+            "en": "Kagamine Len NT",
+            "ja": "鏡音レン NT"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://sonicwire.com/product/virtualsinger/special/rinlennt",
+          "tags": [
+            "piapro",
+            "male",
+            "lang:ja"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kagamine-rin",
+      "name": "Kagamine Rin",
+      "names": {
+        "en": "Kagamine Rin",
+        "ja": "鏡音リン",
+        "zh": "鏡音鈴"
+      },
+      "owners": [
+        "Crypton Future Media"
+      ],
+      "authors": [
+        "Asami Shimoda (下田麻美)"
+      ],
+      "homepageUrl": "https://ec.crypton.co.jp/pages/prod/virtualsinger/cv02",
+      "variants": [
+        {
+          "id": "kagamine-rin-v2",
+          "name": "Kagamine Rin",
+          "names": {
+            "en": "Kagamine Rin",
+            "ja": "鏡音リン",
+            "zh": "鏡音鈴"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://ec.crypton.co.jp/pages/prod/virtualsinger/cv02",
+          "tags": [
+            "vocaloid",
+            "female",
+            "lang:ja"
+          ]
+        },
+        {
+          "id": "kagamine-rin-append",
+          "name": "Kagamine Rin Append",
+          "names": {
+            "en": "Kagamine Rin Append",
+            "ja": "鏡音リン Append"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://ec.crypton.co.jp/pages/prod/virtualsinger/cv02a",
+          "tags": [
+            "vocaloid",
+            "female",
+            "lang:ja"
+          ]
+        },
+        {
+          "id": "kagamine-rin-v4x",
+          "name": "Kagamine Rin V4X",
+          "names": {
+            "en": "Kagamine Rin V4X",
+            "ja": "鏡音リン V4X"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://ec.crypton.co.jp/pages/prod/virtualsinger/rinlenv4x",
+          "tags": [
+            "vocaloid",
+            "female",
+            "lang:ja"
+          ]
+        },
+        {
+          "id": "kagamine-rin-nt",
+          "name": "Kagamine Rin NT",
+          "names": {
+            "en": "Kagamine Rin NT",
+            "ja": "鏡音リン NT"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://sonicwire.com/product/virtualsinger/special/rinlennt",
+          "tags": [
+            "vocaloid",
+            "female",
+            "lang:ja",
+            "piapro"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kagyakune-souma",
+      "name": "Kagyakune Souma",
+      "names": {
+        "en": "Kagyakune Souma",
+        "ja": "加虐音颯真"
+      },
+      "owners": [
+        "GraySlate"
+      ],
+      "authors": [
+        "GraySlate"
+      ],
+      "homepageUrl": null,
+      "variants": [
+        {
+          "id": "kagyakune-souma-vcv",
+          "name": "Kagyakune Souma VCV",
+          "names": {
+            "en": "Kagyakune Souma VCV",
+            "ja": "加虐音颯真 VCV"
+          },
+          "fileUrl": "https://www.mediafire.com/file/9gbs6eixavfqbm1/Kagyakune_Souma_VCV.zip/file",
+          "downloadPageUrl": null,
+          "tags": [
+            "utau",
+            "openutau",
+            "vcv",
+            "male",
+            "multipitch",
+            "lang:ja"
+          ]
+        },
+        {
+          "id": "kagyakune-souma-eng",
+          "name": "Kagyakune Souma English",
+          "names": {
+            "en": "Kagyakune Souma English",
+            "ja": "加虐音颯真 ENG"
+          },
+          "fileUrl": "https://www.mediafire.com/file/q3zmm6a8jrh2jpi/Kagyakune_Souma_GG2.zip/file",
+          "downloadPageUrl": null,
+          "tags": [
+            "utau",
+            "openutau",
+            "lang:en",
+            "cvvc",
+            "x-sampa",
+            "multipitch",
+            "male"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kaito",
+      "name": "KAITO",
+      "names": {
+        "en": "KAITO",
+        "ja": "KAITO"
+      },
+      "owners": [
+        "Crypton Future Medua"
+      ],
+      "authors": [
+        "Naoto Fuuga"
+      ],
+      "homepageUrl": null,
+      "variants": [
+        {
+          "id": "kaito-v1",
+          "name": "KAITO",
+          "names": {
+            "en": "KAITO",
+            "ja": "KAITO"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://ec.crypton.co.jp/product/detail/27720",
+          "tags": [
+            "vocaloid",
+            "male",
+            "lang:ja"
+          ]
+        },
+        {
+          "id": "kaito-v3",
+          "name": "KAITO V3",
+          "names": {
+            "en": "KAITO V3"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://ec.crypton.co.jp/pages/prod/virtualsinger/kaitov33",
+          "tags": [
+            "vocaloid",
+            "male",
+            "lang:ja"
+          ]
+        },
+        {
+          "id": "kaito-v3-english",
+          "name": "KAITO V3 English",
+          "names": {
+            "en": "KAITO V3 English"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://ec.crypton.co.jp/pages/prod/virtualsinger/kaitov3",
+          "tags": [
+            "vocaloid",
+            "lang: en",
+            "male"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kasane-teto",
+      "name": "Kasane Teto",
+      "names": {
+        "en": "Kasane Teto",
+        "ja": "重音テト",
+        "zh": "重音Teto"
+      },
+      "owners": [
+        "TWINDRILL"
+      ],
+      "authors": [
+        "小山乃舞世 (Oyamano Mayo)",
+        "線 (Sen)"
+      ],
+      "homepageUrl": "https://kasaneteto.jp/utau/",
+      "variants": [
+        {
+          "id": "kasane-teto-openutau",
+          "name": "OpenUTAU Japanese library set",
+          "names": {
+            "en": "OpenUTAU Japanese library set",
+            "ja": "OpenUTAU用日本語統合ライブラリー"
+          },
+          "fileUrl": "https://kasaneteto.jp/ongendl/index.cgi/extra/TETO-OUset240323.zip",
+          "downloadPageUrl": null,
+          "tags": [
+            "utau",
+            "lang:ja",
+            "bundle"
+          ]
+        },
+        {
+          "id": "kasane-teto-standard",
+          "name": "Standard voice",
+          "names": {
+            "en": "Standard voice",
+            "ja": "通常音源 ライブラリー"
+          },
+          "fileUrl": "https://kasaneteto.jp/ongendl/index.cgi/tandoku/TETO-tandoku-100619.zip",
+          "downloadPageUrl": null,
+          "tags": [
+            "utau",
+            "lang:ja"
+          ]
+        },
+        {
+          "id": "kasane-teto-whisper",
+          "name": "Whisper voice",
+          "names": {
+            "en": "Whisper voice",
+            "ja": "囁き音源 ライブラリー"
+          },
+          "fileUrl": "https://kasaneteto.jp/ongendl/index.cgi/extra/TETO-sasayakitan-100925.zip",
+          "downloadPageUrl": null,
+          "tags": [
+            "utau",
+            "lang:ja"
+          ]
+        },
+        {
+          "id": "kasane-teto-extra-voice",
+          "name": "Extra voice",
+          "names": {
+            "en": "Extra voice",
+            "ja": "エクストラライブラリー"
+          },
+          "fileUrl": "https://kasaneteto.jp/ongendl/index.cgi/extra/TETO-extra-100619.zip",
+          "downloadPageUrl": null,
+          "tags": [
+            "utau",
+            "lang:ja",
+            "extras"
+          ]
+        },
+        {
+          "id": "kasane-teto-rikimi",
+          "name": "RIKIMI voice",
+          "names": {
+            "en": "RIKIMI voice",
+            "ja": "力み音源ライブラリー"
+          },
+          "fileUrl": "https://kasaneteto.jp/ongendl/index.cgi/extra/TETO-rikimitan-120930.zip",
+          "downloadPageUrl": null,
+          "tags": [
+            "utau",
+            "lang:ja"
+          ]
+        },
+        {
+          "id": "kasane-teto-sakebi",
+          "name": "SAKEBI voice",
+          "names": {
+            "en": "SAKEBI voice",
+            "ja": "叫び音源ライブラリー"
+          },
+          "fileUrl": "https://kasaneteto.jp/ongendl/index.cgi/extra/TETO-sakebi-120930.zip",
+          "downloadPageUrl": null,
+          "tags": []
+        },
+        {
+          "id": "kasane-teto-weak",
+          "name": "Weak voice",
+          "names": {
+            "en": "Weak voice",
+            "ja": "弱音源ライブラリー"
+          },
+          "fileUrl": "https://kasaneteto.jp/ongendl/index.cgi/extra/TETO-jakuongen210725.zip",
+          "downloadPageUrl": null,
+          "tags": [
+            "utau",
+            "lang:ja"
+          ]
+        },
+        {
+          "id": "kasane-teto-edge",
+          "name": "Edge voice",
+          "names": {
+            "en": "Edge voice",
+            "ja": "エッジ音源ライブラリー"
+          },
+          "fileUrl": "https://kasaneteto.jp/ongendl/index.cgi/extra/TETO-edgeongen211010.zip",
+          "downloadPageUrl": null,
+          "tags": [
+            "utau",
+            "lang:ja"
+          ]
+        },
+        {
+          "id": "kasane-teto-smooth",
+          "name": "滑らか音源ライブラリー",
+          "names": {
+            "en": "滑らか音源ライブラリー",
+            "ja": "滑らか音源ライブラリー"
+          },
+          "fileUrl": "https://kasaneteto.jp/ongendl/index.cgi/extra/TETO-namerakaongen211125.zip",
+          "downloadPageUrl": null,
+          "tags": [
+            "utau",
+            "lang:ja"
+          ]
+        },
+        {
+          "id": "kasane-teto-english",
+          "name": "English voice",
+          "names": {
+            "en": "English voice",
+            "ja": "英語音源ライブラリー"
+          },
+          "fileUrl": "https://kasaneteto.jp/ongendl/index.cgi/english/TETO-English-150401.zip",
+          "downloadPageUrl": null,
+          "tags": [
+            "utau",
+            "lang:en"
+          ]
+        },
+        {
+          "id": "kasane-teto-csev",
+          "name": "Continuous Sound Experimental Version (DeepL)",
+          "names": {
+            "en": "Continuous Sound Experimental Version (DeepL)",
+            "ja": "連続音実験版"
+          },
+          "fileUrl": "https://kasaneteto.jp/ongendl/index.cgi/past/TETO-renzokubeta-091020.zip",
+          "downloadPageUrl": null,
+          "tags": [
+            "utau",
+            "lang:ja",
+            "deprecated"
+          ]
+        },
+        {
+          "id": "kasane-teto-nl",
+          "name": "New Lite (DeepL)",
+          "names": {
+            "en": "New Lite (DeepL)",
+            "ja": "新Lite"
+          },
+          "fileUrl": "https://kasaneteto.jp/ongendl/index.cgi/past/TETOLite081222.zip",
+          "downloadPageUrl": null,
+          "tags": [
+            "utau",
+            "lang:ja",
+            "deprecated"
+          ]
+        },
+        {
+          "id": "kasane-teto-2r6",
+          "name": "2R6",
+          "names": {
+            "en": "2R6",
+            "ja": "2R6"
+          },
+          "fileUrl": "https://kasaneteto.jp/ongendl/index.cgi/past/tetovoice-2R6.zip",
+          "downloadPageUrl": null,
+          "tags": [
+            "utau",
+            "lang:ja",
+            "deprecated"
+          ]
+        },
+        {
+          "id": "kasane-teto-20080731",
+          "name": "Ameya Adjustment Version 20080731",
+          "names": {
+            "en": "Ameya Adjustment Version 20080731",
+            "ja": "飴屋調整版20080731"
+          },
+          "fileUrl": "https://kasaneteto.jp/ongendl/index.cgi/past/TETO-ameya-20080731.zip",
+          "downloadPageUrl": null,
+          "tags": []
+        },
+        {
+          "id": "kasane-teto-asmr",
+          "name": "ASMR",
+          "names": {
+            "en": "ASMR",
+            "ja": "ASMR"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://drive.google.com/file/d/1YgipQAQsvhdxYVlwe69o1g-4BJPAtVUX/view?usp=sharing",
+          "tags": [
+            "utau",
+            "lang:ja"
+          ]
+        },
+        {
+          "id": "kasane-teto-deepvocal",
+          "name": "DeepVocal",
+          "names": {
+            "en": "DeepVocal"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://drive.google.com/file/d/16usEAswhu919SvktXi56s9DofkdTrtyx/view?usp=sharing",
+          "tags": [
+            "utau",
+            "lang:ja",
+            "unofficial"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "katsu",
+      "name": "Katsu",
+      "names": {
+        "en": "Katsu",
+        "ja": "カツ"
+      },
+      "owners": [
+        "Salem Wasteland"
+      ],
+      "authors": [
+        "Salem Wasteland"
+      ],
+      "homepageUrl": "https://utau.felinewasteland.com/vb/katsu",
+      "variants": [
+        {
+          "id": "katsu-multiex",
+          "name": "KATSU MultiEX",
+          "names": {
+            "en": "KATSU MultiEX",
+            "ja": "カツ・マルチ・エクス"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://drive.google.com/file/d/1ckCsKdYtn-4B8pIXqluh06RrBov0fMM8/view?usp=sharing",
+          "tags": [
+            "utau",
+            "openutau",
+            "cvvc",
+            "multipitch",
+            "multiexpression",
+            "power",
+            "soft",
+            "falsetto",
+            "kana aliases",
+            "katakana aliases",
+            "romaji encoded",
+            "male",
+            "extra phonemes",
+            "lang:ja",
+            "baritone"
+          ]
+        },
+        {
+          "id": "katsu-en",
+          "name": "KATSU English",
+          "names": {
+            "en": "KATSU English",
+            "ja": "カツ・英語"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://drive.google.com/file/d/14y5tpvEmjBTwmZhY5KEG5S8ZmA70H2k_/view?usp=sharing",
+          "tags": [
+            "utau",
+            "openutau",
+            "cvvc",
+            "xsampa",
+            "multipitch",
+            "strong",
+            "power",
+            "male",
+            "glottal stops",
+            "lang:en",
+            "baritone"
+          ]
+        },
+        {
+          "id": "katsu-pm-ja",
+          "name": "KATSU Postmortem (JP)",
+          "names": {
+            "en": "KATSU Postmortem (JP)",
+            "ja": "カツ・ポストモーテム"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://drive.google.com/file/d/1BDtdDAejtRWYjfwHE-8oMz9L7GqGRLR7/view?usp=sharing",
+          "tags": [
+            "utau",
+            "openutau",
+            "cvvc",
+            "monopitch",
+            "romaji encoded",
+            "hirigana aliases",
+            "screamo",
+            "extra phonemes",
+            "lang:ja",
+            "male",
+            "growl",
+            "baritone"
+          ]
+        },
+        {
+          "id": "katsu-pm-en",
+          "name": "KATSU Postmortem (EN)",
+          "names": {
+            "en": "KATSU Postmortem (EN)",
+            "ja": "カツ・ポストモーテム"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://drive.google.com/file/d/1Um9t2Xakbfo6Rnk7vKQkO4aqZCkHuNHh/view?usp=sharing",
+          "tags": [
+            "utau",
+            "openutau",
+            "cvvc",
+            "xsampa",
+            "monopitch",
+            "growl",
+            "male",
+            "lang:en",
+            "baritone"
+          ]
+        },
+        {
+          "id": "katsu-lone-ja",
+          "name": "KATSU Lonestar (JP)",
+          "names": {
+            "en": "KATSU Lonestar (JP)",
+            "ja": "カツ・ローンスター"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://mega.nz/file/AAxTTDaS#rX3G4tmn8-jbnJVvqf6Tpqw6mJx8rw8ysy15hWlMs94",
+          "tags": [
+            "utau",
+            "openutau",
+            "cvvc",
+            "accented",
+            "country",
+            "romagi encoded",
+            "kana aliases",
+            "katakana aliases",
+            "lang:ja",
+            "multipitch",
+            "male",
+            "baritone"
+          ]
+        },
+        {
+          "id": "katsu-tokip",
+          "name": "KATSU Toki Pona (β)",
+          "names": {
+            "en": "KATSU Toki Pona (β)",
+            "ja": "カツ・トキポナ"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://drive.google.com/file/d/1lan7APjkjft953CX9oMOW4rsXiyS7LZh/view?usp=sharing",
+          "tags": [
+            "utau",
+            "openutau",
+            "vcv-cvvc",
+            "vcv",
+            "cvvc",
+            "monopitch",
+            "xsampa",
+            "toki pona",
+            "male",
+            "baritone"
+          ]
+        },
+        {
+          "id": "katsu-simple",
+          "name": "KATSU Simple",
+          "names": {
+            "en": "KATSU Simple",
+            "ja": "カツ・シンプル"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://mega.nz/file/hNAXEaAD#a4Wx6n7pKYMqTuPlVmt9gJhHV2o7x40YmuZx4dHF0qc",
+          "tags": [
+            "utau",
+            "openutau",
+            "cv-vcv",
+            "cv",
+            "vcv",
+            "monopitch",
+            "kana encoded",
+            "kana aliases",
+            "katakana encoded",
+            "katakana aliases",
+            "lang:ja",
+            "male",
+            "baritone"
+          ]
+        },
+        {
+          "id": "katsu-reborn",
+          "name": "KATSU Reborn",
+          "names": {
+            "en": "KATSU Reborn",
+            "ja": "カツ・レボーン"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://mega.nz/file/0EghjQrQ#X20TmxhpgvMbjCvJ1ENVs3oB1NCMBO1IbJWSebFR3IA",
+          "tags": [
+            "utau",
+            "openutau",
+            "vcv",
+            "multiexpression",
+            "solid",
+            "growl",
+            "falsetto",
+            "multipitch",
+            "romaji encoded",
+            "kana aliases",
+            "katakana aliases",
+            "male",
+            "lang:ja",
+            "baritone"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kazehiki",
+      "name": "kazehiki",
+      "names": {
+        "en": "kazehiki",
+        "ja": "カゼヒキ"
+      },
+      "owners": [
+        "kuzutokaze"
+      ],
+      "authors": [
+        "kurukuru2suuzi"
+      ],
+      "homepageUrl": "https://kurukuru2suuzi.wixsite.com/kuzutokaze/%E3%82%AB%E3%82%BC%E3%83%92%E3%82%ADdl?lang=en",
+      "variants": [
+        {
+          "id": "kazehiki-basic",
+          "name": "kazehiki",
+          "names": {
+            "en": "kazehiki",
+            "ja": "​カゼヒキ"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://bowlroll.net/file/100267",
+          "tags": [
+            "utau",
+            "vcv",
+            "monopitch",
+            "kana"
+          ]
+        },
+        {
+          "id": "kazehiki-tablets",
+          "name": "kazehiki-tablets-",
+          "names": {
+            "en": "kazehiki-tablets-",
+            "ja": "カゼヒキ-錠剤-"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://bowlroll.net/file/100268",
+          "tags": [
+            "utau",
+            "vcv",
+            "monopitch",
+            "kana"
+          ]
+        },
+        {
+          "id": "kazehiki-capsules",
+          "name": "Kazehiki-capsules-",
+          "names": {
+            "en": "Kazehiki-capsules-",
+            "ja": "カゼヒキ-カプセル剤-"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://bowlroll.net/file/121780",
+          "tags": [
+            "utau",
+            "vcv",
+            "monopitch",
+            "kana"
+          ]
+        },
+        {
+          "id": "kazehiki-injection",
+          "name": "Kazehiki-injection-",
+          "names": {
+            "en": "Kazehiki-injection-",
+            "ja": "カゼヒキ-注射-"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://bowlroll.net/file/158096",
+          "tags": [
+            "utau",
+            "vcv",
+            "monopitch",
+            "kana"
+          ]
+        },
+        {
+          "id": "kazehiki-anesthesia",
+          "name": "Kazehiki-anesthesia-",
+          "names": {
+            "en": "Kazehiki-anesthesia-",
+            "ja": "カゼヒキ-麻酔-"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://bowlroll.net/file/158738",
+          "tags": [
+            "utau",
+            "vcv",
+            "monopitch",
+            "kana"
+          ]
+        },
+        {
+          "id": "kazehiki-painkiller",
+          "name": "Kazehiki-painkiller-",
+          "names": {
+            "en": "Kazehiki-painkiller-",
+            "ja": "カゼヒキ-鎮痛剤-"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://bowlroll.net/file/181905",
+          "tags": [
+            "utau",
+            "multipitch",
+            "vcv",
+            "kana"
+          ]
+        },
+        {
+          "id": "kazehiki-placebo",
+          "name": "Kazehiki-placebo-",
+          "names": {
+            "en": "Kazehiki-placebo-",
+            "ja": "カゼヒキ-偽薬-"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://bowlroll.net/file/206583",
+          "tags": [
+            "utau",
+            "vcv",
+            "multipitch",
+            "kana"
+          ]
+        },
+        {
+          "id": "kazehiki-drip",
+          "name": "Kazehiki-drip-",
+          "names": {
+            "en": "Kazehiki-drip-",
+            "ja": "カゼヒキ-点滴-"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://bowlroll.net/file/212915",
+          "tags": [
+            "utau",
+            "vcv",
+            "multipitch",
+            "kana"
+          ]
+        },
+        {
+          "id": "kazehiki-liquid-medicine",
+          "name": "Kazehiki-Liquid Medicine-",
+          "names": {
+            "en": "Kazehiki-Liquid Medicine-",
+            "ja": "カゼヒキ-水薬-"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://bowlroll.net/file/244169",
+          "tags": [
+            "utau",
+            "vcv",
+            "monopitch",
+            "kana"
+          ]
+        },
+        {
+          "id": "kazehiki-aprodisiac",
+          "name": "Kazehiki-Aphrodisiac-",
+          "names": {
+            "en": "Kazehiki-Aphrodisiac-",
+            "ja": "カゼヒキ-媚薬-"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://bowlroll.net/file/223097",
+          "tags": [
+            "utau",
+            "vcv",
+            "monopitch",
+            "kana"
+          ]
+        },
+        {
+          "id": "kazehiki-sleeping-pills",
+          "name": "Kazehiki-Sleeping Pills-",
+          "names": {
+            "en": "Kazehiki-Sleeping Pills-",
+            "ja": "カゼヒキ-眠剤-"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://bowlroll.net/file/297220",
+          "tags": [
+            "utau",
+            "vcv",
+            "monopitch",
+            "kana"
+          ]
+        },
+        {
+          "id": "kazehiki-chinese-medicine",
+          "name": "Kazehiki-chinese medicine-",
+          "names": {
+            "en": "Kazehiki-chinese medicine-",
+            "ja": "カゼヒキ-漢方-"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://bowlroll.net/file/342070",
+          "tags": [
+            "utau",
+            "vcv",
+            "monopitch",
+            "kana",
+            "lang:ja"
+          ]
+        },
+        {
+          "id": "kazehiki-granules",
+          "name": "Kazehiki-granules-",
+          "names": {
+            "en": "Kazehiki-granules-",
+            "ja": "カゼヒキ-顆粒-"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://bowlroll.net/file/192604",
+          "tags": [
+            "utau",
+            "vcv",
+            "kana",
+            "whisper vb"
+          ]
+        },
+        {
+          "id": "kazehiki-lozenges",
+          "name": "Kazehiki-lozenges-",
+          "names": {
+            "en": "Kazehiki-lozenges-",
+            "ja": "カゼヒキ-トローチ-"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://bowlroll.net/file/164172",
+          "tags": [
+            "utau",
+            "cvvc",
+            "multipitch",
+            "kana"
+          ]
+        },
+        {
+          "id": "kazehiki-powder-medicine-revisit",
+          "name": "Kazehiki-powder medicine-【revisit】",
+          "names": {
+            "en": "Kazehiki-powder medicine-【revisit】",
+            "ja": "カゼヒキ-粉薬【再診】"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://bowlroll.net/file/142697",
+          "tags": [
+            "utau",
+            "cv",
+            "monopitch",
+            "kana"
+          ]
+        },
+        {
+          "id": "kazehiki-english",
+          "name": "Kazehiki-English-",
+          "names": {
+            "en": "Kazehiki-English-",
+            "ja": "カゼヒキ-English-"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://bowlroll.net/file/139483",
+          "tags": [
+            "utau",
+            "vccv english",
+            "monopitch",
+            "lang:en"
+          ]
+        },
+        {
+          "id": "kazehiki-medicine-box",
+          "name": "Kazehiki-medicine box-",
+          "names": {
+            "en": "Kazehiki-medicine box-",
+            "ja": "カゼヒキ-薬箱-"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://drive.google.com/file/d/1R5EcP6PHhHkFTb0qTB-DwGK8Y7xX1wsC/view",
+          "tags": [
+            "utau",
+            "bundle",
+            "multipitch",
+            "vcv"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kenne-matsu",
+      "name": "Kenne Matsu",
+      "names": {
+        "en": "Kenne Matsu",
+        "ja": "謙音まつ"
+      },
+      "owners": [
+        "kana. べ！"
+      ],
+      "authors": [
+        "kana. べ！"
+      ],
+      "homepageUrl": "https://vocadb.net/Ar/194478",
+      "variants": [
+        {
+          "id": "kenne-matsu-cvvc",
+          "name": "Kenne Matsu CVVC",
+          "names": {
+            "en": "Kenne Matsu CVVC",
+            "ja": "謙音まつ CVVC"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://bowlroll.net/file/358379",
+          "tags": [
+            "CVVC"
+          ]
+        },
+        {
+          "id": "kenne-matsu-cvvc-alt",
+          "name": "Kenne Matsu CVVC (ALT)",
+          "names": {
+            "en": "Kenne Matsu CVVC (ALT)",
+            "ja": "謙音まつ CVVC (ALT)"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://bowlroll.net/file/358381",
+          "tags": [
+            "CVVC"
+          ]
+        },
+        {
+          "id": "kenne-matsu-cv-eng",
+          "name": "Kenne Matsu C+V ENG",
+          "names": {
+            "en": "Kenne Matsu C+V ENG",
+            "ja": "謙音まつ C+V ENG"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://bowlroll.net/file/359477",
+          "tags": [
+            "C+V ENG"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kikyuune-aiko",
+      "name": "Kikyuune Aiko",
+      "names": {
+        "en": "Kikyuune Aiko",
+        "ja": "気球音アイコ"
+      },
+      "owners": [
+        "Studio VOXYZ"
+      ],
+      "authors": [
+        "MystSaphyr"
+      ],
+      "homepageUrl": "https://studiovo.xyz/voices/kikyuune-aiko/",
+      "variants": [
+        {
+          "id": "kikyuune-aiko-slipstream-vcv-jp",
+          "name": "Slipstream VCV JP",
+          "names": {
+            "en": "Slipstream VCV JP"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://drive.google.com/file/d/1K76dyvDYZYhr0W0dOsElS2K__ymRL0qX/view?usp=drive_link",
+          "tags": [
+            "utau",
+            "lang:ja",
+            "vcv"
+          ]
+        },
+        {
+          "id": "kikyuune-aiko-rockloud-cvvc-en",
+          "name": "RockLoud CVVC EN",
+          "names": {
+            "en": "RockLoud CVVC EN"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://drive.google.com/file/d/17zV9aAt3si9X33544xCvQ2Iutk-DopLk/view?usp=sharing",
+          "tags": [
+            "utau",
+            "lang:en",
+            "cvvc"
+          ]
+        },
+        {
+          "id": "kikyuune-aiko-rockloud-cvvc-jp",
+          "name": "RockLoud CVVC JP",
+          "names": {
+            "en": "RockLoud CVVC JP"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://drive.google.com/file/d/1qtHO1YaANGYq-IqdZLB9oE1IRA0fPGKv/view?usp=sharing",
+          "tags": [
+            "utau",
+            "lang:ja",
+            "cvvc"
+          ]
+        },
+        {
+          "id": "kikyuune-aiko-balladsoft-cv-vv-jp",
+          "name": "BalladSoft CV-VV JP",
+          "names": {
+            "en": "BalladSoft CV-VV JP"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://drive.google.com/file/d/1GxFmPADGbrwmH1-5zeG03juGR_qqyoEF/view?usp=sharing",
+          "tags": [
+            "utau",
+            "lang:ja",
+            "cv-vv",
+            "cv",
+            "soft"
+          ]
+        },
+        {
+          "id": "kikyuune-aiko-rockloud-cv-vv-jp",
+          "name": "RockLoud CV-VV JP",
+          "names": {
+            "en": "RockLoud CV-VV JP"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://drive.google.com/file/d/1BNiOmhtHMCwNvcE6IBPeXI8ujJJpUp56/view?usp=sharing",
+          "tags": [
+            "utau",
+            "lang:ja",
+            "cv-vv",
+            "cv"
+          ]
+        },
+        {
+          "id": "kikyuune-aiko-rockloud-cv-jp",
+          "name": "RockLoud CV JP",
+          "names": {
+            "en": "RockLoud CV JP"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://drive.google.com/file/d/1U9oyZy_0O_gVPK3iBY52qXhPym-3irBX/view?usp=sharing",
+          "tags": [
+            "utau",
+            "lang:ja",
+            "cv"
+          ]
+        },
+        {
+          "id": "kikyuune-aiko-soft-append-cv-jp",
+          "name": "SOFT Append CV JP",
+          "names": {
+            "en": "SOFT Append CV JP"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://drive.google.com/file/d/1J_JhXEmoJT_BNLTys5S3AmRyUubJFatd/view?usp=sharing",
+          "tags": [
+            "utau",
+            "lang:ja",
+            "cv",
+            "soft"
+          ]
+        },
+        {
+          "id": "kikyuune-aiko-act3-cv-jp-en",
+          "name": "ACT3 CV JP+EN",
+          "names": {
+            "en": "ACT3 CV JP+EN"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://drive.google.com/file/d/1Apit-LZh5pwJfNsmCwfRdupB0UtU4xSw/view?usp=sharing",
+          "tags": [
+            "utau",
+            "lang:ja",
+            "lang:en",
+            "cv"
+          ]
+        },
+        {
+          "id": "kikyuune-aiko-act2-cv-jp-en",
+          "name": "ACT2 CV JP+EN",
+          "names": {
+            "en": "ACT2 CV JP+EN"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://drive.google.com/file/d/1yOiuUxNwohsSq1V2aY0Mc2rvVEStjNay/view?usp=sharing",
+          "tags": [
+            "utau",
+            "lang:ja",
+            "lang:en",
+            "cv"
+          ]
+        },
+        {
+          "id": "kikyuune-aiko-act1-revival-cv-jp",
+          "name": "ACT1 「Revival」CV JP",
+          "names": {
+            "en": "ACT1 「Revival」CV JP"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://drive.google.com/file/d/1yOiuUxNwohsSq1V2aY0Mc2rvVEStjNay/view?usp=sharing",
+          "tags": [
+            "utau",
+            "lang:ja",
+            "cv"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kyoumishii",
+      "name": "Kyoumishii",
+      "names": {
+        "en": "Kyoumishii"
+      },
+      "owners": [
+        "Team Brapa",
+        "Spaceyxuu"
+      ],
+      "authors": [
+        "Spaceyxuu"
+      ],
+      "homepageUrl": "https://www.teambrapa.com.br/kyoumishii#voicebanks",
+      "variants": [
+        {
+          "id": "kyoumishii-beta",
+          "name": "Kyoumishii Beta",
+          "names": {
+            "en": "Kyoumishii Beta"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://www.teambrapa.com.br/beta",
+          "tags": [
+            "diffsinger",
+            "openutau",
+            "lang:pt",
+            "lang:en",
+            "lang:ja",
+            "lang:es",
+            "male"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lem-shapeshifter",
+      "name": "Lem Shapeshifter",
+      "names": {
+        "en": "Lem Shapeshifter",
+        "ja": "澪夢レム"
+      },
+      "owners": [
+        "wik_wav"
+      ],
+      "authors": [
+        "wik_wav"
+      ],
+      "homepageUrl": "https://wik-wav.neocities.org/Lem",
+      "variants": [
+        {
+          "id": "lem-shapeshifter-v4-phascogale",
+          "name": "Lem V4 Phascogale",
+          "names": {
+            "en": "Lem V4 Phascogale",
+            "ja": "澪夢レムV4★ファスコガーレ"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://bowlroll.net/file/343690",
+          "tags": [
+            "utau",
+            "cvvc",
+            "lang:ja"
+          ]
+        },
+        {
+          "id": "lem-shapeshifter-v4-quoll",
+          "name": "Lem V4 Quoll",
+          "names": {
+            "en": "Lem V4 Quoll",
+            "ja": "澪夢レムV4★フクロネコ"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://bowlroll.net/file/343688",
+          "tags": [
+            "utau",
+            "cvvc",
+            "lang:ja"
+          ]
+        },
+        {
+          "id": "lem-shapeshifter-v4-civet",
+          "name": "Lem V4 Civet",
+          "names": {
+            "en": "Lem V4 Civet",
+            "ja": "澪夢レムV4★シベット"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://bowlroll.net/file/342053",
+          "tags": [
+            "utau",
+            "cvvc",
+            "lang:ja"
+          ]
+        },
+        {
+          "id": "lem-shapeshifter-vccv-mongoose",
+          "name": "Lem VCCV / CVVC Mongoose",
+          "names": {
+            "en": "Lem VCCV / CVVC Mongoose",
+            "ja": "澪夢レムCVVC★マングース"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://wik-wav.neocities.org/lem-voicebank-downloads",
+          "tags": [
+            "utau",
+            "vccv",
+            "cvvc",
+            "lang:en",
+            "lang:ja"
+          ]
+        },
+        {
+          "id": "lem-shapeshifter-v3-weasel",
+          "name": "Lem V3 weasel",
+          "names": {
+            "en": "Lem V3 weasel",
+            "ja": "澪夢レムV3★イイズナ"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://wik-wav.neocities.org/lem-voicebank-downloads",
+          "tags": [
+            "utau",
+            "cvvc",
+            "vcv",
+            "lang:ja"
+          ]
+        },
+        {
+          "id": "lem-shapeshifter-diffsinger-marten",
+          "name": "Lem Diffsinger Marten",
+          "names": {
+            "en": "Lem Diffsinger Marten",
+            "ja": "澪夢レムDS★テン"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://wik-wav.neocities.org/lem-voicebank-downloads",
+          "tags": [
+            "diffsinger",
+            "lang:en",
+            "lang:ja",
+            "lang:pl"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "leon-vocaloid",
+      "name": "LEON",
+      "names": {
+        "en": "LEON",
+        "ja": "レオン"
+      },
+      "owners": [
+        "ZERO-G"
+      ],
+      "authors": [
+        "Unknown Voice Provider"
+      ],
+      "homepageUrl": null,
+      "variants": [
+        {
+          "id": "leon-vocaloid-v1",
+          "name": "LEON",
+          "names": {
+            "en": "LEON",
+            "ja": "レオン"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://ec.crypton.co.jp/product/detail/24910",
+          "tags": [
+            "vocaloid",
+            "male",
+            "lang:en"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lewis-wendelken",
+      "name": "Lewis Wendelken",
+      "names": {
+        "en": "Lewis Wendelken"
+      },
+      "owners": [
+        "GraySlate"
+      ],
+      "authors": [
+        "GraySlate"
+      ],
+      "homepageUrl": null,
+      "variants": [
+        {
+          "id": "lewis-wendelken-vcv",
+          "name": "Lewis Wendelken VCV",
+          "names": {
+            "en": "Lewis Wendelken VCV"
+          },
+          "fileUrl": "https://www.mediafire.com/file/39pzd09hiqdqjtx/Lewis_Wendelken_VCV.zip/file",
+          "downloadPageUrl": null,
+          "tags": [
+            "utau",
+            "openutau",
+            "vcv",
+            "male",
+            "monopitch",
+            "lang:ja"
+          ]
+        },
+        {
+          "id": "lewis-wendelken-eng",
+          "name": "Lewis Wendelken English",
+          "names": {
+            "en": "Lewis Wendelken English"
+          },
+          "fileUrl": "https://www.mediafire.com/file/xfyssiwzfruejol/Lewis_Wendelken_GG2.zip/file",
+          "downloadPageUrl": null,
+          "tags": [
+            "utau",
+            "openutau",
+            "lang:en",
+            "cvvc",
+            "x-sampa",
+            "male",
+            "monopitch"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lily-vocaloid",
+      "name": "Lily",
+      "names": {
+        "en": "Lily",
+        "ja": "リリィ"
+      },
+      "owners": [
+        "Anim.o.v.e"
+      ],
+      "authors": [
+        "Masuda Yuri (益田祐里)"
+      ],
+      "homepageUrl": null,
+      "variants": [
+        {
+          "id": "lily-vocaloid-v2",
+          "name": "Lily",
+          "names": {
+            "en": "Lily",
+            "ja": "リリィ"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://animove.jp/lily/index.html",
+          "tags": [
+            "vocaloid",
+            "female",
+            "lang:ja"
+          ]
+        },
+        {
+          "id": "lily-vocaloid-v3",
+          "name": "V3 Lily",
+          "names": {
+            "en": "V3 Lily",
+            "ja": "V3 リリィ"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://animove.jp/lily/index.html",
+          "tags": [
+            "vocaloid",
+            "female",
+            "lang:ja"
+          ]
+        },
+        {
+          "id": "lily-vocaloid-v3-native",
+          "name": "Lily V3 (Native)",
+          "names": {
+            "en": "Lily V3 (Native)",
+            "ja": "V3 リリィ (Native)"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://animove.jp/lily/index.html",
+          "tags": [
+            "vocaloid",
+            "female",
+            "lang:ja"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lingyuan-yousa",
+      "name": "Lingyuan Yousa",
+      "names": {
+        "en": "Lingyuan Yousa",
+        "zh": "泠鸢yousa"
+      },
+      "owners": [
+        "泠鸢yousa"
+      ],
+      "authors": [
+        "泠鸢yousa"
+      ],
+      "homepageUrl": "https://github.com/yousa-ling-official-production",
+      "variants": [
+        {
+          "id": "lingyuan-yousa-diffsinger-1-5-2",
+          "name": "Lingyuan Yousa DiffSinger 1.5.2",
+          "names": {
+            "en": "Lingyuan Yousa DiffSinger 1.5.2",
+            "zh": "泠鸢yousa DiffSinger 1.5.2"
+          },
+          "fileUrl": "https://github.com/yousa-ling-official-production/yousa-ling-diffsinger-v1/releases/download/v1.5.2/yousaV1.52.zip",
+          "downloadPageUrl": "https://github.com/yousa-ling-official-production/yousa-ling-diffsinger-v1/releases/tag/v1.5.2",
+          "tags": [
+            "diffsinger",
+            "lang:zh"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "linli",
+      "name": "Linli",
+      "names": {
+        "en": "Linli",
+        "zh": "霖漓"
+      },
+      "owners": [
+        "人衣大人"
+      ],
+      "authors": [
+        "人衣大人"
+      ],
+      "homepageUrl": null,
+      "variants": [
+        {
+          "id": "linli-diffsinger",
+          "name": "Linli DiffSinger",
+          "names": {
+            "en": "Linli DiffSinger",
+            "zh": "霖漓 DiffSinger"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://www.123pan.com/s/dDu9jv-fRcQH.html",
+          "tags": [
+            "diffsinger",
+            "lang:zh"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "liu-xuanzhuan",
+      "name": "Liu Xuanzhuan",
+      "names": {
+        "en": "Liu Xuanzhuan",
+        "zh": "刘旋转"
+      },
+      "owners": [
+        "GraySlate"
+      ],
+      "authors": [
+        "GraySlate"
+      ],
+      "homepageUrl": "https://assbackwardsp.wixsite.com/utaubackwards",
+      "variants": [
+        {
+          "id": "liu-xuanzhuan-chn",
+          "name": "Liu Xuanzhuan (Mandarin Chinese)",
+          "names": {
+            "en": "Liu Xuanzhuan (Mandarin Chinese)",
+            "zh": "刘旋转 (中文)"
+          },
+          "fileUrl": "https://www.mediafire.com/file/reh894oetd8kgm0/Liu_Xuanzhuan_CVVC_Chinese.zip/file",
+          "downloadPageUrl": null,
+          "tags": [
+            "lang:zh",
+            "utau",
+            "female",
+            "cvvc",
+            "bipitch",
+            "mandarin"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lola-vocaloid",
+      "name": "LOLA",
+      "names": {
+        "en": "LOLA",
+        "ja": "ローラ"
+      },
+      "owners": [
+        "ZERO-G"
+      ],
+      "authors": [
+        "Unknown Voice Provider"
+      ],
+      "homepageUrl": null,
+      "variants": [
+        {
+          "id": "lola-vocaloid-v1",
+          "name": "LOLA",
+          "names": {
+            "en": "LOLA",
+            "ja": "ローラ"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://ec.crypton.co.jp/product/detail/24920",
+          "tags": [
+            "vocaloid",
+            "female",
+            "lang:en"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "longwei",
+      "name": "LongWei",
+      "names": {
+        "en": "LongWei",
+        "ja": "龙伟【ロンウェイ】",
+        "zh": "龙伟"
+      },
+      "owners": [
+        "deadbyte"
+      ],
+      "authors": [
+        "deadbyte"
+      ],
+      "homepageUrl": "https://lw-winery.carrd.co/",
+      "variants": [
+        {
+          "id": "longwei-symphonia-english",
+          "name": "LW_Symphonia_en",
+          "names": {
+            "en": "LW_Symphonia_en"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://lw-winery.carrd.co/#lw-symphonia-en",
+          "tags": [
+            "utau",
+            "openutau",
+            "male",
+            "lang:en",
+            "x-sampa",
+            "multipitch"
+          ]
+        },
+        {
+          "id": "longwei-symphonia-japanese",
+          "name": "LW_Symphonia_ja",
+          "names": {
+            "en": "LW_Symphonia_ja"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://lw-winery.carrd.co/#lw-symphonia-ja",
+          "tags": [
+            "utau",
+            "openutau",
+            "male",
+            "lang:ja",
+            "vcv",
+            "cvvc",
+            "cv",
+            "multipitch"
+          ]
+        },
+        {
+          "id": "longwei-symphonia-spanish",
+          "name": "LW_Symphonia_es",
+          "names": {
+            "en": "LW_Symphonia_es"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://lw-winery.carrd.co/#lw-symphonia-es",
+          "tags": [
+            "utau",
+            "openutau",
+            "male",
+            "lang:es",
+            "vccv",
+            "njokis",
+            "multipitch"
+          ]
+        },
+        {
+          "id": "longwei-symphonia-chinese",
+          "name": "LW_Symphonia_zh",
+          "names": {
+            "en": "LW_Symphonia_zh"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://lw-winery.carrd.co/#lw-symphonia-zh",
+          "tags": [
+            "utau",
+            "openutau",
+            "male",
+            "lang:zh",
+            "vccv",
+            "sanyinfa",
+            "multipitch"
+          ]
+        },
+        {
+          "id": "longwei-legacy",
+          "name": "LW_Legacy",
+          "names": {
+            "en": "LW_Legacy"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://lw-winery.carrd.co/#lw-legacy",
+          "tags": [
+            "utau",
+            "openutau",
+            "male",
+            "lang:ja",
+            "lang:en",
+            "lang:es",
+            "cvvc",
+            "multipitch",
+            "multiexpression"
+          ]
+        },
+        {
+          "id": "longwei-symphonia-klingon",
+          "name": "LW_Symphonia_tlh",
+          "names": {
+            "en": "LW_Symphonia_tlh"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://lw-winery.carrd.co/#lw-symphonia-tlh",
+          "tags": [
+            "utau",
+            "openutau",
+            "male",
+            "lang:tlh",
+            "cvvc",
+            "multipitch",
+            "joke"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lu-li",
+      "name": "Lu Li",
+      "names": {
+        "en": "Lu Li",
+        "zh": "露黎"
+      },
+      "owners": [
+        "雲晚灵"
+      ],
+      "authors": [
+        "雲晚灵"
+      ],
+      "homepageUrl": null,
+      "variants": [
+        {
+          "id": "lu-li-diffsinger",
+          "name": "Lu Li DiffSinger",
+          "names": {
+            "en": "Lu Li DiffSinger",
+            "zh": "露黎 DiffSinger"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://www.123912.com/s/dDu9jv-KevEH",
+          "tags": [
+            "diffsinger",
+            "lang:zh",
+            "lang:en",
+            "lang:ja"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "maru-ware-mokuba",
+      "name": "Maru-ware Mokuba",
+      "names": {
+        "en": "Maru-ware Mokuba",
+        "ja": "モクバ マルウェア"
+      },
+      "owners": [
+        "Project: Fatal Override"
+      ],
+      "authors": [
+        "PrimaLotte05",
+        "Salmosquid",
+        "Meatbug1812",
+        "yelo"
+      ],
+      "homepageUrl": "https://projectfataloverride404.carrd.co/",
+      "variants": [
+        {
+          "id": "maru-ware-mokuba-cvvc",
+          "name": "Maru-ware Mokuba JP CVVC",
+          "names": {
+            "en": "Maru-ware Mokuba JP CVVC"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://bowlroll.net/file/360153",
+          "tags": [
+            "lang:jp",
+            "utau",
+            "cvvc"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "masago-miura",
+      "name": "Masago Miura",
+      "names": {
+        "en": "Masago Miura",
+        "ja": "真砂三浦"
+      },
+      "owners": [
+        "GraySlate"
+      ],
+      "authors": [
+        "GraySlate"
+      ],
+      "homepageUrl": null,
+      "variants": [
+        {
+          "id": "masago-miura-cv",
+          "name": "Masago Miura CV",
+          "names": {
+            "en": "Masago Miura CV",
+            "ja": "真砂三浦 CV"
+          },
+          "fileUrl": "https://www.mediafire.com/file/pnoctckrsljdsjg/Masago_Miura_VIKURA.zip/file",
+          "downloadPageUrl": null,
+          "tags": [
+            "utau",
+            "openutau",
+            "cv",
+            "female",
+            "monopitch",
+            "lang:ja",
+            "screamo"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "matcha-kobayashi",
+      "name": "Matcha Kobauashi",
+      "names": {
+        "en": "Matcha Kobauashi",
+        "ja": "小林抹茶"
+      },
+      "owners": [
+        "SEGA"
+      ],
+      "authors": [
+        "Ayaka Oohashi (大橋彩香)"
+      ],
+      "homepageUrl": "https://www.vocaloid.com/en/products/show/v4l_matcha_en",
+      "variants": [
+        {
+          "id": "matcha-kobayashi-v2",
+          "name": "Matcha Kobayashi",
+          "names": {
+            "en": "Matcha Kobayashi",
+            "ja": "小林抹茶"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://www.vocaloid.com/en/products/show/v4l_matcha_en",
+          "tags": [
+            "vocaloid",
+            "female",
+            "lang:ja"
+          ]
+        },
+        {
+          "id": "matcha-kobayashi-v4",
+          "name": "MATCHA",
+          "names": {
+            "en": "MATCHA",
+            "ja": "小林抹茶 V4"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://www.vocaloid.com/en/products/show/v4l_matcha_en",
+          "tags": [
+            "vocaloid",
+            "female",
+            "lang:ja"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mayu-vocaloid",
+      "name": "MAYU",
+      "names": {
+        "en": "MAYU",
+        "ja": "マユ"
+      },
+      "owners": [
+        "EXIT TUNES"
+      ],
+      "authors": [
+        "Mayumi Morinaga (森永真由美)"
+      ],
+      "homepageUrl": "http://mayusan.jp/",
+      "variants": [
+        {
+          "id": "mayu-vocaloid-v3",
+          "name": "MAYU",
+          "names": {
+            "en": "MAYU",
+            "ja": "マユ"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://www.vocaloid.com/en/products/show/v3l_mayu_en",
+          "tags": [
+            "vocaloid",
+            "female",
+            "lang:ja"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "megurine-luka",
+      "name": "Megurine Luka",
+      "names": {
+        "en": "Megurine Luka",
+        "ja": "巡音ルカ",
+        "zh": "巡音流歌"
+      },
+      "owners": [
+        "Crypton Future Media"
+      ],
+      "authors": [
+        "Asakawa Yuu (浅川悠)"
+      ],
+      "homepageUrl": "https://ec.crypton.co.jp/pages/prod/virtualsinger/cv03",
+      "variants": [
+        {
+          "id": "megurine-luka-v2",
+          "name": "Megurine Luka",
+          "names": {
+            "en": "Megurine Luka",
+            "ja": "巡音ルカ",
+            "zh": "巡音流歌"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://ec.crypton.co.jp/pages/prod/virtualsinger/cv03",
+          "tags": [
+            "vocaloid",
+            "female",
+            "lang:ja",
+            "lang:en"
+          ]
+        },
+        {
+          "id": "megurine-luka-v4x",
+          "name": "Megurine Luka V4X",
+          "names": {
+            "en": "Megurine Luka V4X",
+            "ja": "巡音ルカ V4X"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://ec.crypton.co.jp/pages/prod/virtualsinger/lukav4x",
+          "tags": [
+            "vocaloid",
+            "female",
+            "lang:ja",
+            "lang:en"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "meiko",
+      "name": "MEIKO",
+      "names": {
+        "en": "MEIKO",
+        "ja": "メイコ"
+      },
+      "owners": [
+        "Crypton Future Media"
+      ],
+      "authors": [
+        "Meiko Haigō"
+      ],
+      "homepageUrl": "https://ec.crypton.co.jp/pages/prod/virtualsinger/meikov3MEIKO",
+      "variants": [
+        {
+          "id": "meiko-v1",
+          "name": "MEIKO V1",
+          "names": {
+            "en": "MEIKO V1"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://ec.crypton.co.jp/product/detail/25220",
+          "tags": [
+            "vocaloid",
+            "female",
+            "lang:ja"
+          ]
+        },
+        {
+          "id": "meiko-v3-straight",
+          "name": "MEIKO V3 STRAIGHT",
+          "names": {
+            "en": "MEIKO V3 STRAIGHT"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://ec.crypton.co.jp/pages/prod/virtualsinger/meikov3",
+          "tags": [
+            "vocaloid",
+            "female",
+            "lang:ja"
+          ]
+        },
+        {
+          "id": "meiko-v3-power",
+          "name": "MEIKO V3 POWER",
+          "names": {
+            "en": "MEIKO V3 POWER"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://ec.crypton.co.jp/pages/prod/virtualsinger/meikov3",
+          "tags": [
+            "vocaloid",
+            "female",
+            "lang:ja"
+          ]
+        },
+        {
+          "id": "meiko-v3-dark",
+          "name": "MEIKO V3 DARK",
+          "names": {
+            "en": "MEIKO V3 DARK"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://ec.crypton.co.jp/pages/prod/virtualsinger/meikov3",
+          "tags": [
+            "vocaloid",
+            "female",
+            "lang:ja"
+          ]
+        },
+        {
+          "id": "meiko-v3-whisper",
+          "name": "MEIKO V3 WHISPER",
+          "names": {
+            "en": "MEIKO V3 WHISPER"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://ec.crypton.co.jp/pages/prod/virtualsinger/meikov3",
+          "tags": [
+            "vocaloid",
+            "female",
+            "lang:ja"
+          ]
+        },
+        {
+          "id": "meiko-v3-english",
+          "name": "MEIKO V3 ENGLISH",
+          "names": {
+            "en": "MEIKO V3 ENGLISH"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://ec.crypton.co.jp/pages/prod/virtualsinger/meikov3",
+          "tags": [
+            "vocaloid",
+            "female",
+            "lang:en"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "melaris",
+      "name": "Mélaris",
+      "names": {
+        "en": "Mélaris",
+        "ja": "メラリス"
+      },
+      "owners": [
+        "Quoise"
+      ],
+      "authors": [
+        "Quoise"
+      ],
+      "homepageUrl": "https://quoise.nekoweb.org/",
+      "variants": [
+        {
+          "id": "melaris-ja",
+          "name": "Mélaris Japanese CVVC",
+          "names": {
+            "en": "Mélaris Japanese CVVC",
+            "ja": "メラリス CVVC"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": null,
+          "tags": [
+            "utau",
+            "lang:ja",
+            "openutau",
+            "cvvc",
+            "bipitch",
+            "monopitch"
+          ]
+        },
+        {
+          "id": "melaris-fr",
+          "name": "Mélaris French CVVC",
+          "names": {
+            "en": "Mélaris French CVVC",
+            "ja": "メラリス フランス語 CVVC"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": null,
+          "tags": [
+            "utau",
+            "lang:fr",
+            "openutau",
+            "cvvc",
+            "bipitch",
+            "monopitch"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "merli",
+      "name": "Merli",
+      "names": {
+        "en": "Merli",
+        "ja": "メルリ"
+      },
+      "owners": [
+        "i-style Project"
+      ],
+      "authors": [
+        "Kamata Misaki (鎌田美沙紀)"
+      ],
+      "homepageUrl": "http://i-style.surpara.com/character",
+      "variants": [
+        {
+          "id": "merli-v3",
+          "name": "Merli",
+          "names": {
+            "en": "Merli",
+            "ja": "メルリ"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://www.vocaloid.com/products/show/v3l_merli",
+          "tags": [
+            "vocaloid",
+            "female",
+            "lang:ja"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mieko-masara",
+      "name": "Mieko Masara",
+      "names": {
+        "en": "Mieko Masara",
+        "ja": "美恵子マサラ"
+      },
+      "owners": [
+        "GraySlate"
+      ],
+      "authors": [
+        "GraySlate"
+      ],
+      "homepageUrl": null,
+      "variants": [
+        {
+          "id": "mieko-masara-vcv",
+          "name": "Mieko Masara VCV",
+          "names": {
+            "en": "Mieko Masara VCV",
+            "ja": "美恵子マサラ VCV"
+          },
+          "fileUrl": "https://www.mediafire.com/file/tm3u7n9norwcukf/Mieko_Masara_VCV.zip/file",
+          "downloadPageUrl": null,
+          "tags": [
+            "utau",
+            "openutau",
+            "vcv",
+            "female",
+            "monopitch",
+            "lang:ja"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "milk-xeph",
+      "name": "Milk",
+      "names": {
+        "en": "Milk",
+        "ja": "ミルク"
+      },
+      "owners": [
+        "xepheris"
+      ],
+      "authors": [
+        "xepheris"
+      ],
+      "homepageUrl": "https://xepheris.wixsite.com/milk",
+      "variants": [
+        {
+          "id": "milk-xeph-ja",
+          "name": "Milk",
+          "names": {
+            "en": "Milk",
+            "ja": "ミルク"
+          },
+          "fileUrl": "https://e8d04a7e-3ed2-436f-99cf-b884586f8d53.filesusr.com/archives/57a605_3d37144098a44226ae9abafcdbc46a44.rar?dn=Milk.rar",
+          "downloadPageUrl": null,
+          "tags": [
+            "utau",
+            "openutau",
+            "vcv",
+            "multipitch",
+            "multicolor",
+            "power",
+            "falsetto",
+            "end breaths",
+            "vocal fry",
+            "glottal stops",
+            "nonbinary",
+            "lang:ja"
+          ]
+        },
+        {
+          "id": "milk-xeph-en",
+          "name": "Milk - English -",
+          "names": {
+            "en": "Milk - English -"
+          },
+          "fileUrl": "https://e8d04a7e-3ed2-436f-99cf-b884586f8d53.filesusr.com/archives/57a605_e48457f0a4f04f8db4165f3d31b8f88a.rar?dn=Milk%20-%20English%20-.rar",
+          "downloadPageUrl": null,
+          "tags": [
+            "utau",
+            "openutau",
+            "arpasing",
+            "arpabet",
+            "multipitch",
+            "multicolor",
+            "power",
+            "whisper",
+            "falsetto",
+            "end breaths",
+            "glottal stops",
+            "vocal fry",
+            "extra phonemes",
+            "lang:en"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "miriam",
+      "name": "MIRIAM",
+      "names": {
+        "en": "MIRIAM",
+        "ja": "ミリアム"
+      },
+      "owners": [
+        "ZERO-G"
+      ],
+      "authors": [
+        "Miriam Stockley"
+      ],
+      "homepageUrl": null,
+      "variants": [
+        {
+          "id": "miriam-v1",
+          "name": "MIRIAM",
+          "names": {
+            "en": "MIRIAM",
+            "ja": "ミリアム"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://ec.crypton.co.jp/product/detail/24930",
+          "tags": [
+            "vocaloid",
+            "female",
+            "lang:en"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "miyuki-masara",
+      "name": "Miyuki Masara",
+      "names": {
+        "en": "Miyuki Masara",
+        "ja": "美幸マサラ"
+      },
+      "owners": [
+        "GraySlate"
+      ],
+      "authors": [
+        "GraySlate"
+      ],
+      "homepageUrl": "https://assbackwardsp.wixsite.com/utaubackwards",
+      "variants": [
+        {
+          "id": "miyuki-masara-jpn-deluxe",
+          "name": "Miyuki Masara JPN DELUXE",
+          "names": {
+            "en": "Miyuki Masara JPN DELUXE",
+            "ja": "美幸マサラ DELUXE"
+          },
+          "fileUrl": "https://www.mediafire.com/file/rrcvob4ysp4iij6/Miyuki_Masara_JPN_DELUXE.zip/file",
+          "downloadPageUrl": null,
+          "tags": [
+            "cvvc",
+            "lang:ja",
+            "utau",
+            "female",
+            "openutau",
+            "multipitch"
+          ]
+        },
+        {
+          "id": "miyuki-masara-eng",
+          "name": "Miyuki Masara ENG",
+          "names": {
+            "en": "Miyuki Masara ENG"
+          },
+          "fileUrl": "https://www.mediafire.com/file/kn18i3ocd4pq4n4/Miyuki_Masara_English_Final_Update.zip/file",
+          "downloadPageUrl": null,
+          "tags": [
+            "utau",
+            "openutau",
+            "female",
+            "multipitch",
+            "cvvc",
+            "x-sampa"
+          ]
+        },
+        {
+          "id": "miyuki-masara-zecersonian",
+          "name": "Miyuki Masara Zecersonian",
+          "names": {
+            "en": "Miyuki Masara Zecersonian",
+            "ja": "美幸マサラ ZCN"
+          },
+          "fileUrl": "https://www.mediafire.com/file/fq6z0pex2y23eg8/Miyuki_Masara_Zecersonian.zip/file",
+          "downloadPageUrl": null,
+          "tags": [
+            "utau",
+            "openutau",
+            "conlang",
+            "cvvc",
+            "multipitch"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mizuki-mae",
+      "name": "Mizuki Mae",
+      "names": {
+        "en": "Mizuki Mae",
+        "ja": "美月マエ"
+      },
+      "owners": [
+        "KougaP"
+      ],
+      "authors": [
+        "KougaP"
+      ],
+      "homepageUrl": "https://headhunter4621.github.io/singers/mizuki-mae/",
+      "variants": [
+        {
+          "id": "mizuki-mae-ja-cvvc-v1",
+          "name": "Mizuki Mae JA CVVC V1",
+          "names": {
+            "en": "Mizuki Mae JA CVVC V1"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://headhunter4621.github.io/singers/mizuki-mae/ja-cvvc-v1/",
+          "tags": [
+            "utau",
+            "lang:ja",
+            "cvvc"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "momo-momone",
+      "name": "Momo Momone",
+      "names": {
+        "en": "Momo Momone",
+        "ja": "桃音モモ"
+      },
+      "owners": [
+        "Momoko Fujimoto/藤本萌々子"
+      ],
+      "authors": [
+        "Momoko Fujimoto/藤本萌々子",
+        "momomomo-P/ももももP"
+      ],
+      "homepageUrl": "https://momonemomo.com/",
+      "variants": [
+        {
+          "id": "momo-momone-cs",
+          "name": "Momo Momone Continuous Soft (G4)",
+          "names": {
+            "en": "Momo Momone Continuous Soft (G4)",
+            "ja": "桃音モモ連続音Soft（ソフト）(2011)"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://w.atwiki.jp/momonemomo/pages/153.html",
+          "tags": [
+            "utau",
+            "lang:ja"
+          ]
+        },
+        {
+          "id": "momo-momone-cw",
+          "name": "Momo Momone Continuous Whisper (F4)",
+          "names": {
+            "en": "Momo Momone Continuous Whisper (F4)",
+            "ja": "桃音モモ連続音Whisper（ウィスパー）(2011)"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://w.atwiki.jp/momonemomo/pages/153.html",
+          "tags": [
+            "utau",
+            "lang:ja"
+          ]
+        },
+        {
+          "id": "momo-momone-cm",
+          "name": "Momo Momone Continuous Mellow (F4)",
+          "names": {
+            "en": "Momo Momone Continuous Mellow (F4)",
+            "ja": "桃音モモ連続音Mellow（メロウ）(2011)"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://w.atwiki.jp/momonemomo/pages/153.html",
+          "tags": [
+            "utau",
+            "lang:ja"
+          ]
+        },
+        {
+          "id": "momo-momone-cc",
+          "name": "Momo Momone Continuous Cute (F4)",
+          "names": {
+            "en": "Momo Momone Continuous Cute (F4)",
+            "ja": "桃音モモ連続音Cute（キュート）(2011)"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://w.atwiki.jp/momonemomo/pages/153.html",
+          "tags": [
+            "utau",
+            "lang:ja"
+          ]
+        },
+        {
+          "id": "momo-momone-cntnspssn",
+          "name": "Momo Momone Continuous Passion (A4)",
+          "names": {
+            "en": "Momo Momone Continuous Passion (A4)",
+            "ja": "桃音モモ連続音Passion（パッション）(2011)"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://w.atwiki.jp/momonemomo/pages/153.html",
+          "tags": [
+            "utau",
+            "lang:ja"
+          ]
+        },
+        {
+          "id": "momo-momone-tcs",
+          "name": "Momo Momone Tripitch Continuous Sound",
+          "names": {
+            "en": "Momo Momone Tripitch Continuous Sound",
+            "ja": "桃音モモ連続音3段階 (Aug 2009)"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://w.atwiki.jp/momonemomo/pages/87.html",
+          "tags": [
+            "utau",
+            "lang:ja"
+          ]
+        },
+        {
+          "id": "momo-momone-mcpmlss",
+          "name": "Momo Momone Monopitch Continuous plus Monopitch lite Single Sound",
+          "names": {
+            "en": "Momo Momone Monopitch Continuous plus Monopitch lite Single Sound",
+            "ja": "連続音＆単独音Liteセット/F4 (July 2009)"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "http://st-zako.la.coocan.jp/momomirror/",
+          "tags": [
+            "utau",
+            "lang:ja"
+          ]
+        },
+        {
+          "id": "momo-momone-sss",
+          "name": "Momo Momone Soft Single Sound",
+          "names": {
+            "en": "Momo Momone Soft Single Sound",
+            "ja": "桃音モモ(soft)-単独音/柔らかめの発声/F4/Oct2009"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "http://st-zako.la.coocan.jp/momomirror/",
+          "tags": [
+            "utau",
+            "lang:ja"
+          ]
+        },
+        {
+          "id": "momo-momone-wss",
+          "name": "Momo Momone Whisper Single Sound",
+          "names": {
+            "en": "Momo Momone Whisper Single Sound",
+            "ja": "桃音モモ(whisper)-単独音/ウィスパーボイス/ロングトーン/F4/Oct2009"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "http://st-zako.la.coocan.jp/momomirror/",
+          "tags": [
+            "utau",
+            "lang:ja"
+          ]
+        },
+        {
+          "id": "momo-momone-fss",
+          "name": "Momo Momone falsetto Single Sound",
+          "names": {
+            "en": "Momo Momone falsetto Single Sound",
+            "ja": "桃音モモ(falsetto)-単独音/ファルセット(裏声)/C5/Oct2009"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "http://st-zako.la.coocan.jp/momomirror/",
+          "tags": [
+            "utau",
+            "lang:ja"
+          ]
+        },
+        {
+          "id": "momo-momone-strght",
+          "name": "Momo Momone Straight (F4)",
+          "names": {
+            "en": "Momo Momone Straight (F4)",
+            "ja": "桃音モモ(straight)-単独音/通常の発声/ロングトーン/F4/Oct2009"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "http://st-zako.la.coocan.jp/momomirror/",
+          "tags": [
+            "utau",
+            "lang:ja"
+          ]
+        },
+        {
+          "id": "momo-momone-sa4ss",
+          "name": "Momo Momone Straight (A4) Single Sound",
+          "names": {
+            "en": "Momo Momone Straight (A4) Single Sound",
+            "ja": "桃音モモ(straight)-単独音/通常の発声/ロングトーン/A4/Oct2009"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "http://st-zako.la.coocan.jp/momomirror/",
+          "tags": [
+            "utau",
+            "lang:ja"
+          ]
+        },
+        {
+          "id": "momo-momone-ssl",
+          "name": "Momo Momone Single Sound Lite",
+          "names": {
+            "en": "Momo Momone Single Sound Lite",
+            "ja": "桃音モモLite2009 (単独音/F4)"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "http://st-zako.la.coocan.jp/momomirror/",
+          "tags": [
+            "utau",
+            "lang:ja"
+          ]
+        },
+        {
+          "id": "momo-momone-ss5s",
+          "name": "Momo Momone Single Sound 5 Step",
+          "names": {
+            "en": "Momo Momone Single Sound 5 Step",
+            "ja": "桃音モモ単独音5段階セット2009"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "http://st-zako.la.coocan.jp/momomirror/",
+          "tags": [
+            "utau",
+            "lang:ja",
+            "multipitch"
+          ]
+        },
+        {
+          "id": "momo-momone-ss6s",
+          "name": "Momo Momone Single Sound 6 Step",
+          "names": {
+            "en": "Momo Momone Single Sound 6 Step",
+            "ja": "桃音モモ単独音6段階セット2009"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "http://st-zako.la.coocan.jp/momomirror/",
+          "tags": [
+            "utau",
+            "lang:ja",
+            "multipitch"
+          ]
+        },
+        {
+          "id": "momo-momone-ss18pfs",
+          "name": "Momo Momone Single Sound 18 pitch Full Set",
+          "names": {
+            "en": "Momo Momone Single Sound 18 pitch Full Set",
+            "ja": "桃音モモ 単独音/音程18段階 (A#3～G4)フルセット2009"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://w.atwiki.jp/momonemomo/pages/50.html",
+          "tags": [
+            "utau",
+            "lang:ja",
+            "multipitch",
+            "broken download"
+          ]
+        },
+        {
+          "id": "momo-momone-ssaav",
+          "name": "Momo Momone Single Sound Ameya Adjusted Version",
+          "names": {
+            "en": "Momo Momone Single Sound Ameya Adjusted Version",
+            "ja": "音ライブラリ UTAU用調整版"
+          },
+          "fileUrl": "https://utau2008.xrea.jp/",
+          "downloadPageUrl": null,
+          "tags": [
+            "utau",
+            "lang:ja"
+          ]
+        },
+        {
+          "id": "momo-momone-cmmcs",
+          "name": "Chibi Momo Momone Continuous Sound",
+          "names": {
+            "en": "Chibi Momo Momone Continuous Sound",
+            "ja": "連続音チビモモ(chibi)2009"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "http://st-zako.la.coocan.jp/momomirror/",
+          "tags": [
+            "utau",
+            "lang:ja",
+            "derivatives"
+          ]
+        },
+        {
+          "id": "momo-momone-cmmcsp",
+          "name": "Chibi Momo Momone Continuous Sound Plus",
+          "names": {
+            "en": "Chibi Momo Momone Continuous Sound Plus",
+            "ja": "連続音チビモモ+(chibi plus)+2010"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "http://st-zako.la.coocan.jp/momomirror/",
+          "tags": [
+            "utau",
+            "lang:ja",
+            "derivatives"
+          ]
+        },
+        {
+          "id": "momo-momone-sswng",
+          "name": "Momo Momone Single Sound Whistling",
+          "names": {
+            "en": "Momo Momone Single Sound Whistling",
+            "ja": "単独音口笛2009"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "http://st-zako.la.coocan.jp/momomirror/",
+          "tags": [
+            "utau",
+            "lang:ja",
+            "derivatives"
+          ]
+        },
+        {
+          "id": "momo-momone-ncs",
+          "name": "Momo Momone Number Counting Set",
+          "names": {
+            "en": "Momo Momone Number Counting Set",
+            "ja": "数字カウント素材2009"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "http://st-zako.la.coocan.jp/momomirror/",
+          "tags": [
+            "utau",
+            "lang:ja",
+            "derivatives"
+          ]
+        },
+        {
+          "id": "momo-momone-sas",
+          "name": "Momo Momone Sound Assortment Set",
+          "names": {
+            "en": "Momo Momone Sound Assortment Set",
+            "ja": "いろいろつめあわせセット2009"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "http://st-zako.la.coocan.jp/momomirror/",
+          "tags": [
+            "utau",
+            "lang:ja",
+            "derivatives"
+          ]
+        },
+        {
+          "id": "momo-momone-fscs",
+          "name": "Momo Momone Fighting Scene Set",
+          "names": {
+            "en": "Momo Momone Fighting Scene Set",
+            "ja": "格闘シーン用ボイスセット2010"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "http://st-zako.la.coocan.jp/momomirror/",
+          "tags": [
+            "utau",
+            "lang:ja",
+            "derivatives"
+          ]
+        },
+        {
+          "id": "momo-momone-brs",
+          "name": "Momo Momone Breath Set",
+          "names": {
+            "en": "Momo Momone Breath Set",
+            "ja": "ブレス素材2011"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://momolabo2406.blogspot.com/2011/09/blog-post_21.html",
+          "tags": [
+            "utau",
+            "lang:ja",
+            "derivatives",
+            "broken download"
+          ]
+        },
+        {
+          "id": "momo-momone-hss",
+          "name": "Momo Momone Humming Single Sound.",
+          "names": {
+            "en": "Momo Momone Humming Single Sound.",
+            "ja": "桃音モモ単独音ハミング(hanauta)2009"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "http://st-zako.la.coocan.jp/momomirror/",
+          "tags": [
+            "utau",
+            "lang:ja",
+            "derivatives"
+          ]
+        },
+        {
+          "id": "momo-momone-ssc",
+          "name": "Momo Momone Single Sound Chorus.",
+          "names": {
+            "en": "Momo Momone Single Sound Chorus.",
+            "ja": "桃音モモ単独音コーラス用素材(Ha＆Fu) 2009"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "http://st-zako.la.coocan.jp/momomirror/",
+          "tags": [
+            "utau",
+            "lang:ja",
+            "derivatives"
+          ]
+        },
+        {
+          "id": "momo-momone-ssds",
+          "name": "Momo Momone Strong Sounds",
+          "names": {
+            "en": "Momo Momone Strong Sounds",
+            "ja": "桃音モモ促音付五十音単独音C5ド_2009"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "http://st-zako.la.coocan.jp/momomirror/",
+          "tags": [
+            "utau",
+            "lang:ja",
+            "derivatives"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "moony",
+      "name": "MOONY",
+      "names": {
+        "en": "MOONY"
+      },
+      "owners": [
+        "GraySlate"
+      ],
+      "authors": [
+        "GraySlate"
+      ],
+      "homepageUrl": null,
+      "variants": [
+        {
+          "id": "moony-main",
+          "name": "MOONY",
+          "names": {
+            "en": "MOONY"
+          },
+          "fileUrl": "https://www.mediafire.com/file/3bvt487rylmyrv2/Moony_V1.zip/file",
+          "downloadPageUrl": null,
+          "tags": [
+            "utau",
+            "openutau",
+            "cvvc",
+            "female",
+            "monopitch",
+            "vcv",
+            "joke"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "namae-shizeru",
+      "name": "Namae Shizeru",
+      "names": {
+        "en": "Namae Shizeru",
+        "ja": "名前シレズ"
+      },
+      "owners": [
+        "kuzutokaze"
+      ],
+      "authors": [
+        "kurukuru2suuzi"
+      ],
+      "homepageUrl": "https://kurukuru2suuzi.wixsite.com/kuzutokaze/%E5%90%8D%E5%89%8D%E3%82%B7%E3%83%AC%E3%82%BAdl?lang=en",
+      "variants": [
+        {
+          "id": "namae-shizeru-basic",
+          "name": "Namae Shizeru",
+          "names": {
+            "en": "Namae Shizeru",
+            "ja": "名前シレズ"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://bowlroll.net/file/130953",
+          "tags": [
+            "utau",
+            "monopitch",
+            "vcv",
+            "kana"
+          ]
+        },
+        {
+          "id": "namae-shizeru-18-37",
+          "name": "Namae Shizeru【18-37】",
+          "names": {
+            "en": "Namae Shizeru【18-37】",
+            "ja": "名前シレズ【18-37】"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://bowlroll.net/file/161141",
+          "tags": [
+            "utau",
+            "monopitch",
+            "vcv",
+            "kana"
+          ]
+        },
+        {
+          "id": "namae-shizeru-16-97",
+          "name": "Namae Shizeru【16-97】",
+          "names": {
+            "en": "Namae Shizeru【16-97】",
+            "ja": "名前シレズ【16-97】"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://bowlroll.net/file/192066",
+          "tags": [
+            "utau",
+            "monopitch",
+            "vcv",
+            "kana"
+          ]
+        },
+        {
+          "id": "namae-shizeru-19-18",
+          "name": "Namae Shizeru【19-18】",
+          "names": {
+            "en": "Namae Shizeru【19-18】",
+            "ja": "名前シレズ【19-18】"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://bowlroll.net/file/220325",
+          "tags": [
+            "utau",
+            "monopitch",
+            "vcv",
+            "kana"
+          ]
+        },
+        {
+          "id": "namae-shizeru-18-45",
+          "name": "Namae Shizeru【18-45】",
+          "names": {
+            "en": "Namae Shizeru【18-45】",
+            "ja": "名前シレズ【18-45】"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://bowlroll.net/file/161142",
+          "tags": [
+            "utau",
+            "multipitch",
+            "cvvc",
+            "kana"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nekomura-iroha",
+      "name": "Nekomura Iroha",
+      "names": {
+        "en": "Nekomura Iroha",
+        "ja": "猫村いろは",
+        "zh": "猫村伊吕波"
+      },
+      "owners": [
+        "AH-Software"
+      ],
+      "authors": [
+        "Yoshitate Kyounosuke (佳館杏ノ助)"
+      ],
+      "homepageUrl": "https://www.ah-soft.com/vocaloid/iroha_v2/index.html",
+      "variants": [
+        {
+          "id": "nekomura-iroha-v2",
+          "name": "Nekomura Iroha",
+          "names": {
+            "en": "Nekomura Iroha",
+            "ja": "猫村いろは"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://www.ah-soft.com/vocaloid/iroha_v2/index.html",
+          "tags": [
+            "vocaloid",
+            "female",
+            "lang:ja"
+          ]
+        },
+        {
+          "id": "nekomura-iroha-v4",
+          "name": "Nekomura Iroha V4",
+          "names": {
+            "en": "Nekomura Iroha V4",
+            "ja": "猫村いろは V4"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://www.ah-soft.com/vocaloid/iroha/natural.html",
+          "tags": [
+            "vocaloid",
+            "female",
+            "lang:ja"
+          ]
+        },
+        {
+          "id": "nekomura-iroha-sv",
+          "name": "Synthesizer V 2 AI Nekomura Iroha",
+          "names": {
+            "en": "Synthesizer V 2 AI Nekomura Iroha",
+            "ja": "Synthesizer V 2 AI 猫村いろは"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://www.ah-soft.com/synth-v/iroha2/",
+          "tags": [
+            "sv",
+            "female",
+            "lang:ja",
+            "lang:en",
+            "lang:zh",
+            "lang:ko"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nevio-vecoli",
+      "name": "Nevio Vecoli",
+      "names": {
+        "en": "Nevio Vecoli"
+      },
+      "owners": [
+        "GraySlate"
+      ],
+      "authors": [
+        "GraySlate"
+      ],
+      "homepageUrl": null,
+      "variants": [
+        {
+          "id": "nevio-vecoli-graytalian",
+          "name": "Nevio Vecoli GrayTalian",
+          "names": {
+            "en": "Nevio Vecoli GrayTalian"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://www.dropbox.com/scl/fi/wiy798m5k99vb4ff98xsv/Nevio-Vecoli-GrayTalian.zip?rlkey=az2s1ek2ezkzobpqyy29jd88n&dl=0",
+          "tags": [
+            "utau",
+            "openutau",
+            "cvvc",
+            "male",
+            "multipitch",
+            "lang:it",
+            "x-sampa"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nishiren",
+      "name": "Nishiren Gard",
+      "names": {
+        "en": "Nishiren Gard",
+        "ja": "西蓮ガルド",
+        "zh": "西莲噶流斗"
+      },
+      "owners": [
+        "Gardanana"
+      ],
+      "authors": [
+        "Gardanana"
+      ],
+      "homepageUrl": "https://gardanana.nekoweb.org/",
+      "variants": [
+        {
+          "id": "nishiren-utau",
+          "name": "Nishiren UTAU",
+          "names": {
+            "en": "Nishiren UTAU"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://gardanana.nekoweb.org/download/",
+          "tags": [
+            "utau",
+            "openutau",
+            "cv",
+            "vcv",
+            "cvvc",
+            "monopitch",
+            "multipitch",
+            "lang:ja",
+            "lang:en"
+          ]
+        },
+        {
+          "id": "nishiren-diffsinger",
+          "name": "Nishiren Diffsinger",
+          "names": {
+            "en": "Nishiren Diffsinger"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://github.com/Gardanana/Nishiren-AI-Diffsinger",
+          "tags": [
+            "diffsinger",
+            "openutau",
+            "lang:ja",
+            "lang:en",
+            "lang:zh",
+            "lang:ko",
+            "lang:es",
+            "lag:it",
+            "lang:fr",
+            "lang:th"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "otoyuki-shoya",
+      "name": "Otoyuki Shoya",
+      "names": {
+        "en": "Otoyuki Shoya",
+        "ja": "音雪ショウヤ"
+      },
+      "owners": [
+        "Otoyuki Shoya Project"
+      ],
+      "authors": [
+        "dummyboi_ (phuctranz)"
+      ],
+      "homepageUrl": "https://sites.google.com/view/otoyukishoya/",
+      "variants": [
+        {
+          "id": "otoyuki-shoya-vcv",
+          "name": "Otoyuki Shoya VCV",
+          "names": {
+            "en": "Otoyuki Shoya VCV",
+            "ja": "音雪ショウヤVCV"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://sites.google.com/view/otoyukishoya/vb/jpn-vcv?authuser=0",
+          "tags": [
+            "vcv"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "paris-carlisle",
+      "name": "Paris Carlisle",
+      "names": {
+        "en": "Paris Carlisle"
+      },
+      "owners": [
+        "GraySlate"
+      ],
+      "authors": [
+        "GraySlate"
+      ],
+      "homepageUrl": null,
+      "variants": [
+        {
+          "id": "paris-carlisle-vcv",
+          "name": "Paris Carlisle VCV",
+          "names": {
+            "en": "Paris Carlisle VCV"
+          },
+          "fileUrl": "https://www.mediafire.com/file/3uyzamnyw92jkkz/Paris_Carlisle_VCV.zip/file",
+          "downloadPageUrl": null,
+          "tags": [
+            "utau",
+            "openutau",
+            "vcv",
+            "male",
+            "multipitch",
+            "lang:ja"
+          ]
+        },
+        {
+          "id": "paris-carlisle-eng",
+          "name": "Paris Carlisle English",
+          "names": {
+            "en": "Paris Carlisle English"
+          },
+          "fileUrl": "https://www.mediafire.com/file/q4bcxcwh0avjsel/Paris_Carlisle_GG2.zip/file",
+          "downloadPageUrl": null,
+          "tags": [
+            "utau",
+            "openutau",
+            "lang:en",
+            "cvvc",
+            "x-sampa",
+            "male",
+            "multipitch"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "penny",
+      "name": "Penny",
+      "names": {
+        "en": "Penny"
+      },
+      "owners": [
+        "footlongdingledong"
+      ],
+      "authors": [
+        "footlongdingledong"
+      ],
+      "homepageUrl": null,
+      "variants": [
+        {
+          "id": "penny-1",
+          "name": "Penny",
+          "names": {
+            "en": "Penny"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://drive.google.com/drive/folders/1EYDywga7w1khSi1ilawkA7siRFNfyVPm",
+          "tags": [
+            "utau",
+            "lang:en",
+            "lang:ja",
+            "cv"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "prima",
+      "name": "PRIMA",
+      "names": {
+        "en": "PRIMA"
+      },
+      "owners": [
+        "ZERO-G"
+      ],
+      "authors": [
+        "Unknown Voice Provider"
+      ],
+      "homepageUrl": "https://zero-g.co.uk/collections/vocal/products/vocaloid2-prima",
+      "variants": [
+        {
+          "id": "prima-v2",
+          "name": "PRIMA",
+          "names": {
+            "en": "PRIMA"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://zero-g.co.uk/collections/vocal/products/vocaloid2-prima",
+          "tags": [
+            "vocaloid",
+            "female",
+            "lang:en"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pugwashloid",
+      "name": "PugwashLoid",
+      "names": {
+        "en": "PugwashLoid"
+      },
+      "owners": [
+        "Pugwashno1fan"
+      ],
+      "authors": [
+        "Pugwashno1fan"
+      ],
+      "homepageUrl": "https://pugwashno1fansutausite.carrd.co/",
+      "variants": [
+        {
+          "id": "pugwashloid-og-cv",
+          "name": "PugwashLoid Original CV",
+          "names": {
+            "en": "PugwashLoid Original CV"
+          },
+          "fileUrl": "https://www.mediafire.com/file/7kvnz5gu1a3x3nk/PugwashLoid_CV2026-01-27T23_55_23.585Z.zip/file",
+          "downloadPageUrl": "https://pugwashno1fansutausite.carrd.co/",
+          "tags": [
+            "CV",
+            "utau",
+            "lang:jp",
+            "romaji"
+          ]
+        },
+        {
+          "id": "pugwashloid-updated-cv",
+          "name": "PugwashLoid Updated CV",
+          "names": {
+            "en": "PugwashLoid Updated CV"
+          },
+          "fileUrl": "https://www.mediafire.com/file/7kvnz5gu1a3x3nk/PugwashLoid_CV2026-01-27T23_55_23.585Z.zip/file",
+          "downloadPageUrl": "https://pugwashno1fansutausite.carrd.co/",
+          "tags": [
+            "CV",
+            "utau",
+            "lang:jp",
+            "romaji"
+          ]
+        },
+        {
+          "id": "pugwashloid-rentan",
+          "name": "PugwashLoid Rentan CV",
+          "names": {
+            "en": "PugwashLoid Rentan CV"
+          },
+          "fileUrl": "https://www.mediafire.com/file/wb16if3d7ve0mqb/Pachan+Rentaan2026-02-27T02_21_26.823Z.zip/file",
+          "downloadPageUrl": "https://pugwashno1fansutausite.carrd.co/",
+          "tags": [
+            "CV",
+            "rentanCV",
+            "rentan",
+            "utau",
+            "lang:jp",
+            "romaji"
+          ]
+        },
+        {
+          "id": "pugwashloid-cvvc",
+          "name": "PugwashLoid CVVC",
+          "names": {
+            "en": "PugwashLoid CVVC"
+          },
+          "fileUrl": "https://www.mediafire.com/file/mpfliq9ply01w1k/pachan_cvvc_reoto.zip/file",
+          "downloadPageUrl": "https://pugwashno1fansutausite.carrd.co/",
+          "tags": [
+            "CVVC",
+            "utau",
+            "lang:jp",
+            "romakana",
+            "kanaalis",
+            "romaenc"
+          ]
+        },
+        {
+          "id": "pugwashloid-en-c-plus-v",
+          "name": "PugwashLoid C+V English",
+          "names": {
+            "en": "PugwashLoid C+V English"
+          },
+          "fileUrl": "https://www.mediafire.com/file/pxu09hgi1t9bqf1/pachan_c_%252B_v_english2026-03-17T09_45_25.191Z2026-03-17T11_24_07.452Z.zip/file",
+          "downloadPageUrl": "https://pugwashno1fansutausite.carrd.co/",
+          "tags": [
+            "c+v",
+            "utau",
+            "lang:en",
+            "ARPAsing"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "qixuan",
+      "name": "Qixuan",
+      "names": {
+        "en": "Qixuan",
+        "zh": "绮萱"
+      },
+      "owners": [
+        "DiffSinger Community"
+      ],
+      "authors": [
+        "yqzhishen"
+      ],
+      "homepageUrl": "https://github.com/yqzhishen/qixuan-diffsinger",
+      "variants": [
+        {
+          "id": "qixuan-2-7-0",
+          "name": "Qixuan_v2.7.0",
+          "names": {
+            "en": "Qixuan_v2.7.0",
+            "zh": "绮萱_v2.7.0"
+          },
+          "fileUrl": "https://github.com/yqzhishen/qixuan-diffsinger/releases/download/v2.7.0/Qixuan_v2.7.0_DiffSinger_OpenUtau.zip",
+          "downloadPageUrl": "https://github.com/yqzhishen/qixuan-diffsinger/releases/tag/v2.7.0",
+          "tags": [
+            "diffsinger",
+            "lang:zh",
+            "lang:en",
+            "lang:ja"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rene-baudelaire",
+      "name": "René Baudelaire",
+      "names": {
+        "en": "René Baudelaire"
+      },
+      "owners": [
+        "GraySlate"
+      ],
+      "authors": [
+        "GraySlate"
+      ],
+      "homepageUrl": null,
+      "variants": [
+        {
+          "id": "rene-baudelaire-fra",
+          "name": "René Baudelaire FRA",
+          "names": {
+            "en": "René Baudelaire FRA"
+          },
+          "fileUrl": "https://www.mediafire.com/file/re91mle3x10ltwc/Rene_Baudelaire_Update.zip/file",
+          "downloadPageUrl": null,
+          "tags": [
+            "utau",
+            "openutau",
+            "cvvc",
+            "male",
+            "multipitch",
+            "lang:fr"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "reo02",
+      "name": "Reo",
+      "names": {
+        "en": "Reo"
+      },
+      "owners": [
+        "Team Brapa",
+        "Fuka"
+      ],
+      "authors": [
+        "Fuka"
+      ],
+      "homepageUrl": "https://www.teambrapa.com.br/reo#voicebanks",
+      "variants": [
+        {
+          "id": "reo02-beta",
+          "name": "Reo Beta",
+          "names": {
+            "en": "Reo Beta"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://www.teambrapa.com.br/beta",
+          "tags": [
+            "diffsinger",
+            "openutau",
+            "lang:pt",
+            "lang:en",
+            "lang:ja",
+            "lang:es",
+            "male"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rikaine-retro",
+      "name": "Rikaine Retro",
+      "names": {
+        "en": "Rikaine Retro",
+        "ja": "理解音レトロ"
+      },
+      "owners": [
+        "RetroDragonDrawz"
+      ],
+      "authors": [
+        "RetroDragonDrawz"
+      ],
+      "homepageUrl": "https://sites.google.com/view/rikaine-retro/download-page",
+      "variants": [
+        {
+          "id": "rikaine-retro-c-plus-v",
+          "name": "Rikaine Retro C+V",
+          "names": {
+            "en": "Rikaine Retro C+V",
+            "ja": "理解音レトロ C+V"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": null,
+          "tags": [
+            "openutau",
+            "c+v",
+            "english",
+            "utau"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ritsu-namine",
+      "name": "Ritsu Namine",
+      "names": {
+        "en": "Ritsu Namine",
+        "ja": "波音リツ"
+      },
+      "owners": [
+        "Canon"
+      ],
+      "authors": [
+        "Canon"
+      ],
+      "homepageUrl": "https://www.canon-voice.com/",
+      "variants": [
+        {
+          "id": "ritsu-namine-crisscross",
+          "name": "Ritsu Namine CRISSCROSS",
+          "names": {
+            "en": "Ritsu Namine CRISSCROSS",
+            "ja": "波音リツ CRISSCROSS"
+          },
+          "fileUrl": "https://www.canon-voice.com/voice/ENUNU_%E6%B3%A2%E9%9F%B3%E3%83%AA%E3%83%84CC_4230_5styles_WD_HN-uSFGAN_BEAT.zip",
+          "downloadPageUrl": "https://www.canon-voice.com/voicebanks/",
+          "tags": [
+            "nnsvs"
+          ]
+        },
+        {
+          "id": "ritsu-namine-ace",
+          "name": "Ritsu Namine ACE",
+          "names": {
+            "en": "Ritsu Namine ACE",
+            "ja": "波音リツ ACE"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": null,
+          "tags": [
+            "ace-studio"
+          ]
+        },
+        {
+          "id": "ritsu-namine-something-is-wrong",
+          "name": "Ritsu Namine Something is Wrong",
+          "names": {
+            "en": "Ritsu Namine Something is Wrong",
+            "ja": "波音リツ 何かがキレ"
+          },
+          "fileUrl": "https://www.canon-voice.com/voice/r73_nanika0.1.1.zip",
+          "downloadPageUrl": "https://www.canon-voice.com/voicebanks/",
+          "tags": [
+            "utau"
+          ]
+        },
+        {
+          "id": "ritsu-namine-kire",
+          "name": "Ritsu Namine Kire",
+          "names": {
+            "en": "Ritsu Namine Kire",
+            "ja": "波音リツ キレ"
+          },
+          "fileUrl": "https://www.canon-voice.com/voice/r73_kire_ren0100.zip",
+          "downloadPageUrl": "https://www.canon-voice.com/voicebanks/",
+          "tags": [
+            "utau",
+            "vcv",
+            "lang:ja"
+          ]
+        },
+        {
+          "id": "ritsu-namine-strong",
+          "name": "Ritsu Namine Strong",
+          "names": {
+            "en": "Ritsu Namine Strong",
+            "ja": "波音リツ 強"
+          },
+          "fileUrl": "https://www.canon-voice.com/voice/r73_strong_ren0151.zip",
+          "downloadPageUrl": "https://www.canon-voice.com/voicebanks/",
+          "tags": [
+            "utau"
+          ]
+        },
+        {
+          "id": "ritsu-namine-eve",
+          "name": "Ritsu Namine Eve",
+          "names": {
+            "en": "Ritsu Namine Eve",
+            "ja": "波音リツ Eve"
+          },
+          "fileUrl": "https://www.canon-voice.com/voice/r73_eve.zip",
+          "downloadPageUrl": "https://www.canon-voice.com/voicebanks/",
+          "tags": [
+            "utau",
+            "cvvc"
+          ]
+        },
+        {
+          "id": "ritsu-namine-normal",
+          "name": "Ritsu Namine Normal (Weak)",
+          "names": {
+            "en": "Ritsu Namine Normal (Weak)",
+            "ja": "波音リツ 通常(弱)"
+          },
+          "fileUrl": "https://www.canon-voice.com/voice/r73_normal_ren0151.zip",
+          "downloadPageUrl": "https://www.canon-voice.com/voicebanks/",
+          "tags": [
+            "utau"
+          ]
+        },
+        {
+          "id": "ritsu-namine-bright-beautiful",
+          "name": "Ritsu Namine Bright & Beautiful",
+          "names": {
+            "en": "Ritsu Namine Bright & Beautiful",
+            "ja": "波音リツ 眩＆麗"
+          },
+          "fileUrl": "https://www.canon-voice.com/voice/r73_mabayu_uruha.zip",
+          "downloadPageUrl": "https://www.canon-voice.com/voicebanks/",
+          "tags": [
+            "utau"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "roselle",
+      "name": "Roselle",
+      "names": {
+        "en": "Roselle",
+        "ja": "ローゼル"
+      },
+      "owners": [
+        "GraySlate"
+      ],
+      "authors": [
+        "GraySlate"
+      ],
+      "homepageUrl": null,
+      "variants": [
+        {
+          "id": "roselle-cvvc",
+          "name": "Roselle CVVC",
+          "names": {
+            "en": "Roselle CVVC"
+          },
+          "fileUrl": "https://www.mediafire.com/file/xa5xipqfgmjziyw/Roselle_JPN.zip/file",
+          "downloadPageUrl": null,
+          "tags": [
+            "utau",
+            "openutau",
+            "cvvc",
+            "female",
+            "multipitch",
+            "lang:ja"
+          ]
+        },
+        {
+          "id": "roselle-eng",
+          "name": "Roselle English",
+          "names": {
+            "en": "Roselle English"
+          },
+          "fileUrl": "https://www.mediafire.com/file/fm1jeyfpeou3kxc/Roselle_ENG.zip/file",
+          "downloadPageUrl": null,
+          "tags": [
+            "utau",
+            "openutau",
+            "lang:en",
+            "x-sampa",
+            "multipitch",
+            "female",
+            "cvvc"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gachapoid-ryuto",
+      "name": "Ryuuto",
+      "names": {
+        "en": "Ryuuto",
+        "ja": "リュウト"
+      },
+      "owners": [
+        "INTERNET Co., Ltd"
+      ],
+      "authors": [
+        "Unknown Voice Provider"
+      ],
+      "homepageUrl": "https://www.ssw.co.jp/products/vocal/gachapoid/",
+      "variants": [
+        {
+          "id": "gachapoid-ryuto-v2",
+          "name": "Ryuuto",
+          "names": {
+            "en": "Ryuuto",
+            "ja": "リュウト"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://www.ssw.co.jp/products/vocal/gachapoid/",
+          "tags": [
+            "vocaloid",
+            "lang:ja"
+          ]
+        },
+        {
+          "id": "gachapoid-ryuto-v3",
+          "name": "Ryuuto V3",
+          "names": {
+            "en": "Ryuuto V3",
+            "ja": "リュウト V3"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://www.ssw.co.jp/products/vocal3/gachapoid/",
+          "tags": [
+            "vocaloid",
+            "lang:ja"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "seiji-masara",
+      "name": "Seiji Masara",
+      "names": {
+        "en": "Seiji Masara",
+        "ja": "誠二マサラ"
+      },
+      "owners": [
+        "GraySlate"
+      ],
+      "authors": [
+        "GraySlate"
+      ],
+      "homepageUrl": null,
+      "variants": [
+        {
+          "id": "seiji-masara-cvvc",
+          "name": "Seiji Masara CVVC Japanese",
+          "names": {
+            "en": "Seiji Masara CVVC Japanese",
+            "ja": "誠二マサラ CVVC"
+          },
+          "fileUrl": "https://www.mediafire.com/file/jlsz98fi66z360a/Seiji_Masara_CVVC_Ver2.zip/file",
+          "downloadPageUrl": null,
+          "tags": [
+            "utau",
+            "openutau",
+            "cvvc",
+            "lang:ja",
+            "male",
+            "monopitch"
+          ]
+        },
+        {
+          "id": "seiji-masara-eng",
+          "name": "Seiji Masara English",
+          "names": {
+            "en": "Seiji Masara English",
+            "ja": "誠二マサラ ENG"
+          },
+          "fileUrl": "https://www.mediafire.com/file/v4dx28ix5ajqbv4/Seiji_Masara_ENG.zip/file",
+          "downloadPageUrl": null,
+          "tags": [
+            "utau",
+            "openutau",
+            "bipitch",
+            "male",
+            "cvvc",
+            "lang:en",
+            "x-sampa"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sf-a2-miki",
+      "name": "SF-A2 miki",
+      "names": {
+        "en": "SF-A2 miki",
+        "ja": "SF-A2 開発コード miki"
+      },
+      "owners": [
+        "AH-Software"
+      ],
+      "authors": [
+        "Furukawa Miki (フルカワミキ/古川美季)"
+      ],
+      "homepageUrl": null,
+      "variants": [
+        {
+          "id": "sf-a2-miki-v2",
+          "name": "SF-A2 miki",
+          "names": {
+            "en": "SF-A2 miki",
+            "ja": "SF-A2 開発コード miki"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://www.ah-soft.com/vocaloid/miki_v2/index.html",
+          "tags": [
+            "vocaloid",
+            "female",
+            "lang:ja"
+          ]
+        },
+        {
+          "id": "sf-a2-miki-v4-natural",
+          "name": "SF-A2 miki V4 Natural",
+          "names": {
+            "en": "SF-A2 miki V4 Natural",
+            "ja": "SF-A2 開発コード miki Natural"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://www.ah-soft.com/vocaloid/miki/index.html",
+          "tags": [
+            "vocaloid",
+            "female",
+            "lang:ja"
+          ]
+        },
+        {
+          "id": "sf-a2-miki-sv2",
+          "name": "Synthesizer V 2 AI miki",
+          "names": {
+            "en": "Synthesizer V 2 AI miki",
+            "ja": "Synthesizer V 2 AI SF-A2 開発コード miki"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://www.ah-soft.com/synth-v/miki2/#top",
+          "tags": [
+            "sv",
+            "female",
+            "lang:ja",
+            "lang:en"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shelby",
+      "name": "Shelby",
+      "names": {
+        "en": "Shelby"
+      },
+      "owners": [
+        "GraySlate"
+      ],
+      "authors": [
+        "GraySlate"
+      ],
+      "homepageUrl": null,
+      "variants": [
+        {
+          "id": "shelby-main",
+          "name": "Shelby",
+          "names": {
+            "en": "Shelby"
+          },
+          "fileUrl": "https://www.mediafire.com/file/y38xzwp7tw9p7ft/Shelby.zip/file",
+          "downloadPageUrl": null,
+          "tags": [
+            "utau",
+            "openutau",
+            "cv",
+            "female",
+            "monopitch",
+            "kraken",
+            "animal",
+            "joke"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shisakune-demo",
+      "name": "Shisakune Demo",
+      "names": {
+        "en": "Shisakune Demo",
+        "ja": "試作音デモ",
+        "zh": "试作音Demo"
+      },
+      "owners": [
+        "UG"
+      ],
+      "authors": [
+        "UG",
+        "Hisaka",
+        "Vivi"
+      ],
+      "homepageUrl": null,
+      "variants": [
+        {
+          "id": "shisakune-demo-diffsinger",
+          "name": "Shisakune Demo DiffSinger",
+          "names": {
+            "en": "Shisakune Demo DiffSinger",
+            "ja": "試作音デモ DiffSinger",
+            "zh": "试作音Demo DiffSinger"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://github.com/tuskinekinase/shisakunedemo_ds",
+          "tags": [
+            "diffsinger",
+            "lang:en",
+            "lang:zh",
+            "lang:ja",
+            "openutau"
+          ]
+        },
+        {
+          "id": "shisakune-demo-cvvchn-smooth",
+          "name": "Shisakune Demo CVVCHN-Smooth",
+          "names": {
+            "en": "Shisakune Demo CVVCHN-Smooth",
+            "ja": "試作音デモCVVCHN-Smooth",
+            "zh": "试作音Demo CVVCHN-Smooth"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://drive.google.com/file/d/1NTjH4re2kFK00Pg7H5uFVCBG4XBIsAJC/view?usp=sharing",
+          "tags": [
+            "utau",
+            "cvvc",
+            "lang:zh"
+          ]
+        },
+        {
+          "id": "shisakune-demo-cvvchn-solid",
+          "name": "Shisakune Demo CVVCHN-Solid",
+          "names": {
+            "en": "Shisakune Demo CVVCHN-Solid",
+            "ja": "試作音デモCVVCHN-Solid",
+            "zh": "试作音Demo CVVCHN-Solid"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://drive.google.com/file/d/1mZyN0oG45xn3j80jP0a4N-sQ-bQW9cp8/view?usp=sharing",
+          "tags": [
+            "utau",
+            "cvvc",
+            "lang:zh"
+          ]
+        },
+        {
+          "id": "shisakune-demo-english",
+          "name": "Shisakune Demo English",
+          "names": {
+            "en": "Shisakune Demo English",
+            "ja": "試作音デモEnglish",
+            "zh": "试作音Demo English"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://drive.google.com/file/d/1G7ZO8zBKQGm7s64isAQuRRVde8rlAftQ/view?usp=sharing",
+          "tags": [
+            "utau",
+            "vccv",
+            "lang:en"
+          ]
+        },
+        {
+          "id": "shisakune-demo-vcv-smooth",
+          "name": "Shisakune Demo VCV-Smooth",
+          "names": {
+            "en": "Shisakune Demo VCV-Smooth",
+            "ja": "試作音デモVCV-Smooth",
+            "zh": "试作音Demo VCV-Smooth"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://drive.google.com/file/d/1YiLemeSX4ZN3G18pMkveT6Oay0TION1_/view?usp=sharing",
+          "tags": [
+            "utau",
+            "vcv",
+            "lang:ja"
+          ]
+        },
+        {
+          "id": "shisakune-demo-vcv-solid",
+          "name": "Shisakune Demo VCV-Solid",
+          "names": {
+            "en": "Shisakune Demo VCV-Solid",
+            "ja": "試作音デモVCV-Solid",
+            "zh": "试作音Demo VCV-Solid"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://drive.google.com/file/d/1Je8lcdTGzFV16X8ofzbdoaIuYPR0Ycpa/view?usp=sharing",
+          "tags": [
+            "utau",
+            "vcv",
+            "lang:ja"
+          ]
+        },
+        {
+          "id": "shisakune-demo-vcv-opera",
+          "name": "Shisakune Demo Opera",
+          "names": {
+            "en": "Shisakune Demo Opera",
+            "ja": "試作音デモOpera",
+            "zh": "试作音Demo Opera"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://drive.google.com/file/d/1HU7frbMeq5rRXlr01E-Ejhn14uWyTHtb/view?usp=sharing",
+          "tags": [
+            "utau",
+            "vcv",
+            "lang:ja"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shizuma-saito",
+      "name": "Shizuma Saito",
+      "names": {
+        "en": "Shizuma Saito",
+        "ja": "靜間彩冬"
+      },
+      "owners": [
+        "cadlaxa"
+      ],
+      "authors": [
+        "cadlaxa"
+      ],
+      "homepageUrl": "https://cadlaxa.github.io/Shizuma-Saito-site/",
+      "variants": [
+        {
+          "id": "shizuma-saito-v104",
+          "name": "Shizuma Saito v104 (OPENUTAU BUNDLE)",
+          "names": {
+            "en": "Shizuma Saito v104 (OPENUTAU BUNDLE)",
+            "ja": "靜間彩冬 v104 (OPENUTAU BUNDLE)"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://drive.google.com/file/d/1v2NZ4SXjwE3LItTJ-O3Zs5pZJmIH7nN_/view?usp=drive_link",
+          "tags": [
+            "utau",
+            "lang:en",
+            "lang:ja",
+            "lang:fil",
+            "cvvc",
+            "arpasing"
+          ]
+        },
+        {
+          "id": "shizuma-saito-v103-enlite",
+          "name": "Shizuma Saito v103 [EN LITE]",
+          "names": {
+            "en": "Shizuma Saito v103 [EN LITE]",
+            "ja": "靜間彩冬 v103 [EN LITE]"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://drive.google.com/file/d/1k6nnf91eJ7VnZAtkaZvsXSIGc7qsJQMP/view?usp=drive_link",
+          "tags": [
+            "utau",
+            "lang:en",
+            "arpasing"
+          ]
+        },
+        {
+          "id": "shizuma-saito-v103-ja",
+          "name": "Shizuma Saito v103 [JA]",
+          "names": {
+            "en": "Shizuma Saito v103 [JA]",
+            "ja": "靜間彩冬 v103 [JA]"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://drive.google.com/file/d/14wsBtoaru-GTyB9SxlaqS45LRirPo_mG/view?usp=drive_link",
+          "tags": [
+            "utau",
+            "lang:ja",
+            "cvvc"
+          ]
+        },
+        {
+          "id": "shizuma-saito-v103-fil",
+          "name": "Shizuma Saito v103 [FIL]",
+          "names": {
+            "en": "Shizuma Saito v103 [FIL]",
+            "ja": "靜間彩冬 v103 [FIL]"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://drive.google.com/file/d/1ouTy8A2pLj-ER--Tfv_mNV9W7cWEb84P/view?usp=drive_link",
+          "tags": [
+            "utau",
+            "lang:fil",
+            "cvvc"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sonika",
+      "name": "SONiKA",
+      "names": {
+        "en": "SONiKA",
+        "ja": "ソニカ"
+      },
+      "owners": [
+        "ZERO-G"
+      ],
+      "authors": [
+        "Unknown Voice Provider"
+      ],
+      "homepageUrl": "https://zero-g.co.uk/collections/vocaloid/products/sonika-vocaloid-2",
+      "variants": [
+        {
+          "id": "sonika-v2",
+          "name": "SONiKA",
+          "names": {
+            "en": "SONiKA",
+            "ja": "ソニカ"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://zero-g.co.uk/collections/vocaloid/products/sonika-vocaloid-2",
+          "tags": [
+            "vocaloid",
+            "female",
+            "lang:en"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sweet-ann",
+      "name": "Sweet Ann",
+      "names": {
+        "en": "Sweet Ann"
+      },
+      "owners": [
+        "PowerFX"
+      ],
+      "authors": [
+        "Jody/JODIE"
+      ],
+      "homepageUrl": null,
+      "variants": [
+        {
+          "id": "sweet-ann-v2",
+          "name": "Sweet Ann",
+          "names": {
+            "en": "Sweet Ann"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://ec.crypton.co.jp/product/detail/29890",
+          "tags": [
+            "vocaloid",
+            "female",
+            "lang:en"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tao-kha",
+      "name": "Táo Kha",
+      "names": {
+        "en": "Táo Kha"
+      },
+      "owners": [
+        "aple"
+      ],
+      "authors": [
+        "aple"
+      ],
+      "homepageUrl": "https://hatsune39.neocities.org/taokha",
+      "variants": [
+        {
+          "id": "tao-kha-kajine-ringo-lite",
+          "name": "Kajine Ringo LITE",
+          "names": {
+            "en": "Kajine Ringo LITE",
+            "ja": "齧音リンゴ LITE"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://mega.nz/file/Vkh0GRCB#vZchq1mrLX4lgNGNF1d3zYHDY9tbUPlezuiXr9nPIu8",
+          "tags": [
+            "utau",
+            "lang:ja",
+            "cvvc"
+          ]
+        },
+        {
+          "id": "tao-kha-akane",
+          "name": "Táo Kha Akane",
+          "names": {
+            "en": "Táo Kha Akane"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://bowlroll.net/file/343768",
+          "tags": [
+            "utau",
+            "lang:ja",
+            "cvvc"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tarou-iwata",
+      "name": "Tarou Iwata",
+      "names": {
+        "en": "Tarou Iwata",
+        "ja": "岩田太郎"
+      },
+      "owners": [
+        "raccoonbutler"
+      ],
+      "authors": [
+        "raccoonbutler"
+      ],
+      "homepageUrl": "http://utau.wikidot.com/utau:tarou-iwata",
+      "variants": [
+        {
+          "id": "tarou-iwata-amalgamation",
+          "name": "Tarou Iwata",
+          "names": {
+            "en": "Tarou Iwata",
+            "ja": "岩田太郎"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://drive.google.com/file/d/1HS1xie3kqcgOx090ncSryKqVOw1IyVsQ/view?usp=drive_link",
+          "tags": []
+        },
+        {
+          "id": "tarou-iwata-flustered",
+          "name": "Tarou Iwata",
+          "names": {
+            "en": "Tarou Iwata",
+            "ja": "岩田太郎"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://drive.google.com/file/d/1TfPhjkxOqmBhwvtqZbQeNkyDvro8ZyGJ/view?usp=drive_link",
+          "tags": []
+        },
+        {
+          "id": "tarou-iwata-arpasing",
+          "name": "Tarou Iwata",
+          "names": {
+            "en": "Tarou Iwata",
+            "ja": "岩田太郎"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://drive.google.com/file/d/1IliJoQWiD3gEC51tvypcvzYO4-hW9MDc/view?usp=drive_link",
+          "tags": []
+        },
+        {
+          "id": "tarou-iwata-minecraft",
+          "name": "Tarou Iwata",
+          "names": {
+            "en": "Tarou Iwata",
+            "ja": "岩田太郎"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://drive.google.com/file/d/1WeWocsyJD75UMCFwkQyt-p4Cm6DFZe_d/view?usp=drive_link",
+          "tags": []
+        }
+      ]
+    },
+    {
+      "id": "tengling",
+      "name": "Tengling",
+      "names": {
+        "en": "Tengling",
+        "zh": "藤菱"
+      },
+      "owners": [
+        "芜糖奶油"
+      ],
+      "authors": [
+        "芜糖奶油"
+      ],
+      "homepageUrl": null,
+      "variants": [
+        {
+          "id": "tengling-diffsinger",
+          "name": "Tengling DiffSinger",
+          "names": {
+            "en": "Tengling DiffSinger",
+            "zh": "藤菱 DiffSinger"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://bowlroll.net/file/318160",
+          "tags": [
+            "diffsinger",
+            "lang:zh"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tennaloid",
+      "name": "Tennaloid",
+      "names": {
+        "en": "Tennaloid"
+      },
+      "owners": [
+        "electrovoid"
+      ],
+      "authors": [
+        "Toby Fox"
+      ],
+      "homepageUrl": "https://drive.google.com/drive/folders/1JVmxSqyR09PoowWwC7IVh0vheSrQjOk4",
+      "variants": [
+        {
+          "id": "tennaloid-v2-3-1",
+          "name": "Tennaloid v2.3.1",
+          "names": {
+            "en": "Tennaloid v2.3.1"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://drive.google.com/file/d/14zfJH7uaXf5qNEJBHB0jOCTj1D9uC5xJ/view?usp=drive_link",
+          "tags": [
+            "utau",
+            "lang:en",
+            "c+v",
+            "openutau",
+            "jinriki"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tone-rion",
+      "name": "Tone Rion",
+      "names": {
+        "en": "Tone Rion",
+        "ja": "兎眠りおん"
+      },
+      "owners": [
+        "DEARSTAGE Inc."
+      ],
+      "authors": [
+        "Yumemi Nemu (夢眠ねむ)"
+      ],
+      "homepageUrl": "http://nemurion.com/",
+      "variants": [
+        {
+          "id": "tone-rion-v3",
+          "name": "Tone Rion",
+          "names": {
+            "en": "Tone Rion",
+            "ja": "兎眠りおん"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://www.vocaloid.com/en/products/show/v4l_tone_rion_en",
+          "tags": [
+            "vocaloid",
+            "female",
+            "lang:ja"
+          ]
+        },
+        {
+          "id": "tone-rion-v4",
+          "name": "Tone Rion V4",
+          "names": {
+            "en": "Tone Rion V4",
+            "ja": "兎眠りおんV4"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://www.vocaloid.com/en/products/show/v4l_tone_rion_en",
+          "tags": [
+            "vocaloid",
+            "female",
+            "lang:ja"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tonio",
+      "name": "TONIO",
+      "names": {
+        "en": "TONIO",
+        "ja": "トニオ"
+      },
+      "owners": [
+        "ZERO-G"
+      ],
+      "authors": [
+        "Unknown Voice Provider"
+      ],
+      "homepageUrl": "http://www.zero-g.co.uk/store/vocaloid-tonio-p488.php",
+      "variants": [
+        {
+          "id": "tonio-v2",
+          "name": "TONIO",
+          "names": {
+            "en": "TONIO",
+            "ja": "トニオ"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "http://www.zero-g.co.uk/store/vocaloid-tonio-p488.php",
+          "tags": [
+            "vocaloid",
+            "male",
+            "lang:en"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "toshimi",
+      "name": "Toshimi",
+      "names": {
+        "en": "Toshimi",
+        "ja": "プロフィール"
+      },
+      "owners": [
+        "Salem Wasteland"
+      ],
+      "authors": [
+        "choir-esq"
+      ],
+      "homepageUrl": "https://utau.felinewasteland.com/vb/toshimi",
+      "variants": [
+        {
+          "id": "toshimi-rp",
+          "name": "TOSHIMI Repent",
+          "names": {
+            "en": "TOSHIMI Repent",
+            "ja": "トシミ・レーペント"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://drive.google.com/file/d/1aNjFZsSy2aujjaAJBK9xM_KRsM4S_3yW/view?usp=sharing",
+          "tags": [
+            "utau",
+            "openutau",
+            "cvvc",
+            "multipitch",
+            "multiexpression",
+            "whisper",
+            "romaji encoded",
+            "kana aliases",
+            "katakana aliases",
+            "romaji aliases",
+            "androgynous",
+            "lang:jp",
+            "tenor"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tsukajima-yanagi",
+      "name": "Tsukajima Yanagi",
+      "names": {
+        "en": "Tsukajima Yanagi",
+        "ja": "塚島柳"
+      },
+      "owners": [
+        "MINTLEAF-P"
+      ],
+      "authors": [
+        "MINTLEAF-P"
+      ],
+      "homepageUrl": "https://sites.google.com/view/mintleafloid/tsukajima-yanagi",
+      "variants": [
+        {
+          "id": "tsukajima-yanagi-act3",
+          "name": "Tsukajima Yanagi CV ACT3",
+          "names": {
+            "en": "Tsukajima Yanagi CV ACT3",
+            "ja": "塚島柳 CV ACT3"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://www.mediafire.com/file/vgk1wh69eegztaq/Tsukajima_Yanagi_ACT3.zip/file",
+          "tags": [
+            "utau",
+            "monopitch"
+          ]
+        },
+        {
+          "id": "tsukajima-yanagi-act1",
+          "name": "Tsukajima Yanagi -REGULAR- CV",
+          "names": {
+            "en": "Tsukajima Yanagi -REGULAR- CV",
+            "ja": "塚島柳 -REGULAR- CV"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://www.mediafire.com/file/0693o2meevcpruu/Tsukajima_Yanagi_-REGULAR-_ACT1.zip/file",
+          "tags": [
+            "utau",
+            "monopitch"
+          ]
+        },
+        {
+          "id": "tsukajima-yanagi-supeshi",
+          "name": "Tsukajima Yanagi -SUPESHI- CV",
+          "names": {
+            "en": "Tsukajima Yanagi -SUPESHI- CV",
+            "ja": "塚島柳 -SUPESHI- CV"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": null,
+          "tags": [
+            "utau",
+            "monopitch",
+            "deprecated"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "umidaji",
+      "name": "Umidaji",
+      "names": {
+        "en": "Umidaji",
+        "ja": "海ダージ"
+      },
+      "owners": [
+        "Team Brapa",
+        "Patiu"
+      ],
+      "authors": [
+        "Patiu"
+      ],
+      "homepageUrl": "https://www.teambrapa.com.br/umidaji#voicebanks",
+      "variants": [
+        {
+          "id": "umidaji-beta",
+          "name": "Umidaji Beta",
+          "names": {
+            "en": "Umidaji Beta",
+            "ja": "海ダージBETA"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://www.teambrapa.com.br/beta",
+          "tags": [
+            "diffsinger",
+            "openutau",
+            "lang:pt",
+            "lang:en",
+            "lang:ja",
+            "lang:es",
+            "female"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "utatane-piko",
+      "name": "Utatane Piko",
+      "names": {
+        "en": "Utatane Piko",
+        "ja": "歌手音ピコ"
+      },
+      "owners": [
+        "Ki/oon Records"
+      ],
+      "authors": [
+        "PIKO (ピコ)"
+      ],
+      "homepageUrl": "https://www.kioon.com/vocaloid/piko/",
+      "variants": [
+        {
+          "id": "utatane-piko-v2",
+          "name": "Utatane Piko",
+          "names": {
+            "en": "Utatane Piko",
+            "ja": "歌手音ピコ"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://www.kioon.com/vocaloid/piko/",
+          "tags": [
+            "vocaloid",
+            "male",
+            "lang:ja"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "uzuhi",
+      "name": "Uzuhi",
+      "names": {
+        "en": "Uzuhi",
+        "ja": "太陽"
+      },
+      "owners": [
+        "GraySlate"
+      ],
+      "authors": [
+        "GraySlate"
+      ],
+      "homepageUrl": "https://assbackwardsp.wixsite.com/utaubackwards",
+      "variants": [
+        {
+          "id": "uzuhi-jpn",
+          "name": "Uzuhi VCV Japanese",
+          "names": {
+            "en": "Uzuhi VCV Japanese",
+            "ja": "太陽 VCV"
+          },
+          "fileUrl": "https://www.mediafire.com/file/qss649d1na79k4i/Uzuhi_VCV_JPN.zip/file",
+          "downloadPageUrl": null,
+          "tags": [
+            "utau",
+            "lang:ja",
+            "male",
+            "monopitch",
+            "vcv"
+          ]
+        },
+        {
+          "id": "uzuhi-eng",
+          "name": "Uzuhi GrayGlish 2.0",
+          "names": {
+            "en": "Uzuhi GrayGlish 2.0",
+            "ja": "太陽 GrayGlish 2.0"
+          },
+          "fileUrl": "https://www.mediafire.com/file/10qutqbf9rypb1f/Uzuhi_GrayGlish_2.zip/file",
+          "downloadPageUrl": null,
+          "tags": [
+            "utau",
+            "lang:en",
+            "x-sampa",
+            "male",
+            "monopitch"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vy1-vocaloid",
+      "name": "VY1",
+      "names": {
+        "en": "VY1"
+      },
+      "owners": [
+        "Yamaha"
+      ],
+      "authors": [
+        "Unknown Voice Provider"
+      ],
+      "homepageUrl": "https://www.vocaloid.com/en/products/show/v5vb_vy1_en",
+      "variants": [
+        {
+          "id": "vy1-vocaloid-v2",
+          "name": "VY1",
+          "names": {
+            "en": "VY1"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://www.vocaloid.com/lineup/vocaloid3/vy1.html",
+          "tags": [
+            "vocaloid",
+            "female",
+            "lang:ja"
+          ]
+        },
+        {
+          "id": "vy1-vocaloid-v3",
+          "name": "VY1V3",
+          "names": {
+            "en": "VY1V3"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://www.vocaloid.com/lineup/vocaloid3/vy1v3.html",
+          "tags": [
+            "vocaloid",
+            "female",
+            "lang:ja"
+          ]
+        },
+        {
+          "id": "vy1-vocaloid-v4",
+          "name": "VY1V4",
+          "names": {
+            "en": "VY1V4"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://web.archive.org/web/*/https://net.vocaloid.com/products/show/3",
+          "tags": [
+            "vocaloid",
+            "female",
+            "lang:ja"
+          ]
+        },
+        {
+          "id": "vy1-vocaloid-v5",
+          "name": "VY1V5",
+          "names": {
+            "en": "VY1V5"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://www.vocaloid.com/en/products/show/v5vb_vy1_en",
+          "tags": [
+            "vocaloid",
+            "female",
+            "lang:ja"
+          ]
+        },
+        {
+          "id": "vy1-vocaloid-keyboard",
+          "name": "VY1 (KB-100)",
+          "names": {
+            "en": "VY1 (KB-100)"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://jp.yamaha.com/products/music_production/synthesizers/vkb-100/index.html",
+          "tags": [
+            "vocaloid",
+            "female",
+            "lang:ja",
+            "hardware"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vy2-vocaloid",
+      "name": "VY2",
+      "names": {
+        "en": "VY2"
+      },
+      "owners": [
+        "Yamaha"
+      ],
+      "authors": [
+        "Unknown Voice Provider"
+      ],
+      "homepageUrl": "https://www.vocaloid.com/en/products/show/v5vb_vy2_en",
+      "variants": [
+        {
+          "id": "vy2-vocaloid-v2",
+          "name": "VY2",
+          "names": {
+            "en": "VY2"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://www.vocaloid.com/lineup/vocaloid3/vy2.html",
+          "tags": [
+            "vocaloid",
+            "male",
+            "lang:ja"
+          ]
+        },
+        {
+          "id": "vy2-vocaloid-v3",
+          "name": "VY2V3",
+          "names": {
+            "en": "VY2V3"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://www.vocaloid.com/products/show/v3l_vy2v3",
+          "tags": [
+            "vocaloid",
+            "male",
+            "lang:ja"
+          ]
+        },
+        {
+          "id": "vy2-vocaloid-v5",
+          "name": "VY2V5",
+          "names": {
+            "en": "VY2V5"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://www.vocaloid.com/en/products/show/v5vb_vy2_en",
+          "tags": [
+            "vocaloid",
+            "male",
+            "lang:ja"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wakae-sota",
+      "name": "Wakae Sota",
+      "names": {
+        "en": "Wakae Sota",
+        "ja": "若詠喪太"
+      },
+      "owners": [
+        "GRAVEKIND"
+      ],
+      "authors": [
+        "GRAVEKIND"
+      ],
+      "homepageUrl": "https://bowlroll.net/file/342999",
+      "variants": [
+        {
+          "id": "wakae-sota-cvvc",
+          "name": "Wakae Sota CVVC",
+          "names": {
+            "en": "Wakae Sota CVVC",
+            "ja": "若詠喪太 CVVC"
+          },
+          "fileUrl": "https://storage-file-download-common.bowlroll.cloud/storage/eyJhbGciOiJIUzUxMiJ9.eyJleHAiOjE3NjM0NTI2NTQsInB1YmxpYyI6ZmFsc2UsImJ1Y2tldCI6ImZpbGUiLCJkaXNwb3NpdGlvbiI6IkF0dGFjaG1lbnQiLCJyZXNvdXJjZS1pZCI6IjM0Mjk5OSIsInJldmlzaW9uIjoxfQ.frR41Y1EUOBk1rquN5wBbJ98y-tSmkYZiDfEItqPZubFhPNLrqN5Auc1_T-gJNWdp74wjc4wLSEa4lnyELAbwQ",
+          "downloadPageUrl": "https://bowlroll.net/file/342999",
+          "tags": [
+            "utau",
+            "multipitch",
+            "cvvc",
+            "lang:ja",
+            "male",
+            "tenor"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "yamako",
+      "name": "Yamako",
+      "names": {
+        "en": "Yamako",
+        "ja": "病子"
+      },
+      "owners": [
+        "GraySlate"
+      ],
+      "authors": [
+        "GraySlate"
+      ],
+      "homepageUrl": null,
+      "variants": [
+        {
+          "id": "yamako-cvvc",
+          "name": "Yamako CVVC",
+          "names": {
+            "en": "Yamako CVVC",
+            "ja": "病子 CVVC"
+          },
+          "fileUrl": "https://www.mediafire.com/file/0b7no4yt7c44cj5/Yamako_CVVC.zip/file",
+          "downloadPageUrl": null,
+          "tags": [
+            "utau",
+            "openutau",
+            "cvvc",
+            "female",
+            "monopitch",
+            "lang:ja",
+            "joke"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "yuina-harune",
+      "name": "Yuina Harune",
+      "names": {
+        "en": "Yuina Harune",
+        "ja": "結菜はる音"
+      },
+      "owners": [
+        "GraySlate"
+      ],
+      "authors": [
+        "GraySlate"
+      ],
+      "homepageUrl": null,
+      "variants": [
+        {
+          "id": "yuina-harune-vcv",
+          "name": "Yuina Harune VCV",
+          "names": {
+            "en": "Yuina Harune VCV",
+            "ja": "結菜はる音 VCV"
+          },
+          "fileUrl": "https://www.mediafire.com/file/qdmks5eykii6yc3/Yuina_Harune_VCV.zip/file",
+          "downloadPageUrl": null,
+          "tags": [
+            "utau",
+            "openutau",
+            "vcv",
+            "lang:ja",
+            "female",
+            "multipitch"
+          ]
+        },
+        {
+          "id": "yuina-harune-eng",
+          "name": "Yuina Harune English",
+          "names": {
+            "en": "Yuina Harune English",
+            "ja": "結菜はる音 ENG"
+          },
+          "fileUrl": "https://www.mediafire.com/file/4o80hjpwfxziea8/Yuina_Harune_ENG.zip/file",
+          "downloadPageUrl": null,
+          "tags": [
+            "utau",
+            "openutau",
+            "multipitch",
+            "female",
+            "cvvc",
+            "lang:en",
+            "x-sampa"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "zhibin",
+      "name": "Zhibin",
+      "names": {
+        "en": "Zhibin",
+        "zh": "挚彬"
+      },
+      "owners": [
+        "赤松_Akamatsu"
+      ],
+      "authors": [
+        "赤松_Akamatsu"
+      ],
+      "homepageUrl": "https://zhibin.club/#singers",
+      "variants": [
+        {
+          "id": "zhibin-diffsinger",
+          "name": "Zhibin DiffSinger",
+          "names": {
+            "en": "Zhibin DiffSinger",
+            "zh": "挚彬 DiffSinger"
+          },
+          "fileUrl": null,
+          "downloadPageUrl": "https://pan.quark.cn/s/254f030af8cb",
+          "tags": [
+            "diffsinger",
+            "lang:zh"
+          ]
+        }
+      ]
+    }
+  ]
+}

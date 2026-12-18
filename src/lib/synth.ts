@@ -1,6 +1,7 @@
-import type { Note, VoiceProfile, VoiceTweaks } from './types';
+import type { BackingTrackId, Note, VoiceProfile, VoiceTweaks } from './types';
 import { parseSyllable, type ConsonantPlan, type SyllablePlan, type VowelKey } from './lyrics';
 import { beatsToSeconds, clamp, midiToFreq, TAIL_SECONDS, TOTAL_BEATS } from './music';
+import { renderBackingTrack } from './backing';
 
 export interface RenderOptions {
   notes: Note[];
@@ -8,6 +9,8 @@ export interface RenderOptions {
   voice: VoiceProfile;
   tweaks: VoiceTweaks;
   harmony: boolean;
+  backingTrack?: BackingTrackId;
+  backingVolume?: number;
   totalBeats?: number;
   sampleRate?: number;
   tailSeconds?: number;
@@ -702,7 +705,8 @@ export function renderSong(options: RenderOptions): RenderedSong {
   const bpm = clamp(options.bpm, 40, 240);
   const totalBeats = Math.max(TOTAL_BEATS, options.totalBeats ?? TOTAL_BEATS);
   const lastEnd = options.notes.reduce((max, note) => Math.max(max, note.start + note.dur), 0);
-  const duration = beatsToSeconds(Math.max(totalBeats, lastEnd), bpm) + (options.tailSeconds ?? TAIL_SECONDS);
+  const songBeats = Math.max(totalBeats, lastEnd);
+  const duration = beatsToSeconds(songBeats, bpm) + (options.tailSeconds ?? TAIL_SECONDS);
   const samples = Math.max(1, Math.ceil(duration * sr));
   const dry = new Float32Array(samples);
 
@@ -727,6 +731,21 @@ export function renderSong(options: RenderOptions): RenderedSong {
     for (let i = 0; i < samples; i += 1) {
       left[i] = dry[i] * 0.88 + wetLeft[i] * 0.2;
       right[i] = dry[i] * 0.88 + wetRight[i] * 0.2;
+    }
+
+    if (options.backingTrack && options.backingTrack !== 'none' && (options.backingVolume ?? 0) > 0) {
+      renderBackingTrack({
+        track: options.backingTrack,
+        bpm,
+        totalBeats: songBeats,
+        volume: options.backingVolume ?? 0,
+        sampleRate: sr,
+        left,
+        right,
+      });
+    }
+
+    for (let i = 0; i < samples; i += 1) {
       const magnitude = Math.max(Math.abs(left[i]), Math.abs(right[i]));
       if (magnitude > peak) peak = magnitude;
     }

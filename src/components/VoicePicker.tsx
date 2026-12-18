@@ -5,16 +5,15 @@ interface VoicePickerProps {
   voices: VoiceProfile[];
   selectedId: string;
   isPlaying: boolean;
-  isLite: boolean;
   onSelect: (id: string) => void;
 }
 
-export function VoicePicker({ voices, selectedId, isPlaying, isLite, onSelect }: VoicePickerProps) {
+export function VoicePicker({ voices, selectedId, isPlaying, onSelect }: VoicePickerProps) {
   return (
     <div
-      className={`voice-grid${isLite ? ' is-lite' : ''}`}
+      className={`voice-grid${voices.length === 1 ? ' is-single' : ''}`}
       role="radiogroup"
-      aria-label="Voicebank"
+      aria-label="Built-in voice"
     >
       {voices.map((voice) => {
         const active = voice.id === selectedId;

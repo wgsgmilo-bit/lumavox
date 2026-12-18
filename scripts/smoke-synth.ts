@@ -1,5 +1,7 @@
 import { DEMO_BPM, DEMO_LYRIC_TEXT, DEMO_NOTES } from '../src/data/demo';
 import { VOICES } from '../src/data/voices';
+import { CATALOG_SINGER_COUNT, CATALOG_VARIANT_COUNT } from '../src/data/catalog';
+import { BACKING_TRACKS, LITE_BACKING_TRACKS } from '../src/lib/backing';
 import { fitLyrics, parseSyllable, splitLyricLine } from '../src/lib/lyrics';
 import { DEFAULT_TWEAKS, midiToName, TAIL_SECONDS, beatsToSeconds, TOTAL_BEATS } from '../src/lib/music';
 import { renderSong } from '../src/lib/synth';
@@ -9,6 +11,19 @@ function fail(message: string): never {
   console.error(`FAIL: ${message}`);
   process.exit(1);
 }
+
+if (VOICES.length !== 1 || VOICES[0].id !== 'luma') {
+  fail('Luma must be the only built-in voice.');
+}
+if (CATALOG_SINGER_COUNT < 100 || CATALOG_VARIANT_COUNT < 300) {
+  fail('The GitHub voice catalog is missing or incomplete.');
+}
+if (LITE_BACKING_TRACKS.length !== 2 || BACKING_TRACKS.length !== 4) {
+  fail('Backing track lists do not match the edition limits.');
+}
+console.log(
+  `catalog: ${CATALOG_SINGER_COUNT} singers, ${CATALOG_VARIANT_COUNT} variants; backing tracks: ${BACKING_TRACKS.length} (lite ${LITE_BACKING_TRACKS.length})`,
+);
 
 const tokens = splitLyricLine(DEMO_LYRIC_TEXT);
 console.log(`demo syllables: ${tokens.length} (notes: ${DEMO_NOTES.length})`);
@@ -94,5 +109,43 @@ for (const voice of VOICES) {
 }
 
 if (new Set(signatures.values()).size !== VOICES.length) fail('Voices sound identical in the smoke test.');
+
+const luma = VOICES[0];
+const vocalOnly = renderSong({
+  notes: fitted.notes,
+  bpm: DEMO_BPM,
+  voice: luma,
+  tweaks: { ...DEFAULT_TWEAKS },
+  harmony: false,
+  sampleRate,
+});
+
+for (const track of BACKING_TRACKS) {
+  if (track.id === 'none') continue;
+  const song = renderSong({
+    notes: fitted.notes,
+    bpm: DEMO_BPM,
+    voice: luma,
+    tweaks: { ...DEFAULT_TWEAKS },
+    harmony: false,
+    backingTrack: track.id,
+    backingVolume: 30,
+    sampleRate,
+  });
+  let bad = 0;
+  let peak = 0;
+  let difference = 0;
+  for (let i = 0; i < song.left.length; i += 1) {
+    if (!Number.isFinite(song.left[i]) || !Number.isFinite(song.right[i])) bad += 1;
+    peak = Math.max(peak, Math.abs(song.left[i]), Math.abs(song.right[i]));
+    difference += Math.abs(song.left[i] - vocalOnly.left[i]);
+  }
+  console.log(
+    `backing ${track.id.padEnd(11)} peak=${peak.toFixed(3)} diff=${difference.toFixed(1)}`,
+  );
+  if (bad > 0) fail(`${track.name} has non-finite samples.`);
+  if (peak < 0.85 || peak > 0.9001) fail(`${track.name} was not normalized to a safe peak.`);
+  if (difference < 1) fail(`${track.name} did not change the mix.`);
+}
 
 console.log(`demo range: ${midiToName(60)}–${midiToName(83)}; all smoke checks passed.`);

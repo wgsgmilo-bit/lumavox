@@ -2,6 +2,14 @@ import { useCallback, useEffect, useRef, useState } from 'react';
 import type { CSSProperties } from 'react';
 import { DEMO_BPM, DEMO_LYRIC_TEXT, DEMO_NAME, DEMO_NOTES, DEMO_VOICE_ID } from './data/demo';
 import { LITE_VOICES, VOICES, getVoice } from './data/voices';
+import { CATALOG_SINGER_COUNT } from './data/catalog';
+import {
+  BACKING_TRACKS,
+  DEFAULT_BACKING_TRACK,
+  DEFAULT_BACKING_VOLUME,
+  LITE_BACKING_TRACKS,
+  isBackingTrackId,
+} from './lib/backing';
 import { fitLyrics, splitLyricLine } from './lib/lyrics';
 import {
   DEFAULT_TWEAKS,
@@ -19,11 +27,12 @@ import {
   slugify,
 } from './lib/music';
 import { useSinger } from './hooks/useSinger';
-import type { Edition, Note, NoticeTone, VoiceTweaks } from './lib/types';
+import type { BackingTrackId, Edition, Note, NoticeTone, VoiceTweaks } from './lib/types';
 import { exportSongAsWav } from './lib/export-audio';
 import { Inspector } from './components/Inspector';
 import { PianoRoll } from './components/PianoRoll';
 import { VoicePicker } from './components/VoicePicker';
+import { VoiceLibrary } from './components/VoiceLibrary';
 import {
   DownloadIcon,
   LogoMark,
@@ -48,6 +57,8 @@ interface StoredProject {
   voiceId: string;
   tweaks: VoiceTweaks;
   harmony: boolean;
+  backingTrack: BackingTrackId;
+  backingVolume: number;
   lyricText: string;
 }
 
@@ -58,6 +69,8 @@ interface InitialState {
   voiceId: string;
   tweaks: VoiceTweaks;
   harmony: boolean;
+  backingTrack: BackingTrackId;
+  backingVolume: number;
   lyricText: string;
 }
 
@@ -80,6 +93,8 @@ function makeInitialState(): InitialState {
     voiceId: DEMO_VOICE_ID,
     tweaks: { ...DEFAULT_TWEAKS },
     harmony: false,
+    backingTrack: DEFAULT_BACKING_TRACK,
+    backingVolume: DEFAULT_BACKING_VOLUME,
     lyricText: DEMO_LYRIC_TEXT,
   };
 
@@ -94,6 +109,12 @@ function makeInitialState(): InitialState {
       typeof stored.voiceId === 'string' && allowedVoices.some((voice) => voice.id === stored.voiceId)
         ? stored.voiceId
         : DEMO_VOICE_ID;
+    const allowedBackingTracks = IS_LITE ? LITE_BACKING_TRACKS : BACKING_TRACKS;
+    const backingTrack =
+      isBackingTrackId(stored.backingTrack) &&
+      allowedBackingTracks.some((track) => track.id === stored.backingTrack)
+        ? stored.backingTrack
+        : DEFAULT_BACKING_TRACK;
 
     const notes: Note[] = [];
     for (const item of stored.notes) {
@@ -136,6 +157,8 @@ function makeInitialState(): InitialState {
         vibrato: cleanTweak(stored.tweaks?.vibrato),
       },
       harmony: !IS_LITE && stored.harmony === true,
+      backingTrack,
+      backingVolume: cleanTweak(stored.backingVolume, DEFAULT_BACKING_VOLUME),
       lyricText: typeof stored.lyricText === 'string' ? stored.lyricText.slice(0, 600) : DEMO_LYRIC_TEXT,
     };
   } catch {
@@ -200,6 +223,8 @@ export default function App() {
   const [bpm, setBpm] = useState(initial.bpm);
   const [tweaks, setTweaks] = useState<VoiceTweaks>(initial.tweaks);
   const [harmony, setHarmony] = useState(initial.harmony);
+  const [backingTrack, setBackingTrack] = useState<BackingTrackId>(initial.backingTrack);
+  const [backingVolume, setBackingVolume] = useState(initial.backingVolume);
   const [lyricText, setLyricText] = useState(initial.lyricText);
   const [notice, setNotice] = useState<Notice | null>(null);
   const [exporting, setExporting] = useState(false);
@@ -207,9 +232,14 @@ export default function App() {
   const noteCounter = useRef(1);
 
   const availableVoices = IS_LITE ? LITE_VOICES : VOICES;
+  const availableBackingTracks = IS_LITE ? LITE_BACKING_TRACKS : BACKING_TRACKS;
   const voice = getVoice(IS_LITE && !LITE_VOICES.some((item) => item.id === voiceId) ? 'luma' : voiceId);
   const effectiveTweaks = IS_LITE ? LITE_TWEAKS : tweaks;
   const effectiveHarmony = IS_LITE ? false : harmony;
+  const effectiveBackingTrack = availableBackingTracks.some((track) => track.id === backingTrack)
+    ? backingTrack
+    : DEFAULT_BACKING_TRACK;
+  const effectiveBackingVolume = clamp(backingVolume, 0, 100);
 
   const player = useSinger({
     notes,
@@ -217,6 +247,8 @@ export default function App() {
     voice,
     tweaks: effectiveTweaks,
     harmony: effectiveHarmony,
+    backingTrack: effectiveBackingTrack,
+    backingVolume: effectiveBackingVolume,
   });
 
   const showNotice = useCallback((message: string, tone: NoticeTone = 'ok') => {
@@ -236,6 +268,8 @@ export default function App() {
       voiceId: voice.id,
       tweaks: effectiveTweaks,
       harmony: effectiveHarmony,
+      backingTrack: effectiveBackingTrack,
+      backingVolume: effectiveBackingVolume,
       lyricText,
     };
     try {
@@ -243,7 +277,17 @@ export default function App() {
     } catch {
       // Private browsing or full storage: the app still works for this session.
     }
-  }, [bpm, effectiveHarmony, effectiveTweaks, lyricText, notes, projectName, voice.id]);
+  }, [
+    bpm,
+    effectiveBackingTrack,
+    effectiveBackingVolume,
+    effectiveHarmony,
+    effectiveTweaks,
+    lyricText,
+    notes,
+    projectName,
+    voice.id,
+  ]);
 
   useEffect(() => {
     document.title = projectName.trim()
@@ -311,6 +355,18 @@ export default function App() {
     setTweaks((previous) => ({ ...previous, [key]: clamp(value, 0, 100) }));
   }, []);
 
+  const changeBackingTrack = useCallback(
+    (value: BackingTrackId) => {
+      if (!availableBackingTracks.some((track) => track.id === value)) return;
+      setBackingTrack(value);
+    },
+    [availableBackingTracks],
+  );
+
+  const changeBackingVolume = useCallback((value: number) => {
+    setBackingVolume(clamp(value, 0, 100));
+  }, []);
+
   const fitLyricsToMelody = useCallback(() => {
     if (notes.length === 0) {
       showNotice('Add a note or two first, then fit your lyrics.', 'warn');
@@ -345,6 +401,8 @@ export default function App() {
     setBpm(DEMO_BPM);
     setTweaks({ ...DEFAULT_TWEAKS });
     setHarmony(false);
+    setBackingTrack(DEFAULT_BACKING_TRACK);
+    setBackingVolume(DEFAULT_BACKING_VOLUME);
     setLyricText(DEMO_LYRIC_TEXT);
     showNotice('Demo song restored.', 'ok');
   }, [showNotice]);
@@ -517,9 +575,12 @@ export default function App() {
 
         <div className="top-actions">
           {IS_LITE ? (
-            <span className="lite-chip" title="Web Lite has two voices and fewer features.">
+            <span
+              className="lite-chip"
+              title="Web Lite has Luma, the GitHub voice library, and one backing track."
+            >
               <SparkleIcon size={12} />
-              2 voices
+              {CATALOG_SINGER_COUNT} in library
             </span>
           ) : (
             <button
@@ -578,14 +639,16 @@ export default function App() {
             voices={availableVoices}
             selectedId={voice.id}
             isPlaying={player.isPlaying}
-            isLite={IS_LITE}
             onSelect={selectVoice}
           />
 
           <p className="voice-note">
             <span className="voice-note-dot" aria-hidden="true" />
-            Miku here is a fan-made tribute voice made with LumaVox&apos;s own synth. It is not an
-            official Vocaloid voicebank.
+            <span>
+              Luma is the only built-in voice. The Voice Library lists {CATALOG_SINGER_COUNT}{' '}
+              existing singing voices from GitHub.{' '}
+              <a href="#voice-library">Browse the library</a>
+            </span>
           </p>
 
           <section className="roll-section" aria-label="Melody editor">
@@ -620,6 +683,8 @@ export default function App() {
               </p>
             </div>
           </section>
+
+          <VoiceLibrary />
         </section>
 
         <Inspector
@@ -629,11 +694,16 @@ export default function App() {
           voice={voice}
           tweaks={effectiveTweaks}
           harmony={effectiveHarmony}
+          backingTracks={availableBackingTracks}
+          backingTrack={effectiveBackingTrack}
+          backingVolume={effectiveBackingVolume}
           lyricText={lyricText}
           onUpdateNote={updateNote}
           onDeleteNote={deleteNote}
           onTweakChange={changeTweaks}
           onHarmonyChange={setHarmony}
+          onBackingTrackChange={changeBackingTrack}
+          onBackingVolumeChange={changeBackingVolume}
           onLyricTextChange={setLyricText}
           onFitLyrics={fitLyricsToMelody}
           onResetDemo={resetDemo}

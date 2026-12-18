@@ -41,6 +41,8 @@ export interface VoiceProfile {
   vibratoRamp: number;
 }
 
+export type BackingTrackId = 'none' | 'warm-pad' | 'night-pulse' | 'soft-keys';
+
 export type Edition = 'lite' | 'full';
 
 export type NoticeTone = 'ok' | 'warn' | 'error';

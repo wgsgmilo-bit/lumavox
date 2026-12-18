@@ -1,5 +1,6 @@
 import type { CSSProperties } from 'react';
-import type { Edition, Note, VoiceProfile, VoiceTweaks } from '../lib/types';
+import type { BackingTrackId, Edition, Note, VoiceProfile, VoiceTweaks } from '../lib/types';
+import type { BackingTrackInfo } from '../lib/backing';
 import {
   MIN_NOTE_BEATS,
   TOTAL_BEATS,
@@ -32,11 +33,16 @@ interface InspectorProps {
   voice: VoiceProfile;
   tweaks: VoiceTweaks;
   harmony: boolean;
+  backingTracks: BackingTrackInfo[];
+  backingTrack: BackingTrackId;
+  backingVolume: number;
   lyricText: string;
   onUpdateNote: (id: string, patch: Partial<Note>) => void;
   onDeleteNote: (id: string) => void;
   onTweakChange: (key: keyof VoiceTweaks, value: number) => void;
   onHarmonyChange: (value: boolean) => void;
+  onBackingTrackChange: (value: BackingTrackId) => void;
+  onBackingVolumeChange: (value: number) => void;
   onLyricTextChange: (value: string) => void;
   onFitLyrics: () => void;
   onResetDemo: () => void;
@@ -77,11 +83,16 @@ export function Inspector({
   voice,
   tweaks,
   harmony,
+  backingTracks,
+  backingTrack,
+  backingVolume,
   lyricText,
   onUpdateNote,
   onDeleteNote,
   onTweakChange,
   onHarmonyChange,
+  onBackingTrackChange,
+  onBackingVolumeChange,
   onLyricTextChange,
   onFitLyrics,
   onResetDemo,
@@ -244,8 +255,9 @@ export function Inspector({
             <span className="card-kicker">STUDIO FEATURES</span>
             <h2>More in the full app</h2>
             <p>
-              Web Lite keeps two voices and the essentials. The Android, Windows, and Linux apps add
-              Ren and Hana, Voice Lab, octave doubling, and WAV export.
+              Web Lite keeps Luma, the GitHub voice library, and one backing track. The Android,
+              Windows, and Linux apps add Voice Lab, octave doubling, more backing tracks, and WAV
+              export.
             </p>
           </div>
         </section>
@@ -296,6 +308,43 @@ export function Inspector({
           </button>
         </section>
       )}
+
+      <section className="inspector-card backing-card" aria-label="Backing track">
+        <div className="card-head">
+          <span className="card-kicker">
+            <MusicNoteIcon size={13} />
+            BACKING TRACK
+          </span>
+          <span className="card-meta">{isLite ? 'LITE · 1 TRACK' : 'MIXED INTO WAV'}</span>
+        </div>
+
+        <label className="field">
+          <span className="field-label">Track</span>
+          <span className="select-wrap">
+            <select
+              className="select-input"
+              value={backingTrack}
+              onChange={(event) => onBackingTrackChange(event.target.value as BackingTrackId)}
+            >
+              {backingTracks.map((track) => (
+                <option key={track.id} value={track.id}>
+                  {track.name} — {track.blurb}
+                </option>
+              ))}
+            </select>
+          </span>
+        </label>
+
+        <div className="backing-volume">
+          <TweakSlider label="Volume" value={backingVolume} onChange={onBackingVolumeChange} />
+        </div>
+
+        <p className="field-help">
+          {isLite
+            ? 'Web Lite has one backing track. Studio adds more tracks and mixes the backing into WAV export.'
+            : 'The backing track plays with the song and is mixed into WAV export.'}
+        </p>
+      </section>
 
       <section className="inspector-card lyrics-card" aria-label="Fit lyrics">
         <div className="card-head">

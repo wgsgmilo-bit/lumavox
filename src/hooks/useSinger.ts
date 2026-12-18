@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
-import type { Note, VoiceProfile, VoiceTweaks } from '../lib/types';
+import type { BackingTrackId, Note, VoiceProfile, VoiceTweaks } from '../lib/types';
 import { renderSong, type RenderedSong } from '../lib/synth';
 import { beatsToSeconds, clamp, TAIL_SECONDS, TOTAL_BEATS } from '../lib/music';
 
@@ -9,6 +9,8 @@ export interface SingerOptions {
   voice: VoiceProfile;
   tweaks: VoiceTweaks;
   harmony: boolean;
+  backingTrack: BackingTrackId;
+  backingVolume: number;
 }
 
 export interface SingerPlayer {
@@ -35,14 +37,16 @@ function makeSignature(options: SingerOptions): string {
     voiceId: options.voice.id,
     tweaks: options.tweaks,
     harmony: options.harmony,
+    backingTrack: options.backingTrack,
+    backingVolume: options.backingVolume,
   });
 }
 
 export function useSinger(options: SingerOptions): SingerPlayer {
-  const { notes, bpm, voice, tweaks, harmony } = options;
+  const { notes, bpm, voice, tweaks, harmony, backingTrack, backingVolume } = options;
   const signature = useMemo(
-    () => makeSignature({ notes, bpm, voice, tweaks, harmony }),
-    [notes, bpm, voice, tweaks, harmony],
+    () => makeSignature({ notes, bpm, voice, tweaks, harmony, backingTrack, backingVolume }),
+    [notes, bpm, voice, tweaks, harmony, backingTrack, backingVolume],
   );
   const optionsRef = useRef(options);
   optionsRef.current = options;
@@ -127,6 +131,8 @@ export function useSinger(options: SingerOptions): SingerPlayer {
       voice: current.voice,
       tweaks: current.tweaks,
       harmony: current.harmony,
+      backingTrack: current.backingTrack,
+      backingVolume: current.backingVolume,
     });
     const next = { signature: sig, song };
     cachedRef.current = next;
@@ -159,6 +165,8 @@ export function useSinger(options: SingerOptions): SingerPlayer {
         voice: current.voice,
         tweaks: current.tweaks,
         harmony: current.harmony,
+        backingTrack: current.backingTrack,
+        backingVolume: current.backingVolume,
       });
       if (signatureRef.current !== signature) return;
       const next = { signature, song };

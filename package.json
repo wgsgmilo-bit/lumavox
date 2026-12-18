@@ -2,7 +2,7 @@
   "name": "lumavox",
   "version": "1.0.0",
   "private": true,
-  "description": "LumaVox — a free singing voice studio for Android, Windows, Linux, and the web.",
+  "description": "LumaVox — a free singing voice studio with Luma and a searchable GitHub voice library.",
   "author": "LumaVox contributors",
   "license": "MIT",
   "type": "module",
@@ -24,7 +24,8 @@
     "android:sync": "npm run build && cap sync android",
     "dist:win": "npm run build && electron-builder --win portable --x64 --publish never",
     "dist:linux": "npm run build && electron-builder --linux AppImage --x64 --publish never",
-    "smoke:synth": "tsx scripts/smoke-synth.ts"
+    "smoke:synth": "tsx scripts/smoke-synth.ts",
+    "catalog:update": "node scripts/fetch-voice-catalog.mjs"
   },
   "dependencies": {
     "@capacitor/android": "^9.2.0",
@@ -81,7 +82,7 @@
       "category": "AudioVideo",
       "syncDesktopName": true,
       "synopsis": "Singing voice studio",
-      "description": "Write lyrics, place notes, and synthesize a singing voice with Luma and friends.",
+      "description": "Write lyrics, place notes, synthesize with Luma, and search a library of existing singing voices from GitHub.",
       "target": [
         {
           "target": "AppImage",
