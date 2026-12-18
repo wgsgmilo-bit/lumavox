@@ -22,8 +22,8 @@
     "preview:lite": "vite preview --mode lite --port 4174",
     "icons": "node scripts/generate-icons.mjs",
     "android:sync": "npm run build && cap sync android",
-    "dist:win": "npm run build && electron-builder --win portable --x64",
-    "dist:linux": "npm run build && electron-builder --linux AppImage --x64",
+    "dist:win": "npm run build && electron-builder --win portable --x64 --publish never",
+    "dist:linux": "npm run build && electron-builder --linux AppImage --x64 --publish never",
     "smoke:synth": "tsx scripts/smoke-synth.ts"
   },
   "dependencies": {
