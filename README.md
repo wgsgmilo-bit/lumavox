@@ -38,7 +38,7 @@ The library has 118 singers, not 1,000+. No larger collection of existing, direc
 - **Lyrics** — type syllables separated by spaces or hyphens. "Spread over melody" fits the lyric syllables to the notes in time order.
 - **Playback** — Web Audio playback with a moving playhead, active-note highlight, loop, and Space-bar play/pause.
 - **Voice Library** — search 118 singers and 335 variants by name, owner, language, or tag. Open a singer to see variants and links to the voicebank.
-- **Voicebank import** (Studio) — load a UTAU or OpenUtau `.zip` voicebank and sing with its WAV samples. Web Lite does not include this.
+- **Voicebank import** (Studio) — load a UTAU or OpenUtau `.zip` or `.rar` voicebank and sing with its WAV samples. Web Lite does not include this.
 - **Backing tracks** — add a small procedural backing track under the vocal. Studio has Warm Pad, Night Pulse, and Soft Keys. Web Lite has Warm Pad only. Both editions have a volume control.
 - **Voice Lab** (Studio) — shape brightness, breathiness, vibrato, and other voice parameters.
 - **Octave double** (Studio) — layer a second voice an octave up or down.
@@ -48,11 +48,11 @@ The library has 118 singers, not 1,000+. No larger collection of existing, direc
 
 ## Import a UTAU / OpenUtau voicebank (Studio)
 
-Studio can import a voicebank from a `.zip` file:
+Studio can import a voicebank from a `.zip` or `.rar` file:
 
-1. Download a UTAU or OpenUtau voicebank `.zip` from the Voice Library (or another source).
-2. Open LumaVox Studio and click **Import UTAU / OpenUtau voicebank (.zip)**.
-3. Pick the `.zip` file. LumaVox reads the `oto.ini` and WAV samples, then selects the new voice.
+1. Download a UTAU or OpenUtau voicebank `.zip` or `.rar` from the Voice Library (or another source).
+2. Open LumaVox Studio and click **Import UTAU / OpenUtau voicebank (.zip, .rar)**.
+3. Pick the file. LumaVox reads the `oto.ini` and WAV samples, then selects the new voice.
 4. Set note lyrics to syllables the bank supports, such as `a`, `ka`, `la`, or Japanese kana. Play the song.
 
 How it works:
@@ -62,7 +62,8 @@ How it works:
 - Stores the imported voice in the browser or app storage (IndexedDB). A very large bank may not fit; LumaVox will say so, and the voice works until you reload.
 - There is no file size limit. Very large voicebanks can use a lot of memory and storage, and may slow down or crash your device.
 - **Imported files** lists every imported voice with a **Delete** button. Use it to remove a file and free space.
-- Limits: `.zip` only. `.rar` and `.7z` are not supported. ZIP64 archives over 4 GB are not supported. Vocaloid and DiffSinger voicebanks are not supported.
+- Limits: `.zip` and `.rar` are supported. `.7z` is not supported. Password-protected RAR files and multi-part RAR files (`.part1.rar`, `.part2.rar`, and so on) are not supported. ZIP64 archives over 4 GB are not supported. Vocaloid and DiffSinger voicebanks are not supported.
+- RAR files are read in the browser with `node-unrar-js`, which uses the official UnRAR code. Its license is in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 - The Voice Lab sliders work on Luma only. Octave double works with imported voices.
 - Check the voicebank license before you use it.
 
@@ -174,7 +175,10 @@ src/
     synth.ts              Formant-additive singing synthesizer and sample-voice playback
     backing.ts            Procedural backing tracks
     voicebank.ts          UTAU/OpenUtau import, WAV decode, alias matching, IndexedDB
+    archive.ts            Archive interface, path cleanup, ZIP/RAR detection
     zip.ts                Small ZIP reader for voicebanks
+    rar.ts                RAR and RAR5 reader for voicebanks (node-unrar-js)
+    unrar-wasm.ts         Inlined UnRAR WebAssembly binary for browser builds
     lyrics.ts             Syllable parsing and lyric fitting
     music.ts              Notes, timing, pitch helpers
     wav.ts                WAV encoding
@@ -198,7 +202,7 @@ downloads/
 - The library currently has 118 singers and 335 variants. It is not 1,000+ because no larger collection of existing, directly usable singing voices was found on GitHub.
 - The Android APK from CI is a debug build. It is installable on a device, but it is not signed for the Play Store.
 - The Windows and Linux desktop builds are unsigned. Windows SmartScreen may show a warning until the app is code-signed.
-- **Voicebank import** (Studio) is a basic sample player, not a full UTAU engine. It supports `.zip` files with `oto.ini` and WAV samples. There is no file size limit, but very large banks depend on device memory and storage and may slow down or crash the device. Vocaloid and DiffSinger banks are not supported. Pronunciation is approximate for complex English words.
+- **Voicebank import** (Studio) is a basic sample player, not a full UTAU engine. It supports `.zip` and `.rar` files with `oto.ini` and WAV samples. Password-protected and multi-part RAR files are not supported. There is no file size limit, but very large banks depend on device memory and storage and may slow down or crash the device. Vocaloid and DiffSinger banks are not supported. Pronunciation is approximate for complex English words.
 - Web Lite intentionally has no Voice Lab, no octave doubling, no WAV export, no voicebank import, and one backing track.
 
 ## Third-party data

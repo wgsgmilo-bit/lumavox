@@ -1,7 +1,12 @@
 import type { Note, VoiceProfile } from './types';
 import { parseSyllable, type VowelKey } from './lyrics';
 import { clamp, midiToFreq } from './music';
-import { ZipArchive, normalizeZipPath, type ZipEntry } from './zip';
+import {
+  normalizeArchivePath,
+  openVoiceArchive,
+  type ArchiveEntry,
+  type VoiceArchive,
+} from './archive';
 
 export interface OtoEntry {
   alias: string;
@@ -589,7 +594,7 @@ export class SampleVoiceBank {
   aliasCount: number;
   wavCount: number;
 
-  private readonly zip: ZipArchive;
+  private readonly archive: VoiceArchive;
   private entries: OtoEntry[] | null = null;
   private aliasMap = new Map<string, OtoEntry[]>();
   private fallbackEntry: OtoEntry | null = null;
@@ -602,14 +607,14 @@ export class SampleVoiceBank {
     id: string,
     name: string,
     fileName: string,
-    zip: ZipArchive,
+    archive: VoiceArchive,
     aliasCount = 0,
     wavCount = 0,
   ) {
     this.id = id;
     this.name = name;
     this.fileName = fileName;
-    this.zip = zip;
+    this.archive = archive;
     this.aliasCount = aliasCount;
     this.wavCount = wavCount;
   }
@@ -670,7 +675,7 @@ export class SampleVoiceBank {
   }
 
   private async parse(): Promise<void> {
-    const files = this.zip.list();
+    const files = await this.archive.list();
     const wavs = files.filter((path) => /\.wav$/i.test(path));
     const otoFiles = files.filter((path) => /(^|\/)oto\.ini$/i.test(path));
     if (otoFiles.length === 0) {
@@ -690,7 +695,7 @@ export class SampleVoiceBank {
     for (const otoPath of otoFiles) {
       let text: string;
       try {
-        text = decodeText(await this.zip.extract(otoPath));
+        text = decodeText(await this.archive.extract(otoPath));
       } catch {
         continue;
       }
@@ -699,13 +704,13 @@ export class SampleVoiceBank {
       const folder = otoPath.includes('/') ? otoPath.slice(0, otoPath.lastIndexOf('/')) : '';
       const folderMidi = parsePitchFromFolder(folder);
       for (const line of lines) {
-        let wav: ZipEntry | undefined;
-        const relative = normalizeZipPath(folder ? `${folder}/${line.wavName}` : line.wavName);
-        if (relative) wav = this.zip.find(relative);
+        let wav: ArchiveEntry | undefined;
+        const relative = normalizeArchivePath(folder ? `${folder}/${line.wavName}` : line.wavName);
+        if (relative) wav = this.archive.find(relative);
         if (!wav) {
           const base = line.wavName.replace(/\\/g, '/').split('/').pop()?.toLowerCase();
           const fallbackPath = base ? basenameMap.get(base) : undefined;
-          if (fallbackPath) wav = this.zip.find(fallbackPath);
+          if (fallbackPath) wav = this.archive.find(fallbackPath);
         }
         if (!wav) continue;
         const aliasKey = normalizeAlias(line.alias);
@@ -775,9 +780,9 @@ export class SampleVoiceBank {
 
     const promise = (async () => {
       try {
-        const wavEntry = this.zip.find(entry.file);
+        const wavEntry = this.archive.find(entry.file);
         if (!wavEntry) throw new Error('Missing WAV.');
-        const bytes = await this.zip.extract(wavEntry);
+        const bytes = await this.archive.extract(wavEntry);
         const wav = decodeWav(bytes);
         const duration = wav.data.length / wav.sampleRate;
         const startSec = clamp(entry.offset, 0, Math.max(0, duration - 0.02));
@@ -858,6 +863,7 @@ export interface ImportedVoiceRecord {
   importedAt: number;
   aliasCount: number;
   wavCount: number;
+  /** Original archive bytes. Older saved records keep ZIP data in this field. */
   zip: ArrayBuffer;
 }
 
@@ -878,14 +884,16 @@ export async function importVoicebankFile(file: File): Promise<ImportedVoiceResu
   } catch {
     throw new Error('The device could not load this file. It may be too large for free memory.');
   }
-  const zip = new ZipArchive(buffer);
-  const fallbackName = file.name.replace(/\.zip$/i, '').trim() || 'Imported voice';
+  const archive = await openVoiceArchive(buffer, file.name);
+  // Load the file list first, then find() works for both ZIP and RAR files.
+  await archive.list();
+  const fallbackName = file.name.replace(/\.(zip|rar)$/i, '').trim() || 'Imported voice';
   let name = fallbackName;
 
-  const character = zip.find('character.txt');
+  const character = archive.find('character.txt');
   if (character) {
     try {
-      const text = decodeText(await zip.extract(character));
+      const text = decodeText(await archive.extract(character));
       const match = text.match(/^\s*name\s*=\s*(.+)$/im);
       if (match && match[1].trim()) name = match[1].trim().slice(0, 40);
     } catch {
@@ -894,7 +902,7 @@ export async function importVoicebankFile(file: File): Promise<ImportedVoiceResu
   }
 
   const id = `imported-${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 8)}`;
-  const bank = new SampleVoiceBank(id, name, file.name, zip);
+  const bank = new SampleVoiceBank(id, name, file.name, archive);
   const counts = await bank.load();
   const voice = makeImportedVoiceProfile(bank, counts);
   const record: ImportedVoiceRecord = {
@@ -955,28 +963,30 @@ export async function loadImportedVoices(): Promise<VoiceProfile[]> {
       request.onerror = () => reject(request.error ?? new Error('Could not read voice storage.'));
     });
     db.close();
-    return records
-      .sort((a, b) => a.importedAt - b.importedAt)
-      .map((record) => {
-        try {
-          const zip = new ZipArchive(record.zip);
-          const bank = new SampleVoiceBank(
-            record.id,
-            record.name,
-            record.fileName,
-            zip,
-            record.aliasCount,
-            record.wavCount,
-          );
-          return makeImportedVoiceProfile(bank, {
-            aliasCount: record.aliasCount,
-            wavCount: record.wavCount,
-          });
-        } catch {
-          return null;
-        }
-      })
-      .filter((voice): voice is VoiceProfile => voice !== null);
+    const voices = await Promise.all(
+      records
+        .sort((a, b) => a.importedAt - b.importedAt)
+        .map(async (record) => {
+          try {
+            const archive = await openVoiceArchive(record.zip, record.fileName);
+            const bank = new SampleVoiceBank(
+              record.id,
+              record.name,
+              record.fileName,
+              archive,
+              record.aliasCount,
+              record.wavCount,
+            );
+            return makeImportedVoiceProfile(bank, {
+              aliasCount: record.aliasCount,
+              wavCount: record.wavCount,
+            });
+          } catch {
+            return null;
+          }
+        }),
+    );
+    return voices.filter((voice): voice is VoiceProfile => voice !== null);
   } catch {
     return [];
   }

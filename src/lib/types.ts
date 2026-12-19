@@ -41,7 +41,7 @@ export interface VoiceProfile {
   vibratoRate: number;
   vibratoDelay: number;
   vibratoRamp: number;
-  /** True for a voicebank imported from a .zip file. */
+  /** True for a voicebank imported from a .zip or .rar file. */
   imported?: boolean;
   /** Recorded samples for an imported UTAU/OpenUtau voicebank. */
   bank?: SampleVoiceBank;

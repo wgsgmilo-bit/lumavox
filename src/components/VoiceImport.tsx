@@ -21,7 +21,7 @@ export function VoiceImport({
       <label className={`voice-import-button${importing ? ' is-busy' : ''}`}>
         <input
           type="file"
-          accept=".zip,application/zip,application/x-zip-compressed"
+          accept=".zip,.rar,application/zip,application/x-zip-compressed,application/vnd.rar,application/x-rar-compressed"
           disabled={importing}
           onChange={(event) => {
             const file = event.target.files?.[0];
@@ -34,11 +34,12 @@ export function VoiceImport({
         ) : (
           <UploadIcon size={15} />
         )}
-        <span>{importing ? 'Importing voicebank…' : 'Import UTAU / OpenUtau voicebank (.zip)'}</span>
+        <span>{importing ? 'Importing voicebank…' : 'Import UTAU / OpenUtau voicebank (.zip, .rar)'}</span>
       </label>
 
       <span className="voice-import-hint">
-        Uses the WAV samples and oto.ini in the zip. Studio only.
+        Uses the WAV samples and oto.ini in the zip or RAR. Studio only. RAR files with a
+        password or more than one part do not work.
       </span>
 
       <span className="voice-import-warning">

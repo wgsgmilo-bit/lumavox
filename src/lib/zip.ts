@@ -1,28 +1,18 @@
+import {
+  normalizeArchivePath,
+  type ArchiveEntry,
+  type VoiceArchive,
+} from './archive';
+
 const EOCD_SIGNATURE = 0x06054b50;
 const CENTRAL_SIGNATURE = 0x02014b50;
 const LOCAL_SIGNATURE = 0x04034b50;
 
-export interface ZipEntry {
-  /** Normalized path with forward slashes. */
-  path: string;
+export interface ZipEntry extends ArchiveEntry {
   compression: number;
   compressedSize: number;
   uncompressedSize: number;
   localHeaderOffset: number;
-}
-
-export function normalizeZipPath(input: string): string {
-  const parts = input.replace(/\\/g, '/').split('/');
-  const out: string[] = [];
-  for (const part of parts) {
-    if (!part || part === '.') continue;
-    if (part === '..') {
-      out.pop();
-      continue;
-    }
-    out.push(part);
-  }
-  return out.join('/');
 }
 
 function decodeZipName(bytes: Uint8Array, flags: number): string {
@@ -48,7 +38,7 @@ async function inflateRaw(bytes: Uint8Array): Promise<Uint8Array> {
 }
 
 /** Read-only view of a ZIP file. Files are decompressed only when extracted. */
-export class ZipArchive {
+export class ZipArchive implements VoiceArchive {
   readonly entries: ZipEntry[] = [];
   private readonly files = new Map<string, ZipEntry>();
   private readonly bytes: Uint8Array;
@@ -98,7 +88,7 @@ export class ZipArchive {
       const localHeaderOffset = view.getUint32(offset + 42, true);
       const nameBytes = bytes.subarray(offset + 46, offset + 46 + nameLength);
       const originalName = decodeZipName(nameBytes, flags);
-      const path = normalizeZipPath(originalName);
+      const path = normalizeArchivePath(originalName);
       const isDirectory = originalName.endsWith('/') || originalName.endsWith('\\');
 
       if (path && !isDirectory) {
@@ -121,20 +111,20 @@ export class ZipArchive {
   }
 
   find(path: string): ZipEntry | undefined {
-    return this.files.get(normalizeZipPath(path).toLowerCase());
+    return this.files.get(normalizeArchivePath(path).toLowerCase());
   }
 
   has(path: string): boolean {
-    return this.files.has(normalizeZipPath(path).toLowerCase());
+    return this.files.has(normalizeArchivePath(path).toLowerCase());
   }
 
-  list(): string[] {
+  async list(): Promise<string[]> {
     return this.entries.map((entry) => entry.path);
   }
 
-  async extract(entryOrPath: ZipEntry | string): Promise<Uint8Array> {
-    const entry =
-      typeof entryOrPath === 'string' ? this.files.get(normalizeZipPath(entryOrPath).toLowerCase()) : entryOrPath;
+  async extract(entryOrPath: ArchiveEntry | string): Promise<Uint8Array> {
+    const rawPath = typeof entryOrPath === 'string' ? entryOrPath : entryOrPath.path;
+    const entry = this.files.get(normalizeArchivePath(rawPath).toLowerCase());
     if (!entry) throw new Error('The file is not in the ZIP.');
 
     const { bytes, view } = this;
