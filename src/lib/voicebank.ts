@@ -1,6 +1,7 @@
 import type { Note, VoiceProfile } from './types';
 import { parseSyllable, type VowelKey } from './lyrics';
 import { clamp, midiToFreq } from './music';
+import { denoiseSample } from './denoise';
 import {
   normalizeArchivePath,
   openVoiceArchive,
@@ -18,6 +19,8 @@ export interface OtoEntry {
   preutterance: number;
   overlap: number;
   folderMidi: number | null;
+  /** True when the alias was built from a WAV file name instead of oto.ini. */
+  auto?: boolean;
 }
 
 export interface DecodedSample {
@@ -268,13 +271,19 @@ function smooth(value: number): number {
 
 function decodeText(bytes: Uint8Array): string {
   let text: string;
-  try {
-    text = new TextDecoder('utf-8', { fatal: true }).decode(bytes);
-  } catch {
+  if (bytes.length >= 2 && bytes[0] === 0xff && bytes[1] === 0xfe) {
+    text = new TextDecoder('utf-16le').decode(bytes);
+  } else if (bytes.length >= 2 && bytes[0] === 0xfe && bytes[1] === 0xff) {
+    text = new TextDecoder('utf-16be').decode(bytes);
+  } else {
     try {
-      text = new TextDecoder('shift_jis').decode(bytes);
+      text = new TextDecoder('utf-8', { fatal: true }).decode(bytes);
     } catch {
-      text = new TextDecoder().decode(bytes);
+      try {
+        text = new TextDecoder('shift_jis').decode(bytes);
+      } catch {
+        text = new TextDecoder().decode(bytes);
+      }
     }
   }
   return text.replace(/^\uFEFF/, '');
@@ -439,8 +448,8 @@ function parseOtoLines(text: string): RawOtoLine[] {
     if (eq <= 0) continue;
     const wavName = line.slice(0, eq).trim().replace(/^"|"$/g, '');
     const parts = line.slice(eq + 1).split(',');
-    if (parts.length < 3) continue;
-    const alias = parts[0].trim();
+    // Some banks leave out the number fields. Keep the line and use zeros.
+    const alias = parts[0].trim().replace(/^"|"$/g, '');
     if (!alias) continue;
     const numbers = [1, 2, 3, 4, 5].map((index) => Number.parseFloat(parts[index] ?? ''));
     const ms = (value: number, fallback = 0) => (Number.isFinite(value) ? value / 1000 : fallback);
@@ -459,6 +468,76 @@ function parseOtoLines(text: string): RawOtoLine[] {
 
 function normalizeAlias(value: string): string {
   return value.normalize('NFKC').trim().replace(/\s+/g, ' ').toLowerCase();
+}
+
+function createAutoEntries(wavPaths: string[]): OtoEntry[] {
+  const entries: OtoEntry[] = [];
+  for (const path of wavPaths) {
+    const base = path.split('/').pop()?.replace(/\.wav$/i, '') ?? '';
+    const stem = base.normalize('NFKC').trim();
+    if (!stem) continue;
+    const cleaned = stem
+      .replace(/^\d{1,3}[\s._-]+/, '')
+      .replace(/[_\-\s]+(?:[A-Ga-g][#b]?[-_]?\d)$/, '')
+      .replace(/\s*\(\d+\)$/, '')
+      .trim();
+    const candidates = [cleaned || stem];
+    const folder = path.includes('/') ? path.slice(0, path.lastIndexOf('/')) : '';
+    const folderMidi = parsePitchFromFolder(folder);
+    const seen = new Set<string>();
+    for (const alias of candidates) {
+      const aliasKey = normalizeAlias(alias);
+      if (!aliasKey || seen.has(aliasKey)) continue;
+      seen.add(aliasKey);
+      entries.push({
+        alias,
+        aliasKey,
+        file: path,
+        offset: 0,
+        consonant: 0,
+        cutoff: 0,
+        preutterance: 0.06,
+        overlap: 0,
+        folderMidi,
+        auto: true,
+      });
+    }
+  }
+  return entries;
+}
+
+function otoRange(entry: OtoEntry, duration: number): { startSec: number; endSec: number } {
+  const startSec = clamp(entry.offset, 0, Math.max(0, duration - 0.02));
+  const rawEnd =
+    entry.cutoff === 0
+      ? duration
+      : entry.cutoff > 0
+        ? entry.cutoff
+        : duration + entry.cutoff;
+  const endSec = clamp(rawEnd, Math.min(duration, startSec + 0.03), duration);
+  return { startSec, endSec };
+}
+
+/** Find the first and last audible part of a sample so auto aliases skip silence. */
+function findActiveRange(
+  data: Float32Array,
+  sampleRate: number,
+): { startSec: number; endSec: number } | null {
+  let peak = 0;
+  for (let i = 0; i < data.length; i += 1) {
+    const value = Math.abs(data[i]);
+    if (value > peak) peak = value;
+  }
+  if (peak < 0.003) return null;
+  const threshold = peak * 0.035;
+  let first = 0;
+  while (first < data.length && Math.abs(data[first]) < threshold) first += 1;
+  let last = data.length - 1;
+  while (last > first && Math.abs(data[last]) < threshold) last -= 1;
+  if (last <= first) return null;
+  const start = Math.max(0, first - Math.floor(sampleRate * 0.012));
+  const end = Math.min(data.length, last + Math.floor(sampleRate * 0.035));
+  return { startSec: start / sampleRate, endSec: end / sampleRate };
 }
 
 function parsePitchFromFolder(folder: string): number | null {
@@ -676,11 +755,15 @@ export class SampleVoiceBank {
 
   private async parse(): Promise<void> {
     const files = await this.archive.list();
-    const wavs = files.filter((path) => /\.wav$/i.test(path));
-    const otoFiles = files.filter((path) => /(^|\/)oto\.ini$/i.test(path));
-    if (otoFiles.length === 0) {
-      throw new Error('No oto.ini was found. This is not a UTAU or OpenUtau voicebank.');
-    }
+    const wavs = files.filter(
+      (path) =>
+        /\.wav$/i.test(path) &&
+        !/(^|\/)__MACOSX\//i.test(path) &&
+        !/(^|\/)\._/.test(path),
+    );
+    const otoFiles = files.filter(
+      (path) => /(^|\/)oto\.ini$/i.test(path) && !/(^|\/)__MACOSX\//i.test(path),
+    );
     if (wavs.length === 0) {
       throw new Error('No WAV samples were found in this voicebank.');
     }
@@ -692,6 +775,7 @@ export class SampleVoiceBank {
     }
 
     const entries: OtoEntry[] = [];
+    const matchedFiles = new Set<string>();
     for (const otoPath of otoFiles) {
       let text: string;
       try {
@@ -715,6 +799,7 @@ export class SampleVoiceBank {
         if (!wav) continue;
         const aliasKey = normalizeAlias(line.alias);
         if (!aliasKey) continue;
+        matchedFiles.add(wav.path);
         entries.push({
           alias: line.alias,
           aliasKey,
@@ -729,8 +814,16 @@ export class SampleVoiceBank {
       }
     }
 
+    // Improper banks may have no oto.ini, a partial oto.ini, or an oto.ini that
+    // does not match the WAV names. Build aliases from the WAV names instead.
     if (entries.length === 0) {
-      throw new Error('The oto.ini entries do not match any WAV files in this voicebank.');
+      entries.push(...createAutoEntries(wavs));
+    } else {
+      const unreferenced = wavs.filter((path) => !matchedFiles.has(path));
+      if (unreferenced.length > 0) entries.push(...createAutoEntries(unreferenced));
+    }
+    if (entries.length === 0) {
+      throw new Error('This voicebank has no files that can be used as singing samples.');
     }
 
     this.aliasMap = new Map();
@@ -785,23 +878,29 @@ export class SampleVoiceBank {
         const bytes = await this.archive.extract(wavEntry);
         const wav = decodeWav(bytes);
         const duration = wav.data.length / wav.sampleRate;
-        const startSec = clamp(entry.offset, 0, Math.max(0, duration - 0.02));
-        const rawEnd =
-          entry.cutoff === 0
-            ? duration
-            : entry.cutoff > 0
-              ? entry.cutoff
-              : duration + entry.cutoff;
-        const endSec = clamp(rawEnd, Math.min(duration, startSec + 0.03), duration);
-        const baseMidi = detectBaseMidi(wav.data, wav.sampleRate, startSec, endSec);
+        // Reduce background noise before the sample is measured or played.
+        const cleaned = denoiseSample(wav.data, wav.sampleRate);
+        if (entry.auto) {
+          const active = findActiveRange(cleaned, wav.sampleRate);
+          if (active) {
+            for (const candidate of this.entries ?? []) {
+              if (candidate.file === entry.file && candidate.auto) {
+                candidate.offset = Math.max(0, active.startSec - 0.01);
+                candidate.cutoff = Math.min(duration, active.endSec + 0.02);
+              }
+            }
+          }
+        }
+        const { startSec, endSec } = otoRange(entry, duration);
+        const baseMidi = detectBaseMidi(cleaned, wav.sampleRate, startSec, endSec);
         const gain = computeGain(
-          wav.data,
+          cleaned,
           Math.floor(startSec * wav.sampleRate),
           Math.floor(endSec * wav.sampleRate),
         );
         const sample: DecodedSample = {
           sampleRate: wav.sampleRate,
-          data: wav.data,
+          data: cleaned,
           gain,
           baseMidi,
         };
@@ -886,11 +985,19 @@ export async function importVoicebankFile(file: File): Promise<ImportedVoiceResu
   }
   const archive = await openVoiceArchive(buffer, file.name);
   // Load the file list first, then find() works for both ZIP and RAR files.
-  await archive.list();
+  const archiveFiles = await archive.list();
   const fallbackName = file.name.replace(/\.(zip|rar)$/i, '').trim() || 'Imported voice';
   let name = fallbackName;
 
-  const character = archive.find('character.txt');
+  // character.txt may sit in a subfolder in less tidy banks.
+  const characterPath =
+    archiveFiles.find((path) => path.toLowerCase() === 'character.txt') ??
+    archiveFiles
+      .filter(
+        (path) => /(^|\/)character\.txt$/i.test(path) && !/(^|\/)__MACOSX\//i.test(path),
+      )
+      .sort((a, b) => a.split('/').length - b.split('/').length)[0];
+  const character = characterPath ? archive.find(characterPath) : undefined;
   if (character) {
     try {
       const text = decodeText(await archive.extract(character));
@@ -1020,15 +1127,7 @@ export function renderSampleNote(
   if (!selected) return false;
   const { entry, sample } = selected;
   const { data, sampleRate } = sample;
-  const duration = data.length / sampleRate;
-  const startSec = clamp(entry.offset, 0, Math.max(0, duration - 0.02));
-  const rawEnd =
-    entry.cutoff === 0
-      ? duration
-      : entry.cutoff > 0
-        ? entry.cutoff
-        : duration + entry.cutoff;
-  const endSec = clamp(rawEnd, Math.min(duration, startSec + 0.03), duration);
+  const { startSec, endSec } = otoRange(entry, data.length / sampleRate);
   const rate = clamp(midiToFreq(targetMidi) / midiToFreq(sample.baseMidi), 0.25, 4);
   const length = out.length;
   const fadeIn = Math.min(Math.floor(sr * 0.012), Math.floor(length * 0.2));

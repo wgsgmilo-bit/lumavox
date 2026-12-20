@@ -30,7 +30,7 @@ console.log(`demo syllables: ${tokens.length} (notes: ${DEMO_NOTES.length})`);
 if (tokens.length !== DEMO_NOTES.length) fail('Hyphenated demo lyric does not line up with the demo melody.');
 
 const plainText =
-  'Starlight signal, calling out your name. Feel the music rising, let it light the sky. Every voice can shine tonight, oh-oh-oh. Starlight signal, we will sing for ever more.';
+  "Daisy, Daisy, give me your answer do. I'm half crazy, all for the love of you. Hello, ma baby, hello, ma honey, hello, ma ragtime gal.";
 const plainTokens = splitLyricLine(plainText);
 console.log(`plain-text syllables: ${plainTokens.length}`);
 if (plainTokens.length !== DEMO_NOTES.length) {

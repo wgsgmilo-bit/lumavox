@@ -36,7 +36,8 @@ The library has 118 singers, not 1,000+. No larger collection of existing, direc
 
 - **Piano roll** — tap the grid to add notes, drag to move them, drag the right edge to resize, and delete with the Delete key or the inspector.
 - **Lyrics** — type syllables separated by spaces or hyphens. "Spread over melody" fits the lyric syllables to the notes in time order.
-- **Playback** — Web Audio playback with a moving playhead, active-note highlight, loop, and Space-bar play/pause.
+- **Playback** — Web Audio playback with a moving playhead, active-note highlight, a translucent singing mouth behind the piano roll, loop, and Space-bar play/pause.
+- **Default song** — a short medley of "Daisy Bell" and "Hello! Ma Baby" with Luma.
 - **Voice Library** — search 118 singers and 335 variants by name, owner, language, or tag. Open a singer to see variants and links to the voicebank.
 - **Voicebank import** (Studio) — load a UTAU or OpenUtau `.zip` or `.rar` voicebank and sing with its WAV samples. Web Lite does not include this.
 - **Backing tracks** — add a small procedural backing track under the vocal. Studio has Warm Pad, Night Pulse, and Soft Keys. Web Lite has Warm Pad only. Both editions have a volume control.
@@ -59,6 +60,8 @@ How it works:
 
 - Uses the bank's recorded WAV samples. It is a small sample player, not the full UTAU engine.
 - Reads CV, VCV, CVVC, romaji, kana, and common English phoneme aliases. For English words, it picks close vowel and consonant sounds, so pronunciation is approximate.
+- Accepts untidy banks. If `oto.ini` is missing, incomplete, or does not match the WAV files, LumaVox builds aliases from the WAV names. A `character.txt` in a subfolder is also read. Short `oto.ini` lines without number fields are accepted.
+- Reduces background noise in each WAV sample before playback: a high-pass filter removes rumble, and a light spectral gate lowers steady hiss and room tone. This changes the sound, so check a bank you like before you rely on it.
 - Stores the imported voice in the browser or app storage (IndexedDB). A very large bank may not fit; LumaVox will say so, and the voice works until you reload.
 - There is no file size limit. Very large voicebanks can use a lot of memory and storage, and may slow down or crash your device.
 - **Imported files** lists every imported voice with a **Delete** button. Use it to remove a file and free space.
@@ -202,7 +205,7 @@ downloads/
 - The library currently has 118 singers and 335 variants. It is not 1,000+ because no larger collection of existing, directly usable singing voices was found on GitHub.
 - The Android APK from CI is a debug build. It is installable on a device, but it is not signed for the Play Store.
 - The Windows and Linux desktop builds are unsigned. Windows SmartScreen may show a warning until the app is code-signed.
-- **Voicebank import** (Studio) is a basic sample player, not a full UTAU engine. It supports `.zip` and `.rar` files with `oto.ini` and WAV samples. Password-protected and multi-part RAR files are not supported. There is no file size limit, but very large banks depend on device memory and storage and may slow down or crash the device. Vocaloid and DiffSinger banks are not supported. Pronunciation is approximate for complex English words.
+- **Voicebank import** (Studio) is a basic sample player, not a full UTAU engine. It supports `.zip` and `.rar` files with WAV samples. A missing or untidy `oto.ini` is accepted, and aliases are built from WAV names when needed. Samples get light background-noise reduction. Password-protected and multi-part RAR files are not supported. There is no file size limit, but very large banks depend on device memory and storage and may slow down or crash the device. Vocaloid and DiffSinger banks are not supported. Pronunciation is approximate for complex English words.
 - Web Lite intentionally has no Voice Lab, no octave doubling, no WAV export, no voicebank import, and one backing track.
 
 ## Third-party data

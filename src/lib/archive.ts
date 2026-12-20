@@ -17,12 +17,14 @@ export function normalizeArchivePath(input: string): string {
   const parts = input.replace(/\\/g, '/').split('/');
   const out: string[] = [];
   for (const part of parts) {
-    if (!part || part === '.') continue;
-    if (part === '..') {
+    // Untidy archives often have stray spaces around folder and file names.
+    const trimmed = part.trim();
+    if (!trimmed || trimmed === '.') continue;
+    if (trimmed === '..') {
       out.pop();
       continue;
     }
-    out.push(part);
+    out.push(trimmed);
   }
   return out.join('/');
 }

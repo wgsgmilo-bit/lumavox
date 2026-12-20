@@ -38,8 +38,9 @@ export function VoiceImport({
       </label>
 
       <span className="voice-import-hint">
-        Uses the WAV samples and oto.ini in the zip or RAR. Studio only. RAR files with a
-        password or more than one part do not work.
+        Uses the WAV samples and oto.ini in the zip or RAR. Banks with a missing or untidy
+        oto.ini still import: aliases come from the WAV names. Background noise is reduced.
+        Studio only. RAR files with a password or more than one part do not work.
       </span>
 
       <span className="voice-import-warning">

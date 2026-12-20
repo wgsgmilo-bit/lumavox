@@ -549,6 +549,9 @@ export default function App() {
   const activeNote = player.isPlaying
     ? notes.find((note) => rawBeat >= note.start && rawBeat < note.start + note.dur)
     : undefined;
+  const noteProgress = activeNote
+    ? clamp((rawBeat - activeNote.start) / Math.max(0.05, activeNote.dur), 0, 1)
+    : 0;
   const selectedNote = notes.find((note) => note.id === selectedId) ?? null;
   const songTotalBeats = Math.max(
     TOTAL_BEATS,
@@ -772,6 +775,8 @@ export default function App() {
               notes={notes}
               selectedId={selectedId}
               activeNoteId={activeNote?.id ?? null}
+              activeLyric={activeNote?.lyric ?? ''}
+              noteProgress={noteProgress}
               playheadBeat={playheadBeat}
               isPlaying={player.isPlaying}
               onSelect={setSelectedId}

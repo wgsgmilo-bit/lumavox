@@ -106,6 +106,7 @@ const SYLLABLE_HINTS: Record<string, string> = {
   over: 'o-ver',
   only: 'on-ly',
   baby: 'ba-by',
+  honey: 'hon-ey',
   happy: 'hap-py',
   story: 'sto-ry',
   morning: 'morn-ing',
@@ -318,7 +319,7 @@ function syllableSpans(word: string): Array<[number, number]> {
       i = end;
     } else if (char === 'y' && i > 0) {
       const next = word[i + 1] ?? '';
-      if (!'aeiou'.includes(next)) spans.push([i, i + 1]);
+      if (next === '' || !'aeiou'.includes(next)) spans.push([i, i + 1]);
       i += 1;
     } else {
       i += 1;
@@ -380,6 +381,7 @@ function splitWord(word: string): string[] {
 export function splitLyricLine(text: string): string[] {
   const words = text
     .toLowerCase()
+    .replace(/['\u2019]/g, '')
     .replace(/[^a-z\s-]/g, ' ')
     .split(/\s+/)
     .filter((word) => /[a-z]/.test(word));

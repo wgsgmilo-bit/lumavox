@@ -1,60 +1,55 @@
 import type { Note } from '../lib/types';
 
-export const DEMO_NAME = 'Starlight Signal';
-export const DEMO_BPM = 112;
+export const DEMO_NAME = 'Daisy Bell Meets Hello Ma Baby';
+export const DEMO_BPM = 126;
 export const DEMO_VOICE_ID = 'luma';
 export const DEMO_LYRIC_TEXT =
-  'star-light sig-nal, call-ing out your name / feel the mu-sic ris-ing, let it light the sky / ev-ery voice can shine to-night, oh-oh-oh / star-light sig-nal, we will sing for ev-er more';
+  "Dai-sy, Dai-sy, give me your an-swer do / I'm half cra-zy, all for the love of you / Hel-lo, ma ba-by, Hel-lo, ma hon-ey, Hel-lo, ma rag-time gal";
 
 const rows: Array<[string, number, number, number]> = [
-  // Bars 1-2 · "Starlight signal, calling out your name"
-  ['star', 67, 0, 0.75],
-  ['light', 69, 0.75, 0.75],
-  ['sig', 72, 1.5, 0.75],
-  ['nal', 74, 2.25, 0.75],
-  ['call', 76, 3, 1],
-  ['ing', 74, 4, 0.75],
-  ['out', 72, 5, 0.5],
-  ['your', 74, 5.5, 0.5],
-  ['name', 76, 6, 2],
+  // Bars 1-2 · Daisy Bell: "Daisy, Daisy, give me your answer do"
+  ['dai', 74, 0, 0.75],
+  ['sy', 71, 0.75, 0.75],
+  ['dai', 67, 1.5, 0.75],
+  ['sy', 62, 2.25, 0.75],
+  ['give', 64, 3, 0.5],
+  ['me', 66, 3.5, 0.5],
+  ['your', 67, 4, 0.5],
+  ['an', 64, 4.5, 0.5],
+  ['swer', 67, 5, 0.5],
+  ['do', 62, 5.5, 2.5],
 
-  // Bars 3-4 · "Feel the music rising, let it light the sky"
-  ['feel', 67, 8, 0.5],
-  ['the', 69, 8.5, 0.5],
-  ['mu', 72, 9, 0.5],
-  ['sic', 74, 9.5, 0.5],
-  ['ris', 76, 10, 0.5],
-  ['ing', 77, 10.5, 0.75],
-  ['let', 76, 11.5, 0.5],
-  ['it', 74, 12, 0.5],
-  ['light', 72, 12.5, 0.5],
-  ['the', 74, 13.25, 0.5],
-  ['sky', 76, 14, 2],
+  // Bars 3-4 · Daisy Bell: "I'm half crazy, all for the love of you"
+  ["i'm", 69, 8, 0.75],
+  ['half', 74, 8.75, 0.75],
+  ['cra', 71, 9.5, 0.75],
+  ['zy', 67, 10.25, 0.75],
+  ['all', 64, 11, 0.5],
+  ['for', 66, 11.5, 0.5],
+  ['the', 67, 12, 0.5],
+  ['love', 69, 12.5, 0.5],
+  ['of', 71, 13, 0.5],
+  ['you', 69, 13.5, 2.5],
 
-  // Bars 5-6 · "Every voice can shine tonight, oh-oh-oh"
-  ['ev', 81, 16, 0.5],
-  ['ery', 79, 16.5, 0.5],
-  ['voice', 76, 17, 0.75],
-  ['can', 74, 18, 0.5],
-  ['shine', 76, 18.5, 0.75],
-  ['to', 79, 19.5, 0.5],
-  ['night', 76, 20, 2],
-  ['oh', 79, 22.25, 0.5],
-  ['oh', 76, 22.75, 0.5],
-  ['oh', 74, 23.5, 0.5],
+  // Bars 5-6 · Hello! Ma Baby: "Hello, ma baby, hello, ma honey"
+  ['hel', 72, 16, 0.75],
+  ['lo', 74, 16.75, 0.75],
+  ['ma', 72, 17.5, 0.5],
+  ['ba', 74, 18, 0.75],
+  ['by', 72, 18.75, 1.25],
+  ['hel', 69, 20, 0.75],
+  ['lo', 70, 20.75, 0.75],
+  ['ma', 69, 21.5, 0.5],
+  ['hon', 70, 22, 0.75],
+  ['ey', 69, 22.75, 1.25],
 
-  // Bars 7-8 · "Starlight signal, we will sing for ever more"
-  ['star', 72, 24, 0.5],
-  ['light', 74, 24.5, 0.5],
-  ['sig', 76, 25, 0.5],
-  ['nal', 77, 25.5, 0.75],
-  ['we', 79, 26.5, 0.5],
-  ['will', 77, 27, 0.5],
-  ['sing', 76, 27.5, 0.5],
-  ['for', 74, 28, 0.5],
-  ['ev', 76, 28.5, 0.5],
-  ['er', 74, 29, 0.5],
-  ['more', 72, 29.5, 2.5],
+  // Bars 7-8 · Hello! Ma Baby: "Hello, ma ragtime gal"
+  ['hel', 67, 24, 0.75],
+  ['lo', 69, 24.75, 0.75],
+  ['ma', 67, 25.5, 0.5],
+  ['rag', 69, 26, 0.75],
+  ['time', 67, 26.75, 1.25],
+  ['gal', 62, 28, 3.25],
 ];
 
 export const DEMO_NOTES: Note[] = rows.map(([lyric, pitch, start, dur], index) => ({
@@ -64,4 +59,3 @@ export const DEMO_NOTES: Note[] = rows.map(([lyric, pitch, start, dur], index) =
   start,
   dur,
 }));
-

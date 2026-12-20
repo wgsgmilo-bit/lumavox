@@ -19,11 +19,14 @@ import {
   snapToGrid,
 } from '../lib/music';
 import { MusicNoteIcon } from './Icons';
+import { SingingMouth } from './SingingMouth';
 
 interface PianoRollProps {
   notes: Note[];
   selectedId: string | null;
   activeNoteId: string | null;
+  activeLyric: string;
+  noteProgress: number;
   playheadBeat: number;
   isPlaying: boolean;
   onSelect: (id: string | null) => void;
@@ -56,6 +59,8 @@ export function PianoRoll({
   notes,
   selectedId,
   activeNoteId,
+  activeLyric,
+  noteProgress,
   playheadBeat,
   isPlaying,
   onSelect,
@@ -193,6 +198,8 @@ export function PianoRoll({
 
   return (
     <div className="roll-shell">
+      <SingingMouth isPlaying={isPlaying} lyric={activeLyric} progress={noteProgress} />
+
       <div className="piano-keys" aria-hidden="true">
         <div className="keys-corner">PITCH</div>
         {pitches.map((pitch) => {
